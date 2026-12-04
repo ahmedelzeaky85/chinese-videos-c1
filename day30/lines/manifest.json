@@ -1,0 +1,1610 @@
+{
+ "level": "c1",
+ "day": 30,
+ "count": 178,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "zh-c1-day30r-001",
+   "zh": "欢迎来到本级别的大复习。",
+   "pinyin": "Huānyíng láidào běn jíbié de dà fùxí.",
+   "ar": "أهلاً بيك في المراجعة الكبيرة للمستوى",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "zh-c1-day30r-002",
+   "zh": "我们一起复习每天最重要的句子。",
+   "pinyin": "Wǒmen yìqǐ fùxí měitiān zuì zhòngyào de jùzi.",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 27648
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "zh-c1-day30r-003",
+   "zh": "第一天：高级连接词。",
+   "pinyin": "Dì-yī tiān: gāojí liánjiēcí.",
+   "ar": "اليوم 1 : أدوات الربط المتقدمة",
+   "bytes": 22272
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "zh-c1-day30r-004",
+   "zh": "鉴于目前的形势，我们不得不重新评估这个计划。",
+   "pinyin": "Jiànyú mùqián de xíngshì, wǒmen bù debù chóngxīn pínggū zhège jìhuà.",
+   "ar": "في ضوء الوضع الحالي، لازم نعيد تقييم الخطة دي",
+   "bytes": 34752
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "zh-c1-day30r-005",
+   "zh": "这项政策虽然出发点是好的，却收效甚微。",
+   "pinyin": "Zhèxiàng zhèngcè suīrán chūfādiǎn shì hǎo de, què shōuxiào shènwēi.",
+   "ar": "السياسة دي نيتها كويسة، بس نتايجها ضئيلة جدا",
+   "bytes": 33408
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "zh-c1-day30r-006",
+   "zh": "除非有确凿的证据，否则不能轻易下结论。",
+   "pinyin": "Chúfēi yǒu quèzáo de zhèngjù, fǒuzé bùnéng qīngyì xiàjiélùn.",
+   "ar": "مينفعش نطلع باستنتاج بسهولة غير لو في دليل قاطع",
+   "bytes": 33792
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "zh-c1-day30r-007",
+   "zh": "既然你已经答应了，就应该信守承诺。",
+   "pinyin": "Jìrán nǐ yǐjīng dāyìng le, jiù yīnggāi xìnshǒu chéngnuò.",
+   "ar": "بما إنك وعدت، يبقى لازم توفي بوعدك",
+   "bytes": 28992
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "zh-c1-day30r-008",
+   "zh": "他之所以成功，是因为从不轻言放弃。",
+   "pinyin": "Tā zhīsuǒyǐ chénggōng, shìyīnwèi cóngbù qīngyán fàngqì.",
+   "ar": "هو نجح علشان عمره ما استسلم بسهولة",
+   "bytes": 29952
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "zh-c1-day30r-009",
+   "zh": "只要方法得当，再难的问题也能迎刃而解。",
+   "pinyin": "Zhǐyào fāngfǎ dédàng, zài nán de wèntí yě néng yíngrèn érjiě.",
+   "ar": "طالما الطريقة صح، أصعب مشكلة بتتحل بسهولة",
+   "bytes": 36288
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "zh-c1-day30r-010",
+   "zh": "第二天：名词派生与构词。",
+   "pinyin": "Dì èrtiān: míngcí pàishēng yǔ gòucí.",
+   "ar": "اليوم 2 : الأسماء المشتقة والترشح",
+   "bytes": 30912
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "zh-c1-day30r-011",
+   "zh": "他的当选体现了选民对改革的期待。",
+   "pinyin": "Tā de dāngxuǎn tǐxiàn le xuǎnmín duì gǎigé de qīdài.",
+   "ar": "فوزه في الانتخابات بيعكس توقع الناخبين للإصلاح",
+   "bytes": 29184
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "zh-c1-day30r-012",
+   "zh": "志愿者们的奉献精神感动了整个社区。",
+   "pinyin": "Zhìyuànzhěmen de fèngxiàn jīngshén gǎndòng le zhěng ge shèqū.",
+   "ar": "روح التطوع عند المتطوعين أثرت في المجتمع كله",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "zh-c1-day30r-013",
+   "zh": "这位作家的创造性在文坛独树一帜。",
+   "pinyin": "Zhèwèi zuòjiā de chuàngzàoxìng zài wéntán dúshù yīzhì.",
+   "ar": "إبداع الكاتب ده مميز ومتفرد في الوسط الأدبي",
+   "bytes": 30912
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "zh-c1-day30r-014",
+   "zh": "她对音乐的敏感性令人钦佩。",
+   "pinyin": "Tā duì yīnyuè de mǐngǎnxìng lìngrén qīnpèi.",
+   "ar": "حساسيتها للموسيقى حاجة تستحق الإعجاب",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "zh-c1-day30r-015",
+   "zh": "他的演讲充满了感染力和说服力。",
+   "pinyin": "Tā de yǎnjiǎng chōngmǎn le gǎnrǎnlì hé shuō fúlì.",
+   "ar": "خطابه كان مليان تأثير وقدرة على الإقناع",
+   "bytes": 27072
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "zh-c1-day30r-016",
+   "zh": "可持续发展需要全社会的共同努力。",
+   "pinyin": "Kě chíxù fāzhǎn xūyào quán shèhuì de gòngtóng nǔlì.",
+   "ar": "التنمية المستدامة محتاجة مجهود المجتمع كله",
+   "bytes": 31488
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "zh-c1-day30r-017",
+   "zh": "第三天：正式文体。",
+   "pinyin": "Dì sāntiān: zhèngshì wéntǐ.",
+   "ar": "اليوم 3 : الأسلوب الرسمي",
+   "bytes": 23424
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "zh-c1-day30r-018",
+   "zh": "特此通知，敬请各位准时出席。",
+   "pinyin": "Tècǐ tōngzhī, jìngqǐng gèwèi zhǔnshí chūxí.",
+   "ar": "نحيطكم علما بالتشرف بالحضور في الميعاد",
+   "bytes": 32448
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "zh-c1-day30r-019",
+   "zh": "恳请贵方尽快予以回复。",
+   "pinyin": "Kěnqǐng guìfāng jǐnkuài yǔyǐ huífù.",
+   "ar": "نرجو من سيادتكم الرد في أقرب وقت",
+   "bytes": 25728
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "zh-c1-day30r-020",
+   "zh": "本协议自双方签字之日起生效。",
+   "pinyin": "Běn xiéyì zì shuāngfāng qiānzì zhīrìqǐ shēngxiào.",
+   "ar": "الاتفاقية دي سارية من تاريخ توقيع الطرفين",
+   "bytes": 26688
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "zh-c1-day30r-021",
+   "zh": "敬请谅解由此带来的不便。",
+   "pinyin": "Jìngqǐng liàngjiě yóucǐ dàilái de bú biàn.",
+   "ar": "نرجو تفهمكم للإزعاج الناتج عن كده",
+   "bytes": 24192
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "zh-c1-day30r-022",
+   "zh": "如有疑问，请随时与我们联系。",
+   "pinyin": "Rú yǒu yíwèn, qǐng suíshí yǔ wǒmen liánxì.",
+   "ar": "لو عندكم أي استفسار، تفضلوا بالتواصل معانا في أي وقت",
+   "bytes": 24384
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "zh-c1-day30r-023",
+   "zh": "上述条款如有变更，恕不另行通知。",
+   "pinyin": "Shàngshù tiáokuǎn rú yǒu biàngēng, shù bú lìngxíng tōngzhī.",
+   "ar": "البنود السابقة لو اتغيرت، مش هيكون في إشعار إضافي",
+   "bytes": 31104
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "zh-c1-day30r-024",
+   "zh": "第四天：精确表达观点。",
+   "pinyin": "Dì sìtiān: jīngquè biǎodá guāndiǎn.",
+   "ar": "اليوم 4 : عرض الرأي بدقة",
+   "bytes": 23232
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "zh-c1-day30r-025",
+   "zh": "恕我直言，你的方案缺乏可行性。",
+   "pinyin": "Shùwǒ zhíyán, nǐ de fāngàn quēfá kěxíngxìng.",
+   "ar": "اسمحلي أقولها بصراحة، خطتك مش قابلة للتنفيذ",
+   "bytes": 28608
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "zh-c1-day30r-026",
+   "zh": "毫不夸张地说，这是他最好的一部作品。",
+   "pinyin": "Háobù kuāzhāng dìshuō, zhè shì tā zuìhǎo de yí bù zuòpǐn.",
+   "ar": "من غير مبالغة، دي أحسن أعماله",
+   "bytes": 29568
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "zh-c1-day30r-027",
+   "zh": "在我看来，预防胜于治疗。",
+   "pinyin": "Zài wǒ kànlái, yùfáng shèng yú zhìliáo.",
+   "ar": "في رأيي، الوقاية خير من العلاج",
+   "bytes": 22848
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "zh-c1-day30r-028",
+   "zh": "坦率地讲，我对此持保留态度。",
+   "pinyin": "Tǎnshuàidì jiǎng, wǒ duì cǐ chí bǎoliú tàidù.",
+   "ar": "بصراحة، أنا متحفظ على الموضوع ده",
+   "bytes": 25344
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "zh-c1-day30r-029",
+   "zh": "总的来说，会议取得了积极的成果。",
+   "pinyin": "Zǒngde láishuō, huìyì qǔdé le jījí de chéngguǒ.",
+   "ar": "بشكل عام، الاجتماع حقق نتايج إيجابية",
+   "bytes": 26688
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "zh-c1-day30r-030",
+   "zh": "毋庸置疑，她的贡献功不可没。",
+   "pinyin": "Wúyōng zhìyí, tā de gòngxiàn gōngbù kěméi.",
+   "ar": "من غير شك، مساهمتها مهمة ومشكورة",
+   "bytes": 23808
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "zh-c1-day30r-031",
+   "zh": "第五天：修辞与表达。",
+   "pinyin": "Dì wǔtiān: xiūcí yǔ biǎodá.",
+   "ar": "اليوم 5 : الصور البلاغية والتعابير",
+   "bytes": 22272
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "zh-c1-day30r-032",
+   "zh": "知识是照亮人生道路的明灯。",
+   "pinyin": "Zhīshí shì zhàoliàng rénshēng dàolù de míngdēng.",
+   "ar": "المعرفة هي المصباح اللي بينور طريق الحياة",
+   "bytes": 24192
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "zh-c1-day30r-033",
+   "zh": "友情是一杯陈年老酒，越久越香醇。",
+   "pinyin": "Yǒuqíng shì yì bēi chénnián lǎojiǔ, yuèjiǔyuè xiāngchún.",
+   "ar": "الصداقة زي الخمرة القديمة، كل ما تعدي تزيد حلاوة",
+   "bytes": 37248
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "zh-c1-day30r-034",
+   "zh": "批评如同良药，虽苦却利于病。",
+   "pinyin": "Pīpíng rútóng liángyào, suīkǔ què lìyú bìng.",
+   "ar": "النقد زي الدوا، مر بس بينفع",
+   "bytes": 33024
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "zh-c1-day30r-035",
+   "zh": "这本书像一把钥匙，为我打开了新的世界。",
+   "pinyin": "Zhè běnshū xiàng yì bǎ yàoshi, wèi wǒ dǎkāi le xīn de shìjiè.",
+   "ar": "الكتاب ده زي المفتاح، فتحلي عالم جديد",
+   "bytes": 35328
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "zh-c1-day30r-036",
+   "zh": "希望是黑暗中的一束光，指引我们前行。",
+   "pinyin": "Xīwàng shì hēiàn zhōng de yí shù guāng, zhǐyǐn wǒmen qiánxíng.",
+   "ar": "الأمل شعاع نور في الضلمة، بيرشدنا قدام",
+   "bytes": 33792
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "zh-c1-day30r-037",
+   "zh": "他的话犹如当头棒喝，让我幡然醒悟。",
+   "pinyin": "Tā dehuà yóurú dāngtóu bànghè, ràng wǒ fānrán xǐngwù.",
+   "ar": "كلامه كان زي صاعقة، صحاني فجأة",
+   "bytes": 34944
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "zh-c1-day30r-038",
+   "zh": "第七天：学术摘要。",
+   "pinyin": "Dì qītiān: xuéshù zhāiyào.",
+   "ar": "اليوم 7 : التلخيص الأكاديمي",
+   "bytes": 19584
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "zh-c1-day30r-039",
+   "zh": "研究结果表明，两者之间存在显著的相关性。",
+   "pinyin": "Yánjiū jiéguǒ biǎomíng, liǎngzhě zhījiān cúnzài xiǎnzhù de xiāngguānxìng.",
+   "ar": "نتايج البحث بينت إن في علاقة واضحة بين الاتنين",
+   "bytes": 36864
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "zh-c1-day30r-040",
+   "zh": "与以往研究相比，本研究的结论更为乐观。",
+   "pinyin": "Yǔ yǐwǎng yánjiū xiāngbǐ, běn yánjiū de jiélùn gèng wèi lèguān.",
+   "ar": "مقارنة بالدراسات السابقة، استنتاجات البحث ده أكتر تفاؤل",
+   "bytes": 33024
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "zh-c1-day30r-041",
+   "zh": "数据分析显示，趋势正在发生根本性的转变。",
+   "pinyin": "Shùjù fēnxī xiǎnshì, qūshì zhèngzài fāshēng gēnběnxìng de zhuǎnbiàn.",
+   "ar": "تحليل البيانات بين إن الاتجاه بيتحول بشكل جذري",
+   "bytes": 37248
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "zh-c1-day30r-042",
+   "zh": "实验数据有力地支持了这一理论。",
+   "pinyin": "Shíyàn shùjù yǒu lì dì zhīchí le zhè yì lǐlùn.",
+   "ar": "البيانات التجريبية دعمت النظرية دي بقوة",
+   "bytes": 28032
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "zh-c1-day30r-043",
+   "zh": "学者们对此问题尚未达成共识。",
+   "pinyin": "Xuézhěmen duì cǐ wèntí shàngwèi dáchéng gòngshí.",
+   "ar": "الباحثين لسه متفقوش على إجابة للسؤال ده",
+   "bytes": 26304
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "zh-c1-day30r-044",
+   "zh": "实证研究证实了模型的有效性。",
+   "pinyin": "Shízhèng yánjiū zhèngshí le móxíng de yǒu xiàoxìng.",
+   "ar": "الدراسة التطبيقية أكدت إن النموذج فعال",
+   "bytes": 27264
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "zh-c1-day30r-045",
+   "zh": "第八天：精细动词结构。",
+   "pinyin": "Dì bātiān: jīngxì dòngcí jiégòu.",
+   "ar": "اليوم 8 : تراكيب فعلية دقيقة",
+   "bytes": 26304
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "zh-c1-day30r-046",
+   "zh": "这份报告我已经看了三遍了。",
+   "pinyin": "Zhèfèn bàogào wǒ yǐjīng kàn le sānbiàn le.",
+   "ar": "التقرير ده أنا قريته تلات مرات خلاص",
+   "bytes": 20352
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "zh-c1-day30r-047",
+   "zh": "她把房间收拾得干干净净。",
+   "pinyin": "Tā bǎ fángjiān shōushí de gàngàn jìngjìng.",
+   "ar": "هي رتبت الأوضة وخلاتها نضيفة تماما",
+   "bytes": 23424
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "zh-c1-day30r-048",
+   "zh": "他把一生都献给了教育事业。",
+   "pinyin": "Tā bǎ yì shēng dōu xiàngěi le jiàoyù shìyè.",
+   "ar": "هو كرس حياته كلها للتعليم",
+   "bytes": 20352
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "zh-c1-day30r-049",
+   "zh": "孩子们在公园里玩得满头大汗。",
+   "pinyin": "Háizimen zài gōngyuán lǐ wán de mǎntóu dàhán.",
+   "ar": "الأطفال كانوا بيلعبوا في الحديقة لحد ما عرقوا",
+   "bytes": 27264
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "zh-c1-day30r-050",
+   "zh": "我们要把有限的时间用在最重要的事情上。",
+   "pinyin": "Wǒmen yào bǎ yǒu xiàn de shíjiān yòng zài zuì zhòngyào de shìqíng shàng.",
+   "ar": "لازم نستخدم وقتنا المحدود في أهم الحاجات",
+   "bytes": 30912
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "zh-c1-day30r-051",
+   "zh": "这种植物适合在温暖潮湿的环境中生长。",
+   "pinyin": "Zhèzhǒng zhíwù shìhé zài wēnnuǎn cháoshī de huánjìng zhōng shēngzhǎng.",
+   "ar": "النبات ده بيكبر في البيئة الدافية الرطبة",
+   "bytes": 34752
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "zh-c1-day30r-052",
+   "zh": "第九天：高级经济。",
+   "pinyin": "Dì jiǔtiān: gāojí jīngjì.",
+   "ar": "اليوم 9 : الاقتصاد المتقدم",
+   "bytes": 20928
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "zh-c1-day30r-053",
+   "zh": "央行通过调整利率来稳定金融市场。",
+   "pinyin": "Yāngháng tōngguò tiáozhěng lìlǜ lái wěndìng jīnróng shìchǎng.",
+   "ar": "البنك المركزي بيعدل أسعار الفايدة علشان يثبت السوق المالية",
+   "bytes": 31872
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "zh-c1-day30r-054",
+   "zh": "政府出台了一系列刺激消费的政策。",
+   "pinyin": "Zhèngfǔ chūtái le yí xìliè cìjī xiāofèi de zhèngcè.",
+   "ar": "الحكومة أصدرت سلسلة سياسات لتحفيز الاستهلاك",
+   "bytes": 28992
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "zh-c1-day30r-055",
+   "zh": "财政赤字过大会制约经济发展。",
+   "pinyin": "Cáizhèng chìzì guò dàhuì zhìyuē jīngjì fāzhǎn.",
+   "ar": "العجز المالي الكبير بيعيق التنمية الاقتصادية",
+   "bytes": 25728
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "zh-c1-day30r-056",
+   "zh": "贸易摩擦给全球经济蒙上了阴影。",
+   "pinyin": "Màoyì mócā gěi quánqiú jīngjì méngshàng le yīnyǐng.",
+   "ar": "الخلافات التجارية رمت بظلها على الاقتصاد العالمي",
+   "bytes": 29568
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "zh-c1-day30r-057",
+   "zh": "结构性改革是经济转型的必由之路。",
+   "pinyin": "Jiégòuxìng gǎigé shì jīngjì zhuǎnxíng de bìyóu zhīlù.",
+   "ar": "الإصلاح الهيكلي هو الطريق الوحيد للتحول الاقتصادي",
+   "bytes": 30144
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "zh-c1-day30r-058",
+   "zh": "资本市场在资源配置中发挥着重要作用。",
+   "pinyin": "Zīběn shìchǎng zài zīyuán pèizhì zhōng fāhuī zhe zhòngyào zuòyòng.",
+   "ar": "سوق المال بيلعب دور مهم في توزيع الموارد",
+   "bytes": 29568
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "zh-c1-day30r-059",
+   "zh": "第十天：法律与贸易。",
+   "pinyin": "Dì shítiān: fǎlǜ yǔ màoyì.",
+   "ar": "اليوم 10 : القانون والتجارة",
+   "bytes": 23424
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "zh-c1-day30r-060",
+   "zh": "知识产权保护是国际合作的基石。",
+   "pinyin": "Zhīshí chǎnquán bǎohù shì guójì hézuò de jīshí.",
+   "ar": "حماية الملكية الفكرية هي حجر أساس التعاون الدولي",
+   "bytes": 30144
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "zh-c1-day30r-061",
+   "zh": "公司因违约被判支付巨额赔偿。",
+   "pinyin": "Gōngsī yīn wéiyuē bèipàn zhīfù jùé péicháng.",
+   "ar": "الشركة اتحكم عليها تدفع تعويض ضخم علشان خالفت العقد",
+   "bytes": 28032
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "zh-c1-day30r-062",
+   "zh": "反倾销措施旨在保护国内产业。",
+   "pinyin": "Fǎnqīngxiāo cuòshī zhǐzài bǎohù guónèi chǎnyè.",
+   "ar": "إجراءات مكافحة الإغراق هدفها حماية الصناعة المحلية",
+   "bytes": 30144
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "zh-c1-day30r-063",
+   "zh": "根据法律规定，消费者享有退货的权利。",
+   "pinyin": "Gēnjù fǎlǜ guīdìng, xiāofèizhě xiǎngyǒu tuìhuò de quánlì.",
+   "ar": "حسب القانون، للمستهلك الحق في إرجاع البضاعة",
+   "bytes": 32448
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "zh-c1-day30r-064",
+   "zh": "这部法律的出台填补了行业监管的空白。",
+   "pinyin": "Zhèbù fǎlǜ de chūtái tiánbǔ le hángyè jiānguǎn de kòngbái.",
+   "ar": "صدور القانون ده ملأ فراغ في مراقبة القطاع",
+   "bytes": 31104
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "zh-c1-day30r-065",
+   "zh": "诚信守法是企业长久发展的根本。",
+   "pinyin": "Chéngxìn shǒufǎ shì qǐyè chángjiǔ fāzhǎn de gēnběn.",
+   "ar": "الأمانة واحترام القانون هي أساس بقاء الشركة",
+   "bytes": 29184
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "zh-c1-day30r-066",
+   "zh": "第十一天：健康与社会。",
+   "pinyin": "Dì shí yì tiān: jiànkāng yǔ shèhuì.",
+   "ar": "اليوم 11 : الصحة والمجتمع",
+   "bytes": 26304
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "zh-c1-day30r-067",
+   "zh": "预防医学的普及大大降低了疾病的发病率。",
+   "pinyin": "Yùfáng yīxué de pǔjí dàdà jiàngdī le jíbìng de fābìnglǜ.",
+   "ar": "انتشار الطب الوقائي قلل معدلات الإصابة بالأمراض بشكل كبير",
+   "bytes": 31488
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "zh-c1-day30r-068",
+   "zh": "远程医疗为偏远地区的患者带来了便利。",
+   "pinyin": "Yuǎnchéng yīliáo wèi piānyuǎn dìqū de huànzhě dàilái le biànlì.",
+   "ar": "الطب عن بعد سهل على المرضى في المناطق النائية",
+   "bytes": 34368
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "zh-c1-day30r-069",
+   "zh": "过度使用抗生素会导致细菌产生耐药性。",
+   "pinyin": "Guòdù shǐyòng kàngshēngsù huì dǎozhì xìjūn chǎnshēng nàiyàoxìng.",
+   "ar": "الإفراط في استخدام المضادات الحيوية بيخلي البكتيريا تقاومها",
+   "bytes": 32448
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "zh-c1-day30r-070",
+   "zh": "疫苗的研发需要长期而艰巨的努力。",
+   "pinyin": "Yìmiáo de yánfā xūyào chángqī ér jiānjù de nǔlì.",
+   "ar": "تطوير اللقاحات محتاج مجهود طويل وصعب",
+   "bytes": 32832
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "zh-c1-day30r-071",
+   "zh": "环境污染已成为威胁公众健康的重要因素。",
+   "pinyin": "Huánjìng wūrǎn yǐ chéngwéi wēixié gōngzhòng jiànkāng de zhòngyào yīnsù.",
+   "ar": "تلوث البيئة بقى عامل كبير بيهدد الصحة العامة",
+   "bytes": 38592
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "zh-c1-day30r-072",
+   "zh": "睡眠不足会影响人的认知能力。",
+   "pinyin": "Shuìmián bùzú huì yǐngxiǎng rén de rènzhī nénglì.",
+   "ar": "قلة النوم بتأثر على القدرات الذهنية",
+   "bytes": 27072
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "zh-c1-day30r-073",
+   "zh": "第十三天：政治与社会。",
+   "pinyin": "Dì shísāntiān: zhèngzhì yǔ shèhuì.",
+   "ar": "اليوم 13 : السياسة والمجتمع",
+   "bytes": 27264
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "zh-c1-day30r-074",
+   "zh": "这项改革旨在提高政府的透明度和问责制。",
+   "pinyin": "Zhèxiàng gǎigé zhǐzài tígāo zhèngfǔ de tòumíngdù hé wènzézhì.",
+   "ar": "الإصلاح ده هدفه زيادة شفافية الحكومة ومحاسبتها",
+   "bytes": 34944
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "zh-c1-day30r-075",
+   "zh": "腐败问题侵蚀着社会的肌体，必须坚决打击。",
+   "pinyin": "Fǔbài wèntí qīnshí zhe shèhuì de jītǐ, bìxū jiānjué dǎjī.",
+   "ar": "الفساد بينخر في جسم المجتمع ولازم يتضرب بقوة",
+   "bytes": 36288
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "zh-c1-day30r-076",
+   "zh": "权力应当受到制度的约束和监督。",
+   "pinyin": "Quánlì yīngdāng shòudào zhìdù de yuēshù hé jiāndū.",
+   "ar": "السلطة لازم تتقيد بالنظام والرقابة",
+   "bytes": 30144
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "zh-c1-day30r-077",
+   "zh": "基层选举激发了村民参与公共事务的热情。",
+   "pinyin": "Jīcéng xuǎnjǔ jīfā le cūnmín cānyù gōnggòng shìwù de rèqíng.",
+   "ar": "الانتخابات المحلية حمست أهل القرية يشاركوا في الشأن العام",
+   "bytes": 33024
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "zh-c1-day30r-078",
+   "zh": "民族团结是社会稳定的重要保障。",
+   "pinyin": "Mínzú tuánjié shì shèhuì wěndìng de zhòngyào bǎozhàng.",
+   "ar": "الوحدة الوطنية ضمانة مهمة للاستقرار الاجتماعي",
+   "bytes": 26304
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "zh-c1-day30r-079",
+   "zh": "教育公平是社会公平的重要起点。",
+   "pinyin": "Jiàoyù gōngpíng shì shèhuì gōngpíng de zhòngyào qǐdiǎn.",
+   "ar": "تكافؤ الفرص في التعليم هو بداية العدالة الاجتماعية",
+   "bytes": 30912
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "zh-c1-day30r-080",
+   "zh": "第十四天：科学与研究。",
+   "pinyin": "Dì shísìtiān: kēxué yǔ yánjiū.",
+   "ar": "اليوم 14 : العلوم والبحث",
+   "bytes": 24384
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "zh-c1-day30r-081",
+   "zh": "这项发现彻底改变了人类对宇宙的认识。",
+   "pinyin": "Zhèxiàng fāxiàn chèdǐ gǎibiàn le rénlèi duì yǔzhòu de rènshí.",
+   "ar": "الاكتشاف ده غير فهم البشر للكون تماما",
+   "bytes": 28224
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "zh-c1-day30r-082",
+   "zh": "跨学科合作往往能碰撞出创新的火花。",
+   "pinyin": "Kuàxuékē hézuò wǎngwǎng néng pèngzhuàng chū chuàngxīn de huǒhuā.",
+   "ar": "التعاون بين التخصصات بيطلع شرارات ابتكار",
+   "bytes": 33408
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "zh-c1-day30r-083",
+   "zh": "科研经费的合理分配直接影响研究的产出。",
+   "pinyin": "Kēyán jīngfèi de hélǐ fēnpèi zhíjiē yǐngxiǎng yánjiū de chǎnchū.",
+   "ar": "التوزيع العادل لميزانية البحث بيأثر مباشرة على نتايجه",
+   "bytes": 38208
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "zh-c1-day30r-084",
+   "zh": "基因编辑技术引发了广泛的伦理争议。",
+   "pinyin": "Jīyīn biānjí jìshù yǐnfā le guǎngfàn de lúnlǐ zhēngyì.",
+   "ar": "تقنية تعديل الجينات فتحت جدل أخلاقي واسع",
+   "bytes": 33024
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "zh-c1-day30r-085",
+   "zh": "这项研究为解决全球性问题提供了新的思路。",
+   "pinyin": "Zhèxiàng yánjiū wèi jiějué quánqiúxìng wèntí tígōng le xīn de sīlù.",
+   "ar": "البحث ده قدم طريقة تفكير جديدة لحل مشكلة عالمية",
+   "bytes": 33024
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "zh-c1-day30r-086",
+   "zh": "年轻科学家应当敢于挑战权威的观点。",
+   "pinyin": "Niánqīng kēxuéjiā yīngdāng gǎnyú tiǎozhàn quánwēi de guāndiǎn.",
+   "ar": "العلماء الشباب لازم يكون عندهم الجرأة يتحدوا الأراء السائدة",
+   "bytes": 31872
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "zh-c1-day30r-087",
+   "zh": "第十五天：文学与写作。",
+   "pinyin": "Dì shíwǔtiān: wénxué yǔ xiězuò.",
+   "ar": "اليوم 15 : الأدب والكتابة",
+   "bytes": 24768
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "zh-c1-day30r-088",
+   "zh": "好的作品能够超越时间和空间的限制。",
+   "pinyin": "Hǎo de zuòpǐn nénggòu chāoyuè shíjiān hé kōngjiān de xiànzhì.",
+   "ar": "العمل الأدبي الكويس بيتخطى حدود الزمان والمكان",
+   "bytes": 34752
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "zh-c1-day30r-089",
+   "zh": "文学批评应当建设性地引导创作。",
+   "pinyin": "Wénxué pīpíng yīngdāng jiànshèxìng dì yǐndǎo chuàngzuò.",
+   "ar": "النقد الأدبي لازم يوجه الإبداع بشكل بناء",
+   "bytes": 30144
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "zh-c1-day30r-090",
+   "zh": "散文以自由的形式抒发作者的情感。",
+   "pinyin": "Sǎnwén yǐ zìyóu de xíngshì shūfā zuòzhě de qínggǎn.",
+   "ar": "النثر بيعبر عن مشاعر الكاتب بشكل حر",
+   "bytes": 29184
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "zh-c1-day30r-091",
+   "zh": "诗歌是语言最凝练、最纯粹的艺术形式。",
+   "pinyin": "Shīgē shì yǔyán zuì níngliàn, zuì chúncuì de yìshù xíngshì.",
+   "ar": "الشعر أنقى وأكتر صورة فنية مركزة للغة",
+   "bytes": 32832
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "zh-c1-day30r-092",
+   "zh": "翻译是两种文化之间的桥梁。",
+   "pinyin": "Fānyì shì liǎngzhǒng wénhuà zhījiān de qiáoliáng.",
+   "ar": "الترجمة جسر بين ثقافتين",
+   "bytes": 26112
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "zh-c1-day30r-093",
+   "zh": "民间故事承载着一个民族的集体记忆。",
+   "pinyin": "Mínjiān gùshì chéngzài zhe yì ge mínzú de jítǐ jìyì.",
+   "ar": "الحكايات الشعبية شايلة الذاكرة الجماعية للشعب",
+   "bytes": 29952
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "zh-c1-day30r-094",
+   "zh": "第十六天：高级环境。",
+   "pinyin": "Dì shíliù tiān: gāojí huánjìng.",
+   "ar": "اليوم 16 : البيئة المتقدمة",
+   "bytes": 26304
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "zh-c1-day30r-095",
+   "zh": "碳中和目标需要全球各国的共同努力。",
+   "pinyin": "Tànzhōng hé mùbiāo xūyào quánqiú gèguó de gòngtóng nǔlì.",
+   "ar": "هدف الحياد الكربوني محتاج تعاون كل الدول",
+   "bytes": 33024
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "zh-c1-day30r-096",
+   "zh": "塑料污染对海洋生物构成了严重的威胁。",
+   "pinyin": "Sùliào wūrǎn duì hǎiyáng shēngwù gòuchéng le yánzhòng de wēixié.",
+   "ar": "تلوث البلاستيك بيهدد الكائنات البحرية بشكل خطير",
+   "bytes": 34752
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "zh-c1-day30r-097",
+   "zh": "生态保护需要每个人的参与和担当。",
+   "pinyin": "Shēngtài bǎohù xūyào měi ge rén de cānyù hé dāndāng.",
+   "ar": "حماية البيئة محتاجة مشاركة ومسؤولية كل واحد",
+   "bytes": 28224
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "zh-c1-day30r-098",
+   "zh": "过度捕捞已经导致海洋资源濒临枯竭。",
+   "pinyin": "Guòdù bǔlāo yǐjīng dǎozhì hǎiyáng zīyuán bīnlín kūjié.",
+   "ar": "الصيد الجائر خللى الثروة البحرية على وشك النفاد",
+   "bytes": 31488
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "zh-c1-day30r-099",
+   "zh": "极端天气事件的频发敲响了气候变化的警钟。",
+   "pinyin": "Jíduān tiānqì shìjiàn de pínfā qiāoxiǎng le qìhòu biànhuà de jǐngzhōng.",
+   "ar": "تكرار الظواهر الجوية المتطرفة بيدق ناقوس خطر المناخ",
+   "bytes": 33984
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "zh-c1-day30r-100",
+   "zh": "循环经济的模式能够最大限度地减少浪费。",
+   "pinyin": "Xúnhuán jīngjì de móshì nénggòu zuì dà xiàndù dì jiǎnshǎo làngfèi.",
+   "ar": "نموذج الاقتصاد الدائري بيقلل الهدر لأقصى حد",
+   "bytes": 34752
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "zh-c1-day30r-101",
+   "zh": "第十七天：思想与沉思。",
+   "pinyin": "Dì shíqī tiān: sīxiǎng yǔ chénsī.",
+   "ar": "اليوم 17 : الأفكار والتأمل",
+   "bytes": 26112
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "zh-c1-day30r-102",
+   "zh": "真正的智慧是知道自己的无知。",
+   "pinyin": "Zhēnzhèng de zhìhuì shì zhīdào zìjǐ de wúzhī.",
+   "ar": "الحكمة الحقيقية هي إنك تعرف إنك مش عارف",
+   "bytes": 27072
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "zh-c1-day30r-103",
+   "zh": "真理往往掌握在少数人的手中。",
+   "pinyin": "Zhēnlǐ wǎngwǎng zhǎngwò zài shǎoshù rén de shǒuzhōng.",
+   "ar": "الحقيقة غالبا بتكون مع القلة",
+   "bytes": 25344
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "zh-c1-day30r-104",
+   "zh": "时间是世界上最公平的资源。",
+   "pinyin": "Shíjiān shì shìjiè shàng zuì gōngpíng de zīyuán.",
+   "ar": "الوقت هو أكتر مورد عادل في الدنيا",
+   "bytes": 26688
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "zh-c1-day30r-105",
+   "zh": "人生的意义需要自己去创造和赋予。",
+   "pinyin": "Rénshēng de yìyì xūyào zìjǐ qù chuàngzào hé fùyǔ.",
+   "ar": "معنى الحياة محتاج تخلقه وتديه بنفسك",
+   "bytes": 28032
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "zh-c1-day30r-106",
+   "zh": "内心的平静来自于对生活的接纳。",
+   "pinyin": "Nèixīn de píngjìng láizì yú duì shēnghuó de jiēnà.",
+   "ar": "السلام الداخلي بييجي من تقبل الحياة",
+   "bytes": 33024
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "zh-c1-day30r-107",
+   "zh": "变化是宇宙间唯一不变的规律。",
+   "pinyin": "Biànhuà shì yǔzhòu jiān wéiyī bú biàn de guīlǜ.",
+   "ar": "التغيير هو القانون الوحيد الثابت في الكون",
+   "bytes": 26688
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "zh-c1-day30r-108",
+   "zh": "第十九天：媒体与信息。",
+   "pinyin": "Dì shíjiǔ tiān: méitǐ yǔ xìnxī.",
+   "ar": "اليوم 19 : الإعلام والمعلومات",
+   "bytes": 26112
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "zh-c1-day30r-109",
+   "zh": "虚假信息的传播速度远远超过了真相。",
+   "pinyin": "Xūjiǎ xìnxī de chuánbō sùdù yuǎnyuǎn chāoguò le zhēnxiàng.",
+   "ar": "الأخبار الكاذبة بتنتشر أسرع بكتير من الحقيقة",
+   "bytes": 30528
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "zh-c1-day30r-110",
+   "zh": "深度报道能够帮助公众理解复杂的社会问题。",
+   "pinyin": "Shēndù bàodào nénggòu bāngzhù gōngzhòng lǐjiě fùzá de shèhuì wèntí.",
+   "ar": "التقارير المعمقة بتساعد الناس تفهم القضايا المعقدة",
+   "bytes": 38784
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "zh-c1-day30r-111",
+   "zh": "信息过载让人们的注意力变得越来越分散。",
+   "pinyin": "Xìnxī guòzài ràng rénmen de zhùyìlì biànde yuèláiyuè fēnsàn.",
+   "ar": "تخمة المعلومات خلت تركيز الناس يتشتت",
+   "bytes": 30144
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "zh-c1-day30r-112",
+   "zh": "新闻报道应当坚持客观、公正、真实的原则。",
+   "pinyin": "Xīnwén bàodào yīngdāng jiānchí kèguān, gōngzhèng, zhēnshí de yuánzé.",
+   "ar": "التغطية الصحفية لازم تلتزم بالموضوعية والنزاهة والحقيقة",
+   "bytes": 39744
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "zh-c1-day30r-113",
+   "zh": "社交媒体的匿名性助长了网络暴力的蔓延。",
+   "pinyin": "Shèjiāo méitǐ de nìmíngxìng zhùzhǎng le wǎngluò bàolì de mànyán.",
+   "ar": "إخفاء الهوية على السوشيال ميديا ساعد على انتشار التنمر",
+   "bytes": 36672
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "zh-c1-day30r-114",
+   "zh": "公众有权获得真实、全面的信息。",
+   "pinyin": "Gōngzhòng yǒu quán huòdé zhēnshí, quánmiàn de xìnxī.",
+   "ar": "الجمهور ليه الحق يوصله معلومات صحيحة وكاملة",
+   "bytes": 30144
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "zh-c1-day30r-115",
+   "zh": "第二十天：高等教育。",
+   "pinyin": "Dì èr shítiān: gāoděng jiàoyù.",
+   "ar": "اليوم 20 : التعليم العالي",
+   "bytes": 21504
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "zh-c1-day30r-116",
+   "zh": "大学应当成为思想自由和学术独立的殿堂。",
+   "pinyin": "Dàxué yīngdāng chéngwéi sīxiǎng zìyóu hé xuéshù dúlì de diàntáng.",
+   "ar": "الجامعة المفروض تبقى معقل حرية الفكر واستقلال البحث",
+   "bytes": 37824
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "zh-c1-day30r-117",
+   "zh": "在线教育的发展打破了传统课堂的时空限制。",
+   "pinyin": "Zài xiànjiàoyù de fāzhǎn dǎpò le chuántǒng kètáng de shíkōng xiànzhì.",
+   "ar": "التعليم عن بعد كسر حدود الزمان والمكان للفصول التقليدية",
+   "bytes": 38784
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "zh-c1-day30r-118",
+   "zh": "跨学科培养能够提升学生的综合能力。",
+   "pinyin": "Kuàxuékē péiyǎng nénggòu tíshēng xuéshēng de zōnghé nénglì.",
+   "ar": "الدراسة بين التخصصات بترفع قدرات الطالب المتنوعة",
+   "bytes": 28224
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "zh-c1-day30r-119",
+   "zh": "产学研结合是培养应用型人才的有效途径。",
+   "pinyin": "Chǎnxuéyán jiéhé shì péiyǎng yìngyòngxíng réncái de yǒu xiàotújìng.",
+   "ar": "الربط بين الجامعة والصناعة والبحث طريق فعال لتخريج كوادر تطبيقية",
+   "bytes": 35904
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "zh-c1-day30r-120",
+   "zh": "终身学习已经成为现代社会的必然要求。",
+   "pinyin": "Zhōngshēn xuéxí yǐjīng chéngwéi xiàndài shèhuì de bìrán yāoqiú.",
+   "ar": "التعلم مدى الحياة بقى مطلب أساسي في المجتمع العصري",
+   "bytes": 31104
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "zh-c1-day30r-121",
+   "zh": "图书馆是大学的心脏，知识的宝库。",
+   "pinyin": "Túshūguǎn shì dàxué de xīnzàng, zhīshí de bǎokù.",
+   "ar": "المكتبة هي قلب الجامعة وكنز المعرفة",
+   "bytes": 29568
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "zh-c1-day30r-122",
+   "zh": "第二十一天：历史与记忆。",
+   "pinyin": "Dì èrshí yì tiān: lìshǐ yǔ jìyì.",
+   "ar": "اليوم 21 : التاريخ والذاكرة",
+   "bytes": 26688
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "zh-c1-day30r-123",
+   "zh": "忘记历史就意味着背叛。",
+   "pinyin": "Wàngjì lìshǐ jiù yìwèizhe bèipàn.",
+   "ar": "نسيان التاريخ معناه الخيانة",
+   "bytes": 23232
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "zh-c1-day30r-124",
+   "zh": "历史的车轮滚滚向前，不可阻挡。",
+   "pinyin": "Lìshǐ de chēlún gǔngǔn xiàngqián, bù kě zǔdǎng.",
+   "ar": "عجلة التاريخ بتتحرك قدام ومحدش يقدر يوقفها",
+   "bytes": 30144
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "zh-c1-day30r-125",
+   "zh": "历史的经验值得总结，历史的教训更需铭记。",
+   "pinyin": "Lìshǐ de jīngyàn zhíde zǒngjié, lìshǐ de jiàoxùn gèng xū míngjì.",
+   "ar": "دروس التاريخ تتلخص، وعبره لازم تتفتكر",
+   "bytes": 42048
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "zh-c1-day30r-126",
+   "zh": "每一个时代都有其独特的使命和挑战。",
+   "pinyin": "Měi yì ge shídài dōu yǒu qí dútè de shǐmìng hé tiǎozhàn.",
+   "ar": "كل عصر ليه رسالته وتحدياته الخاصة",
+   "bytes": 32448
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "zh-c1-day30r-127",
+   "zh": "历史教育能够培养年轻人的家国情怀。",
+   "pinyin": "Lìshǐ jiàoyù nénggòu péiyǎng niánqīngrén de jiāguó qínghuái.",
+   "ar": "التعليم التاريخي بيغرس حب الوطن في الشباب",
+   "bytes": 31872
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "zh-c1-day30r-128",
+   "zh": "传统节日是民族文化记忆的活化石。",
+   "pinyin": "Chuántǒng jiérì shì mínzú wénhuà jìyì de huóhuàshí.",
+   "ar": "الأعياد التقليدية حفريات حية للذاكرة الثقافية",
+   "bytes": 34368
+  },
+  {
+   "line": 129,
+   "file": "day30-line129.mp3",
+   "sentence_id": "zh-c1-day30r-129",
+   "zh": "第二十二天：艺术与文化。",
+   "pinyin": "Dì èrshíèr tiān: yìshù yǔ wénhuà.",
+   "ar": "اليوم 22 : الفن والثقافة",
+   "bytes": 31104
+  },
+  {
+   "line": 130,
+   "file": "day30-line130.mp3",
+   "sentence_id": "zh-c1-day30r-130",
+   "zh": "文化的多样性是人类共同的财富。",
+   "pinyin": "Wénhuà de duōyàngxìng shì rénlèi gòngtóng de cáifù.",
+   "ar": "تنوع الثقافات كنز مشترك للبشرية",
+   "bytes": 31104
+  },
+  {
+   "line": 131,
+   "file": "day30-line131.mp3",
+   "sentence_id": "zh-c1-day30r-131",
+   "zh": "文化自信是一个民族最深沉、最持久的力量。",
+   "pinyin": "Wénhuà zìxìn shì yì ge mínzú zuì shēnchén, zuì chíjiǔ de lìliàng.",
+   "ar": "الثقة الثقافية هي أعمق وأدوم قوة لأي أمة",
+   "bytes": 38784
+  },
+  {
+   "line": 132,
+   "file": "day30-line132.mp3",
+   "sentence_id": "zh-c1-day30r-132",
+   "zh": "文化交流促进了不同民族之间的理解。",
+   "pinyin": "Wénhuà jiāoliú cùjìn le bù tóng mínzú zhījiān de lǐjiě.",
+   "ar": "التبادل الثقافي بيعمق التفاهم بين الشعوب",
+   "bytes": 32448
+  },
+  {
+   "line": 133,
+   "file": "day30-line133.mp3",
+   "sentence_id": "zh-c1-day30r-133",
+   "zh": "音乐是跨越国界的通用语言。",
+   "pinyin": "Yīnyuè shì kuàyuè guójiè de tōngyòng yǔyán.",
+   "ar": "الموسيقى لغة عالمية بتتخطى الحدود",
+   "bytes": 24768
+  },
+  {
+   "line": 134,
+   "file": "day30-line134.mp3",
+   "sentence_id": "zh-c1-day30r-134",
+   "zh": "艺术教育能够陶冶情操，提升审美素养。",
+   "pinyin": "Yìshù jiàoyù nénggòu táoyě qíngcāo, tíshēng shěnměi sùyǎng.",
+   "ar": "التعليم الفني بيصقل الروح ويرفع الذوق الجمالي",
+   "bytes": 37824
+  },
+  {
+   "line": 135,
+   "file": "day30-line135.mp3",
+   "sentence_id": "zh-c1-day30r-135",
+   "zh": "当代艺术反映了时代的焦虑和困惑。",
+   "pinyin": "Dāngdài yìshù fǎnyìng le shídài de jiāolǜ hé kùnhuò.",
+   "ar": "الفن المعاصر بيعكس قلق وحيرة العصر",
+   "bytes": 31104
+  },
+  {
+   "line": 136,
+   "file": "day30-line136.mp3",
+   "sentence_id": "zh-c1-day30r-136",
+   "zh": "第二十三天：工作与职业。",
+   "pinyin": "Dì èrshísān tiān: gōngzuò yǔ zhíyè.",
+   "ar": "اليوم 23 : العمل والمهنة",
+   "bytes": 25728
+  },
+  {
+   "line": 137,
+   "file": "day30-line137.mp3",
+   "sentence_id": "zh-c1-day30r-137",
+   "zh": "工作与生活的平衡是现代人追求的目标。",
+   "pinyin": "Gōngzuò yǔ shēnghuó de pínghéng shì xiàndàirén zhuīqiú de mùbiāo.",
+   "ar": "التوازن بين الشغل والحياة هو هدف الإنسان العصري",
+   "bytes": 32832
+  },
+  {
+   "line": 138,
+   "file": "day30-line138.mp3",
+   "sentence_id": "zh-c1-day30r-138",
+   "zh": "工匠精神意味着精益求精，追求卓越。",
+   "pinyin": "Gōngjiàng jīngshén yìwèizhe jīngyì qiújīng, zhuīqiú zhuóyuè.",
+   "ar": "روح الحرفية معناها الإتقان والسعي للتميز",
+   "bytes": 32064
+  },
+  {
+   "line": 139,
+   "file": "day30-line139.mp3",
+   "sentence_id": "zh-c1-day30r-139",
+   "zh": "良好的职业道德是立身处世的根本。",
+   "pinyin": "Liánghǎo de zhíyè dàodé shì lìshēn chǔshì de gēnběn.",
+   "ar": "أخلاقيات المهنة الكويسة هي أساس التعامل في الدنيا",
+   "bytes": 36288
+  },
+  {
+   "line": 140,
+   "file": "day30-line140.mp3",
+   "sentence_id": "zh-c1-day30r-140",
+   "zh": "职业规划应当立足长远，脚踏实地。",
+   "pinyin": "Zhíyè guīhuà yīngdāng lìzú chángyuǎn, jiǎotà shídì.",
+   "ar": "التخطيط المهني لازم يبص لقدام ويكون واقعي",
+   "bytes": 33024
+  },
+  {
+   "line": 141,
+   "file": "day30-line141.mp3",
+   "sentence_id": "zh-c1-day30r-141",
+   "zh": "创新能力是职场竞争力的核心。",
+   "pinyin": "Chuàngxīn nénglì shì zhíchǎng jìngzhēnglì de héxīn.",
+   "ar": "القدرة على الابتكار هي قلب التنافسية المهنية",
+   "bytes": 29184
+  },
+  {
+   "line": 142,
+   "file": "day30-line142.mp3",
+   "sentence_id": "zh-c1-day30r-142",
+   "zh": "职业发展需要不断学习新技能。",
+   "pinyin": "Zhíyè fāzhǎn xūyào bú duàn xuéxí xīnjìnéng.",
+   "ar": "التطور المهني محتاج تعلم مهارات جديدة باستمرار",
+   "bytes": 25728
+  },
+  {
+   "line": 143,
+   "file": "day30-line143.mp3",
+   "sentence_id": "zh-c1-day30r-143",
+   "zh": "第二十五天：价值观与生活方式。",
+   "pinyin": "Dì èrshíwǔ tiān: jiàzhíguān yǔ shēnghuó fāngshì.",
+   "ar": "اليوم 25 : القيم وأنماط الحياة",
+   "bytes": 32448
+  },
+  {
+   "line": 144,
+   "file": "day30-line144.mp3",
+   "sentence_id": "zh-c1-day30r-144",
+   "zh": "简约的生活方式越来越受到年轻人的青睐。",
+   "pinyin": "Jiǎnyuē de shēnghuó fāngshì yuèláiyuè shòudào niánqīngrén de qīnglài.",
+   "ar": "أسلوب الحياة البسيط بيعجب الشباب أكتر فأكتر",
+   "bytes": 33792
+  },
+  {
+   "line": 145,
+   "file": "day30-line145.mp3",
+   "sentence_id": "zh-c1-day30r-145",
+   "zh": "低碳生活是一种负责任的环保态度。",
+   "pinyin": "Dītàn shēnghuó shì yì zhǒng fùzé rèn de huánbǎo tàidù.",
+   "ar": "الحياة منخفضة الكربون موقف مسؤول تجاه البيئة",
+   "bytes": 29952
+  },
+  {
+   "line": 146,
+   "file": "day30-line146.mp3",
+   "sentence_id": "zh-c1-day30r-146",
+   "zh": "读书是最低成本的高贵。",
+   "pinyin": "Dúshū shì zuì dī chéngběn de gāoguì.",
+   "ar": "القراية أرخص طريقة للرقي",
+   "bytes": 24768
+  },
+  {
+   "line": 147,
+   "file": "day30-line147.mp3",
+   "sentence_id": "zh-c1-day30r-147",
+   "zh": "知足常乐是一种生活的智慧。",
+   "pinyin": "Zhīzú chánglè shì yì zhǒng shēnghuó de zhìhuì.",
+   "ar": "الرضا بيجيب السعادة، ودي حكمة في العيش",
+   "bytes": 27264
+  },
+  {
+   "line": 148,
+   "file": "day30-line148.mp3",
+   "sentence_id": "zh-c1-day30r-148",
+   "zh": "时间比金钱更宝贵，应当倍加珍惜。",
+   "pinyin": "Shíjiān bǐ jīnqián gèng bǎoguì, yīngdāng bèijiā zhēnxī.",
+   "ar": "الوقت أغلى من الفلوس ولازم نحافظ عليه",
+   "bytes": 33792
+  },
+  {
+   "line": 149,
+   "file": "day30-line149.mp3",
+   "sentence_id": "zh-c1-day30r-149",
+   "zh": "慢生活倡导人们放慢脚步，享受生活。",
+   "pinyin": "Màn shēnghuó chàngdǎo rénmen fàngmàn jiǎobù, xiǎngshòu shēnghuó.",
+   "ar": "الحياة الهادية بتدعو الناس يمهلوا ويستمتعوا بالعيش",
+   "bytes": 35328
+  },
+  {
+   "line": 150,
+   "file": "day30-line150.mp3",
+   "sentence_id": "zh-c1-day30r-150",
+   "zh": "第二十六天：旅行与地理。",
+   "pinyin": "Dì èrshíliù tiān: lǚxíng yǔ dìlǐ.",
+   "ar": "اليوم 26 : السفر والجغرافيا",
+   "bytes": 25152
+  },
+  {
+   "line": 151,
+   "file": "day30-line151.mp3",
+   "sentence_id": "zh-c1-day30r-151",
+   "zh": "旅行的意义在于遇见不同的风景和人。",
+   "pinyin": "Lǚxíng de yìyì zài yú yùjiàn bù tóng de fēngjǐng hé rén.",
+   "ar": "معنى السفر في إنك تقابل مناظر وناس مختلفة",
+   "bytes": 29568
+  },
+  {
+   "line": 152,
+   "file": "day30-line152.mp3",
+   "sentence_id": "zh-c1-day30r-152",
+   "zh": "气候变化正在改变许多地区的自然面貌。",
+   "pinyin": "Qìhòu biànhuà zhèngzài gǎibiàn xǔduō dìqū de zìrán miànmào.",
+   "ar": "تغير المناخ بيغير ملامح الطبيعة في أماكن كتير",
+   "bytes": 33408
+  },
+  {
+   "line": 153,
+   "file": "day30-line153.mp3",
+   "sentence_id": "zh-c1-day30r-153",
+   "zh": "生态旅游倡导人与自然和谐共处。",
+   "pinyin": "Shēngtài lǚyóu chàngdǎo rényǔ zìrán hé xié gòngchǔ.",
+   "ar": "السياحة البيئية بتدعو للتعايش بين الإنسان والطبيعة",
+   "bytes": 30528
+  },
+  {
+   "line": 154,
+   "file": "day30-line154.mp3",
+   "sentence_id": "zh-c1-day30r-154",
+   "zh": "背包客崇尚自由自在、随遇而安的旅行方式。",
+   "pinyin": "Bēibāokè chóngshàng zìyóu zìzài, suíyù érān de lǚxíng fāngshì.",
+   "ar": "المسافر بحقيبة الظهر بيحب السفر الحر والتقبل",
+   "bytes": 35328
+  },
+  {
+   "line": 155,
+   "file": "day30-line155.mp3",
+   "sentence_id": "zh-c1-day30r-155",
+   "zh": "青藏高原被誉为世界屋脊。",
+   "pinyin": "Qīngcáng gāoyuán bèiyùwéi shìjiè wūjí.",
+   "ar": "هضبة التبت معروفة بسقف العالم",
+   "bytes": 25344
+  },
+  {
+   "line": 156,
+   "file": "day30-line156.mp3",
+   "sentence_id": "zh-c1-day30r-156",
+   "zh": "沙漠化威胁着许多干旱地区的生存环境。",
+   "pinyin": "Shāmòhuà wēixié zhe xǔduō gānhàn dìqū de shēngcún huánjìng.",
+   "ar": "التصحر بيهدد بيئة المعيشة في المناطق الجافة",
+   "bytes": 34944
+  },
+  {
+   "line": 157,
+   "file": "day30-line157.mp3",
+   "sentence_id": "zh-c1-day30r-157",
+   "zh": "第二十七天：细腻的情感。",
+   "pinyin": "Dì èrshíqī tiān: xìnì de qínggǎn.",
+   "ar": "اليوم 27 : العواطف الدقيقة",
+   "bytes": 25344
+  },
+  {
+   "line": 158,
+   "file": "day30-line158.mp3",
+   "sentence_id": "zh-c1-day30r-158",
+   "zh": "喜悦像春风，悄无声息地拂过心田。",
+   "pinyin": "Xǐyuè xiàng chūnfēng, qiāowú shēngxī dìfúguò xīntián.",
+   "ar": "الفرحة زي نسمة الربيع، بتعدي على القلب في هدوء",
+   "bytes": 38784
+  },
+  {
+   "line": 159,
+   "file": "day30-line159.mp3",
+   "sentence_id": "zh-c1-day30r-159",
+   "zh": "同理心是人与人之间最珍贵的桥梁。",
+   "pinyin": "Tónglǐ xīnshì rén yǔ rén zhījiān zuì zhēnguì de qiáoliáng.",
+   "ar": "التعاطف أغلى جسر بين البشر",
+   "bytes": 34368
+  },
+  {
+   "line": 160,
+   "file": "day30-line160.mp3",
+   "sentence_id": "zh-c1-day30r-160",
+   "zh": "爱是一种能力，需要不断地学习和培养。",
+   "pinyin": "Àishì yì zhǒng nénglì, xūyào bú duàn dì xuéxí hé péiyǎng.",
+   "ar": "الحب مهارة، محتاجة تتعلم وتتغذى",
+   "bytes": 34944
+  },
+  {
+   "line": 161,
+   "file": "day30-line161.mp3",
+   "sentence_id": "zh-c1-day30r-161",
+   "zh": "感激之情应当用行动来表达。",
+   "pinyin": "Gǎnjī zhīqíng yīngdāng yòng xíngdòng lái biǎodá.",
+   "ar": "الامتنان لازم يتعبر عنه بالأفعال",
+   "bytes": 26304
+  },
+  {
+   "line": 162,
+   "file": "day30-line162.mp3",
+   "sentence_id": "zh-c1-day30r-162",
+   "zh": "惊喜往往在不经意间降临。",
+   "pinyin": "Jīngxǐ wǎngwǎng zài bù jīngyì jiān jiànglín.",
+   "ar": "المفاجأة الحلوة بتيجي على غفلة",
+   "bytes": 23808
+  },
+  {
+   "line": 163,
+   "file": "day30-line163.mp3",
+   "sentence_id": "zh-c1-day30r-163",
+   "zh": "宁静的夜晚容易勾起人们的回忆。",
+   "pinyin": "Níngjìng de yèwǎn róngyì gōuqǐ rénmen de huíyì.",
+   "ar": "الليلة الهادية بتفكرك بالذكريات",
+   "bytes": 27072
+  },
+  {
+   "line": 164,
+   "file": "day30-line164.mp3",
+   "sentence_id": "zh-c1-day30r-164",
+   "zh": "第二十八天：谈判与说服。",
+   "pinyin": "Dì èrshíbā tiān: tánpàn yǔ shuōfú.",
+   "ar": "اليوم 28 : التفاوض والإقناع",
+   "bytes": 28992
+  },
+  {
+   "line": 165,
+   "file": "day30-line165.mp3",
+   "sentence_id": "zh-c1-day30r-165",
+   "zh": "说服他人的关键是站在对方的立场思考。",
+   "pinyin": "Shuōfú tā rén de guānjiàn shì zhàn zài duì fāng de lìchǎng sīkǎo.",
+   "ar": "مفتاح إقناع الآخرين إنك تفكر من موقفهم",
+   "bytes": 30144
+  },
+  {
+   "line": 166,
+   "file": "day30-line166.mp3",
+   "sentence_id": "zh-c1-day30r-166",
+   "zh": "用事实和数据说话是最有力的论证。",
+   "pinyin": "Yòng shìshí hé shùjù shuōhuà shì zuì yǒu lì de lùnzhèng.",
+   "ar": "الكلام بالحقايق والأرقام أقوى حجة",
+   "bytes": 28992
+  },
+  {
+   "line": 167,
+   "file": "day30-line167.mp3",
+   "sentence_id": "zh-c1-day30r-167",
+   "zh": "了解对方的需求是达成协议的前提。",
+   "pinyin": "Liǎojiě duì fāng de xūqiú shì dáchéng xiéyì de qiántí.",
+   "ar": "فهم احتياجات الطرف التاني شرط للوصول لاتفاق",
+   "bytes": 30528
+  },
+  {
+   "line": 168,
+   "file": "day30-line168.mp3",
+   "sentence_id": "zh-c1-day30r-168",
+   "zh": "谈判前的充分准备是成功的一半。",
+   "pinyin": "Tánpàn qián de chōngfèn zhǔnbèi shì chénggōng de yí bàn.",
+   "ar": "التحضير الكويس قبل التفاوض نص النجاح",
+   "bytes": 25728
+  },
+  {
+   "line": 169,
+   "file": "day30-line169.mp3",
+   "sentence_id": "zh-c1-day30r-169",
+   "zh": "双赢的结果需要双方都展现出诚意。",
+   "pinyin": "Shuāngyíng de jiéguǒ xūyào shuāngfāng dōu zhǎnxiànchū chéngyì.",
+   "ar": "النتيجة المربحة للطرفين محتاجة نوايا صادقة من الاتنين",
+   "bytes": 33024
+  },
+  {
+   "line": 170,
+   "file": "day30-line170.mp3",
+   "sentence_id": "zh-c1-day30r-170",
+   "zh": "提出替代方案能够打破谈判的僵局。",
+   "pinyin": "Tíchū tìdài fāngàn nénggòu dǎpò tánpàn de jiāngjú.",
+   "ar": "اقتراح بدائل بيكسر جمود التفاوض",
+   "bytes": 31104
+  },
+  {
+   "line": 171,
+   "file": "day30-line171.mp3",
+   "sentence_id": "zh-c1-day30r-171",
+   "zh": "第二十九天：科技与社会。",
+   "pinyin": "Dì èrshíjiǔ tiān: kējì yǔ shèhuì.",
+   "ar": "اليوم 29 : التكنولوجيا والمجتمع",
+   "bytes": 24192
+  },
+  {
+   "line": 172,
+   "file": "day30-line172.mp3",
+   "sentence_id": "zh-c1-day30r-172",
+   "zh": "技术的发展应当以人为本，服务于人类的福祉。",
+   "pinyin": "Jìshù de fāzhǎn yīngdāng yǐrén wèiběn, fúwù yú rénlèi de fúzhǐ.",
+   "ar": "تطور التكنولوجيا لازم يكون في خدمة الإنسان ورفاهيته",
+   "bytes": 38784
+  },
+  {
+   "line": 173,
+   "file": "day30-line173.mp3",
+   "sentence_id": "zh-c1-day30r-173",
+   "zh": "科技伦理是时代赋予我们的新课题。",
+   "pinyin": "Kējì lúnlǐ shì shídài fùyǔ wǒmen de xīn kètí.",
+   "ar": "أخلاقيات التكنولوجيا موضوع جديد فرضه العصر علينا",
+   "bytes": 29568
+  },
+  {
+   "line": 174,
+   "file": "day30-line174.mp3",
+   "sentence_id": "zh-c1-day30r-174",
+   "zh": "虚拟现实技术为教育和医疗开辟了新的可能。",
+   "pinyin": "Xūnǐ xiànshí jìshù wèi jiàoyù hé yīliáo kāipì le xīn de kěnéng.",
+   "ar": "الواقع الافتراضي فتح إمكانيات جديدة للتعليم والطب",
+   "bytes": 40512
+  },
+  {
+   "line": 175,
+   "file": "day30-line175.mp3",
+   "sentence_id": "zh-c1-day30r-175",
+   "zh": "科技的进步让天涯变成咫尺。",
+   "pinyin": "Kējì de jìnbù ràng tiānyá biànchéng zhǐchǐ.",
+   "ar": "تقدم التكنولوجيا خللى البعيد قريب",
+   "bytes": 27648
+  },
+  {
+   "line": 176,
+   "file": "day30-line176.mp3",
+   "sentence_id": "zh-c1-day30r-176",
+   "zh": "智能手机已经深度融入了人们的日常生活。",
+   "pinyin": "Zhìnéng shǒujī yǐjīng shēndù róngrù le rénmen de rìcháng shēnghuó.",
+   "ar": "الموبايلات الذكية اندمجت في حياة الناس اليومية بعمق",
+   "bytes": 32448
+  },
+  {
+   "line": 177,
+   "file": "day30-line177.mp3",
+   "sentence_id": "zh-c1-day30r-177",
+   "zh": "基因技术为治疗疑难杂症带来了希望。",
+   "pinyin": "Jīyīn jìshù wèi zhìliáo yínán zázhèng dàilái le xīwàng.",
+   "ar": "تقنيات الجينات جابت أمل لعلاج الأمراض المستعصية",
+   "bytes": 35904
+  },
+  {
+   "line": 178,
+   "file": "day30-line178.mp3",
+   "sentence_id": "zh-c1-day30r-178",
+   "zh": "完了。",
+   "pinyin": "Wán le.",
+   "ar": "كده خلصنا",
+   "bytes": 8448
+  }
+ ]
+}
