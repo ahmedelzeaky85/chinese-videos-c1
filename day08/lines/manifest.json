@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 8,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "zh-c1-day08-s01",
+   "zh": "他把会议安排得井井有条。",
+   "pinyin": "Tā bǎ huìyì ānpái de jǐngjǐng yǒutiáo.",
+   "ar": "هو نظم الاجتماع بشكل مرتب ومحكم",
+   "bytes": 21888
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "zh-c1-day08-s02",
+   "zh": "这份报告我已经看了三遍了。",
+   "pinyin": "Zhèfèn bàogào wǒ yǐjīng kàn le sānbiàn le.",
+   "ar": "التقرير ده أنا قريته تلات مرات خلاص",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "zh-c1-day08-s03",
+   "zh": "请大家把意见写在黑板上。",
+   "pinyin": "Qǐng dàjiā bǎ yìjiàn xiě zài hēibǎn shàng.",
+   "ar": "لو سمحتوا اكتبوا أراءكم على السبورة",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "zh-c1-day08-s04",
+   "zh": "他被公司派往海外工作。",
+   "pinyin": "Tā bèi gōngsī pàiwǎng hǎiwài gōngzuò.",
+   "ar": "الشركة بعته يشتغل بره البلاد",
+   "bytes": 20352
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "zh-c1-day08-s05",
+   "zh": "孩子们在公园里玩得满头大汗。",
+   "pinyin": "Háizimen zài gōngyuán lǐ wán de mǎntóu dàhán.",
+   "ar": "الأطفال كانوا بيلعبوا في الحديقة لحد ما عرقوا",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "zh-c1-day08-s06",
+   "zh": "这个问题值得我们深入地探讨。",
+   "pinyin": "Zhège wèntí zhíde wǒmen shēnrù dì tàntǎo.",
+   "ar": "المشكلة دي تستاهل نناقشها بعمق",
+   "bytes": 26688
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "zh-c1-day08-s07",
+   "zh": "她把房间收拾得干干净净。",
+   "pinyin": "Tā bǎ fángjiān shōushí de gàngàn jìngjìng.",
+   "ar": "هي رتبت الأوضة وخلاتها نضيفة تماما",
+   "bytes": 24384
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "zh-c1-day08-s08",
+   "zh": "老师耐心地把这个概念解释清楚了。",
+   "pinyin": "Lǎoshī nàixīn dì bǎ zhège gàiniàn jiěshì qīngchǔ le.",
+   "ar": "المعلم شرح المفهوم ده بصبر لحد ما اتوضح",
+   "bytes": 30912
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "zh-c1-day08-s09",
+   "zh": "我们要把有限的时间用在最重要的事情上。",
+   "pinyin": "Wǒmen yào bǎ yǒu xiàn de shíjiān yòng zài zuì zhòngyào de shìqíng shàng.",
+   "ar": "لازم نستخدم وقتنا المحدود في أهم الحاجات",
+   "bytes": 28608
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "zh-c1-day08-s10",
+   "zh": "这项规定实施以来，效果显著。",
+   "pinyin": "Zhèxiàng guīdìng shíshī yǐlái, xiàoguǒ xiǎnzhù.",
+   "ar": "من ساعة ما القانون ده اتطبق، نتايجه واضحة",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "zh-c1-day08-s11",
+   "zh": "他把一生都献给了教育事业。",
+   "pinyin": "Tā bǎ yì shēng dōu xiàngěi le jiàoyù shìyè.",
+   "ar": "هو كرس حياته كلها للتعليم",
+   "bytes": 24384
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "zh-c1-day08-s12",
+   "zh": "大家对这个消息感到既惊讶又兴奋。",
+   "pinyin": "Dàjiā duì zhège xiāoxī gǎndào jì jīngyà yòu xīngfèn.",
+   "ar": "الكل حس بالمفاجأة والحماس لما سمع الخبر",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "zh-c1-day08-s13",
+   "zh": "会议一直开到深夜才结束。",
+   "pinyin": "Huìyì yìzhí kāi dào shēnyè cái jiéshù.",
+   "ar": "الاجتماع فضل شغال لحد بالليل متأخر",
+   "bytes": 21888
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "zh-c1-day08-s14",
+   "zh": "这种植物适合在温暖潮湿的环境中生长。",
+   "pinyin": "Zhèzhǒng zhíwù shìhé zài wēnnuǎn cháoshī de huánjìng zhōng shēngzhǎng.",
+   "ar": "النبات ده بيكبر في البيئة الدافية الرطبة",
+   "bytes": 38208
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "zh-c1-day08-s15",
+   "zh": "年轻人应该勇于尝试，不怕失败。",
+   "pinyin": "Niánqīngrén yīnggāi yǒngyú chángshì, bú pà shībài.",
+   "ar": "الشباب لازم يكون عندهم الشجاعة يجربوا من غير خوف من الفشل",
+   "bytes": 26304
+  }
+ ]
+}

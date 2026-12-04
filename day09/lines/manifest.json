@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 9,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "zh-c1-day09-s01",
+   "zh": "通货膨胀导致居民购买力持续下降。",
+   "pinyin": "Tōnghuò péngzhàng dǎozhì jūmín gòumǎilì chíxù xiàjiàng.",
+   "ar": "التضخم خللى قدرة الناس الشرائية تقل باستمرار",
+   "bytes": 31104
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "zh-c1-day09-s02",
+   "zh": "央行通过调整利率来稳定金融市场。",
+   "pinyin": "Yāngháng tōngguò tiáozhěng lìlǜ lái wěndìng jīnróng shìchǎng.",
+   "ar": "البنك المركزي بيعدل أسعار الفايدة علشان يثبت السوق المالية",
+   "bytes": 31872
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "zh-c1-day09-s03",
+   "zh": "外资的涌入促进了当地经济的快速发展。",
+   "pinyin": "Wàizī de yǒngrù cùjìn le dāngdì jīngjì de kuàisù fāzhǎn.",
+   "ar": "تدفق الاستثمار الأجنبي ساعد الاقتصاد المحلي يتطور بسرعة",
+   "bytes": 29568
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "zh-c1-day09-s04",
+   "zh": "供给侧改革旨在提高全要素生产率。",
+   "pinyin": "Gōngjǐ cè gǎigé zhǐzài tígāo quán yào sù shēngchǎnlǜ.",
+   "ar": "إصلاح جانب العرض هدفه رفع الإنتاجية الكلية",
+   "bytes": 32064
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "zh-c1-day09-s05",
+   "zh": "贸易摩擦给全球经济蒙上了阴影。",
+   "pinyin": "Màoyì mócā gěi quánqiú jīngjì méngshàng le yīnyǐng.",
+   "ar": "الخلافات التجارية رمت بظلها على الاقتصاد العالمي",
+   "bytes": 27648
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "zh-c1-day09-s06",
+   "zh": "数字经济正在成为新的增长引擎。",
+   "pinyin": "Shùzì jīngjì zhèngzài chéngwéi xīn de zēngzhǎng yǐnqíng.",
+   "ar": "الاقتصاد الرقمي بقى محرك نمو جديد",
+   "bytes": 29184
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "zh-c1-day09-s07",
+   "zh": "政府出台了一系列刺激消费的政策。",
+   "pinyin": "Zhèngfǔ chūtái le yí xìliè cìjī xiāofèi de zhèngcè.",
+   "ar": "الحكومة أصدرت سلسلة سياسات لتحفيز الاستهلاك",
+   "bytes": 28224
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "zh-c1-day09-s08",
+   "zh": "汇率波动直接影响着进出口贸易。",
+   "pinyin": "Huìlǜ bōdòng zhíjiē yǐngxiǎng zhe jìnchūkǒu màoyì.",
+   "ar": "تقلب سعر الصرف بيأثر مباشرة على الاستيراد والتصدير",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "zh-c1-day09-s09",
+   "zh": "结构性改革是经济转型的必由之路。",
+   "pinyin": "Jiégòuxìng gǎigé shì jīngjì zhuǎnxíng de bìyóu zhīlù.",
+   "ar": "الإصلاح الهيكلي هو الطريق الوحيد للتحول الاقتصادي",
+   "bytes": 32448
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "zh-c1-day09-s10",
+   "zh": "中小企业是吸纳就业的主力军。",
+   "pinyin": "Zhōngxiǎo qǐyè shì xīnà jiù yè de zhǔlìjūn.",
+   "ar": "الشركات الصغيرة والمتوسطة هي العمود الفقري للتوظيف",
+   "bytes": 22272
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "zh-c1-day09-s11",
+   "zh": "财政赤字过大会制约经济发展。",
+   "pinyin": "Cáizhèng chìzì guò dàhuì zhìyuē jīngjì fāzhǎn.",
+   "ar": "العجز المالي الكبير بيعيق التنمية الاقتصادية",
+   "bytes": 26688
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "zh-c1-day09-s12",
+   "zh": "人口老龄化给社会保障体系带来压力。",
+   "pinyin": "Rénkǒulǎolínghuà gěi shèhuì bǎozhàng tǐxì dàilái yālì.",
+   "ar": "شيخوخة السكان بتحط ضغط على نظام الضمان الاجتماعي",
+   "bytes": 31488
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "zh-c1-day09-s13",
+   "zh": "技术创新是驱动经济高质量发展的核心。",
+   "pinyin": "Jìshù chuàngxīn shì qūdòng jīngjì gāozhìliàng fāzhǎn de héxīn.",
+   "ar": "الابتكار التكنولوجي هو قلب التنمية الاقتصادية عالية الجودة",
+   "bytes": 32064
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "zh-c1-day09-s14",
+   "zh": "资本市场在资源配置中发挥着重要作用。",
+   "pinyin": "Zīběn shìchǎng zài zīyuán pèizhì zhōng fāhuī zhe zhòngyào zuòyòng.",
+   "ar": "سوق المال بيلعب دور مهم في توزيع الموارد",
+   "bytes": 31872
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "zh-c1-day09-s15",
+   "zh": "经济全球化的趋势不可逆转。",
+   "pinyin": "Jīngjì quánqiúhuà de qūshì bù kěnìzhuǎn.",
+   "ar": "اتجاه العولمة الاقتصادية مفيش رجعة فيه",
+   "bytes": 25152
+  }
+ ]
+}

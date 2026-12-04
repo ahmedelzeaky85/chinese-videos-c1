@@ -1,0 +1,188 @@
+{
+ "level": "c1",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "zh-c1-day06-s01",
+   "zh": "欧麦尔，董事会推迟到下周了，你知道吗？",
+   "pinyin": "Ōumàiěr, dǒngshìhuì tuīchí dào xiàzhōu le, nǐ zhīdào ma?",
+   "ar": "عمر، مجلس الإدارة اتأجل للأسبوع الجاي، تعرف؟",
+   "bytes": 29568
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "zh-c1-day06-s02",
+   "zh": "知道，我刚收到正式通知。",
+   "pinyin": "Zhīdào, wǒ gāng shōudào zhèngshì tōngzhī.",
+   "ar": "عارف، وصلني الإشعار الرسمي لسه",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "zh-c1-day06-s03",
+   "zh": "据说是有几个议题还需要进一步研究。",
+   "pinyin": "Jùshuō shì yǒu jǐ ge yìtí hái xūyào jìnyíbù yánjiū.",
+   "ar": "قالوا في شوية موضوعات لسه محتاجة دراسة زيادة",
+   "bytes": 28608
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "zh-c1-day06-s04",
+   "zh": "与其仓促做决定，不如多花时间论证。",
+   "pinyin": "Yǔqí cāngcù zuò juédìng, bù rú duōhuā shíjiān lùnzhèng.",
+   "ar": "بدل ما ناخد قرار بسرعة، الأحسن ناخد وقتنا في الدراسة",
+   "bytes": 31488
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "zh-c1-day06-s05",
+   "zh": "没错，尤其是关于海外投资的那项提案。",
+   "pinyin": "Méicuò, yóuqí shì guānyú hǎiwài tóuzī de nàxiàng tíàn.",
+   "ar": "صح، خصوصا مقترح الاستثمار الخارجي",
+   "bytes": 30912
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "zh-c1-day06-s06",
+   "zh": "我个人认为那个方案的可行性值得商榷。",
+   "pinyin": "Wǒ ge rén rènwéi nàge fāngàn de kěxíngxìng zhíde shāngquè.",
+   "ar": "أنا شخصيا شايف إن جدوى الخطة دي محتاجة مراجعة",
+   "bytes": 30912
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "zh-c1-day06-s07",
+   "zh": "恕我直言，市场部的数据已经很有说服力了。",
+   "pinyin": "Shùwǒ zhíyán, shìchǎngbù de shùjù yǐjīng hěn yǒu shuō fúlì le.",
+   "ar": "اسمحلي أقول، بيانات قسم التسويق مقنعة جدا",
+   "bytes": 32832
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "zh-c1-day06-s08",
+   "zh": "数据是不错，但风险评估还不够全面。",
+   "pinyin": "Shùjù shì bùcuò, dàn fēngxiǎn pínggū hái bú gòu quánmiàn.",
+   "ar": "البيانات كويسة، بس تقييم المخاطر مش شامل كفاية",
+   "bytes": 29568
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "zh-c1-day06-s09",
+   "zh": "平心而论，双方的顾虑都有道理。",
+   "pinyin": "Píngxīn érlùn, shuāngfāng de gùlǜ dōu yǒu dàolǐ.",
+   "ar": "بإنصاف، مخاوف الطرفين ليها وجهة نظر",
+   "bytes": 29184
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "zh-c1-day06-s10",
+   "zh": "所以我建议成立一个专项小组再评估一次。",
+   "pinyin": "Suǒyǐ wǒ jiànyì chénglì yì ge zhuānxiàng xiǎozǔ zài pínggū yí cì.",
+   "ar": "علشان كده اقترح نعمل فريق متخصص يقيم تاني",
+   "bytes": 32064
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "zh-c1-day06-s11",
+   "zh": "这个提议很务实，我赞成。",
+   "pinyin": "Zhège tíyì hěn wùshí, wǒ zànchéng.",
+   "ar": "الاقتراح ده عملي، أنا موافق",
+   "bytes": 20928
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "zh-c1-day06-s12",
+   "zh": "另外，会议材料务必在周五之前提交。",
+   "pinyin": "Lìngwài, huìyì cáiliào wùbì zài zhōuwǔ zhīqián tíjiāo.",
+   "ar": "كمان، مستندات الاجتماع لازم تتقدم قبل الجمعة",
+   "bytes": 28032
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "zh-c1-day06-s13",
+   "zh": "明白，我会通知各个部门准时准备。",
+   "pinyin": "Míngbái, wǒ huì tōngzhī gè ge bùmén zhǔnshí zhǔnbèi.",
+   "ar": "ماشي، هبلغ الأقسام كلها تجهز في الميعاد",
+   "bytes": 25152
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "zh-c1-day06-s14",
+   "zh": "如有疑问，请随时与秘书处联系。",
+   "pinyin": "Rú yǒu yíwèn, qǐng suíshí yǔ mìshūchù liánxì.",
+   "ar": "لو في أي استفسار، تفضلوا بالتواصل مع السكرتارية",
+   "bytes": 26688
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "zh-c1-day06-s15",
+   "zh": "对了，董事长的发言稿由谁来起草？",
+   "pinyin": "Duì le, dǒngshìzhǎng de fāyángǎo yóushuílái qǐcǎo?",
+   "ar": "صحيح، مين هيصيغ كلمة المدير؟",
+   "bytes": 26688
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "zh-c1-day06-s16",
+   "zh": "由我来起草，写完先发给你过目。",
+   "pinyin": "Yóu wǒ lái qǐcǎo, xiě wánxiān fā gěi nǐ guòmù.",
+   "ar": "أنا اللي هصيغها، وأبعتهالك تراجعها الأول",
+   "bytes": 24768
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "zh-c1-day06-s17",
+   "zh": "好的。希望这次会议能取得实质性的成果。",
+   "pinyin": "Hǎo de. Xīwàng zhècì huìyì néng qǔdé shízhìxìng de chéngguǒ.",
+   "ar": "تمام. ياريت الاجتماع ده يطلع بنتايج حقيقية",
+   "bytes": 32448
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "zh-c1-day06-s18",
+   "zh": "只要准备充分，我相信问题不大。",
+   "pinyin": "Zhǐyào zhǔnbèi chōngfèn, wǒ xiāngxìn wèntí bú dà.",
+   "ar": "طالما التحضير كويس، متوقعش مشاكل",
+   "bytes": 24768
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "zh-c1-day06-s19",
+   "zh": "那就这样定了，有问题再沟通。",
+   "pinyin": "Nà jiù zhèyàng dìng le, yǒu wèntí zài gōutōng.",
+   "ar": "يبقى اتفقنا كده، ولو في حاجة نتواصل",
+   "bytes": 23808
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "zh-c1-day06-s20",
+   "zh": "好，周五见。",
+   "pinyin": "Hǎo, zhōuwǔ jiàn.",
+   "ar": "ماشي، أشوفك الجمعة",
+   "bytes": 14592
+  }
+ ]
+}

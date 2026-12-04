@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 10,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "zh-c1-day10-s01",
+   "zh": "合同一经签署，双方都应严格履行。",
+   "pinyin": "Hétóng yì jīng qiānshǔ, shuāngfāng dōu yīng yángé lǚxíng.",
+   "ar": "العقد أول ما يتوقع، الطرفين لازم ينفذوه بصرامة",
+   "bytes": 32832
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "zh-c1-day10-s02",
+   "zh": "知识产权保护是国际合作的基石。",
+   "pinyin": "Zhīshí chǎnquán bǎohù shì guójì hézuò de jīshí.",
+   "ar": "حماية الملكية الفكرية هي حجر أساس التعاون الدولي",
+   "bytes": 29184
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "zh-c1-day10-s03",
+   "zh": "这家企业因涉嫌垄断而遭到调查。",
+   "pinyin": "Zhèjiā qǐyè yīnshèxián lǒngduàn ér zāodào diàochá.",
+   "ar": "الشركة دي بتتحقق معاها بتهمة الاحتكار",
+   "bytes": 30144
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "zh-c1-day10-s04",
+   "zh": "仲裁是解决商业纠纷的有效途径。",
+   "pinyin": "Zhòngcái shì jiějué shāngyè jiūfēn de yǒu xiàotújìng.",
+   "ar": "التحكيم طريق فعال لحل النزاعات التجارية",
+   "bytes": 27072
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "zh-c1-day10-s05",
+   "zh": "根据法律规定，消费者享有退货的权利。",
+   "pinyin": "Gēnjù fǎlǜ guīdìng, xiāofèizhě xiǎngyǒu tuìhuò de quánlì.",
+   "ar": "حسب القانون، للمستهلك الحق في إرجاع البضاعة",
+   "bytes": 30912
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "zh-c1-day10-s06",
+   "zh": "贸易协定促进了区域经济一体化。",
+   "pinyin": "Màoyì xiédìng cùjìn le qūyù jīngjì yì tǐhuà.",
+   "ar": "الاتفاقية التجارية عززت التكامل الاقتصادي الإقليمي",
+   "bytes": 27264
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "zh-c1-day10-s07",
+   "zh": "公司因违约被判支付巨额赔偿。",
+   "pinyin": "Gōngsī yīn wéiyuē bèipàn zhīfù jùé péicháng.",
+   "ar": "الشركة اتحكم عليها تدفع تعويض ضخم علشان خالفت العقد",
+   "bytes": 28992
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "zh-c1-day10-s08",
+   "zh": "关税壁垒阻碍了自由贸易的发展。",
+   "pinyin": "Guānshuì bìlěi zǔài le zìyóu màoyì de fāzhǎn.",
+   "ar": "الحواجز الجمركية بتعيق تطور التجارة الحرة",
+   "bytes": 27648
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "zh-c1-day10-s09",
+   "zh": "这部法律的出台填补了行业监管的空白。",
+   "pinyin": "Zhèbù fǎlǜ de chūtái tiánbǔ le hángyè jiānguǎn de kòngbái.",
+   "ar": "صدور القانون ده ملأ فراغ في مراقبة القطاع",
+   "bytes": 35712
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "zh-c1-day10-s10",
+   "zh": "双方律师正在就赔偿金额进行谈判。",
+   "pinyin": "Shuāngfāng lǜshī zhèngzài jiù péicháng jīné jìnxíng tánpàn.",
+   "ar": "محاميين الطرفين بيتفاوضوا على مبلغ التعويض",
+   "bytes": 30144
+  },
+  {
+   "line": 11,
+   "file": "day10-line011.mp3",
+   "sentence_id": "zh-c1-day10-s11",
+   "zh": "反倾销措施旨在保护国内产业。",
+   "pinyin": "Fǎnqīngxiāo cuòshī zhǐzài bǎohù guónèi chǎnyè.",
+   "ar": "إجراءات مكافحة الإغراق هدفها حماية الصناعة المحلية",
+   "bytes": 28992
+  },
+  {
+   "line": 12,
+   "file": "day10-line012.mp3",
+   "sentence_id": "zh-c1-day10-s12",
+   "zh": "法院驳回了原告的全部诉讼请求。",
+   "pinyin": "Fǎyuàn bóhuí le yuángào de quánbù sùsòng qǐngqiú.",
+   "ar": "المحكمة رفضت كل طلبات المدعي",
+   "bytes": 26688
+  },
+  {
+   "line": 13,
+   "file": "day10-line013.mp3",
+   "sentence_id": "zh-c1-day10-s13",
+   "zh": "跨境电子商务受到各国海关的严格监管。",
+   "pinyin": "Kuàjìng diànzi shāngwù shòudào gèguó hǎiguān de yángé jiānguǎn.",
+   "ar": "التجارة الإلكترونية عبر الحدود تحت رقابة جمركية صارمة",
+   "bytes": 35712
+  },
+  {
+   "line": 14,
+   "file": "day10-line014.mp3",
+   "sentence_id": "zh-c1-day10-s14",
+   "zh": "诚信守法是企业长久发展的根本。",
+   "pinyin": "Chéngxìn shǒufǎ shì qǐyè chángjiǔ fāzhǎn de gēnběn.",
+   "ar": "الأمانة واحترام القانون هي أساس بقاء الشركة",
+   "bytes": 31872
+  },
+  {
+   "line": 15,
+   "file": "day10-line015.mp3",
+   "sentence_id": "zh-c1-day10-s15",
+   "zh": "新修订的税法则将于明年生效。",
+   "pinyin": "Xīn xiūdìng de shuìfǎ zé jiāng yú míngnián shēngxiào.",
+   "ar": "قانون الضرايب المعدل هيتطبق السنة الجاية",
+   "bytes": 25152
+  }
+ ]
+}
