@@ -1,0 +1,188 @@
+{
+ "level": "c1",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "zh-c1-day24-s01",
+   "zh": "欧麦尔，你有没有觉得现在的信息太多了？",
+   "pinyin": "Ōumàiěr, nǐ yǒu méiyǒu juéde xiànzài de xìnxī tài duō le?",
+   "ar": "عمر، مش حاسس إن المعلومات بقت كتير أوي؟",
+   "bytes": 32064
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "zh-c1-day24-s02",
+   "zh": "何止是多，简直是泛滥成灾。",
+   "pinyin": "Hézhǐ shì duō, jiǎnzhí shì fànlàn chéngzāi.",
+   "ar": "مش بس كتير، ده طوفان بجد",
+   "bytes": 30528
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "zh-c1-day24-s03",
+   "zh": "虚假信息比真相传播得还快。",
+   "pinyin": "Xūjiǎ xìnxī bǐ zhēnxiàng chuánbō de hái kuài.",
+   "ar": "الأخبار الكاذبة بتنتشر أسرع من الحقيقة",
+   "bytes": 27264
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "zh-c1-day24-s04",
+   "zh": "这就是为什么媒体素养如此重要。",
+   "pinyin": "Zhè jiùshì wèishénme méitǐ sùyǎng rúcǐ zhòngyào.",
+   "ar": "علشان كده الثقافة الإعلامية مهمة جدا",
+   "bytes": 24768
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "zh-c1-day24-s05",
+   "zh": "算法推荐总给我推送同类的内容。",
+   "pinyin": "Suànfǎ tuījiàn zǒnggěi wǒ tuīsòng tónglèi de nèiróng.",
+   "ar": "الخوارزميات دايما بترشحلي نفس نوع المحتوى",
+   "bytes": 30912
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "zh-c1-day24-s06",
+   "zh": "这就是所谓的信息茧房，越看越窄。",
+   "pinyin": "Zhè jiùshì suǒwèi de xìnxī jiǎnfáng, yuè kàn yuè zhǎi.",
+   "ar": "ده اللي اسمه فقاعة المعلومات، كل ما تبص تضيق",
+   "bytes": 30144
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "zh-c1-day24-s07",
+   "zh": "那怎么才能跳出这个茧房呢？",
+   "pinyin": "Nà zěnme cáinéng tiàochū zhège jiǎnfáng ne?",
+   "ar": "طيب نطلع من الفقاعة دي إزاي؟",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "zh-c1-day24-s08",
+   "zh": "主动去接触不同的观点，多角度看问题。",
+   "pinyin": "Zhǔdòng qù jiēchù bù tóng de guāndiǎn, duōjiǎodù kàn wèntí.",
+   "ar": "تتعرض بنفسك لآراء مختلفة وتبص من كل الزوايا",
+   "bytes": 29952
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "zh-c1-day24-s09",
+   "zh": "现在连新闻都很难分辨真假。",
+   "pinyin": "Xiànzài lián xīnwén dōu hěn nán fēnbiàn zhēnjiǎ.",
+   "ar": "دلوقتي حتى الأخبار صعب نفرق بين الصح والكاذب",
+   "bytes": 26112
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "zh-c1-day24-s10",
+   "zh": "所以事实核查变得越来越关键。",
+   "pinyin": "Suǒyǐ shìshí héchá biànde yuèláiyuè guānjiàn.",
+   "ar": "علشان كده التحقق من الحقايق بقى ضروري",
+   "bytes": 26688
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "zh-c1-day24-s11",
+   "zh": "你有信赖的新闻来源吗？",
+   "pinyin": "Nǐ yǒu xìnlài de xīnwén láiyuán ma?",
+   "ar": "عندك مصادر أخبار بتثق فيها؟",
+   "bytes": 18432
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "zh-c1-day24-s12",
+   "zh": "我会对比几家主流媒体的报道。",
+   "pinyin": "Wǒ huì duì bǐ jǐjiā zhǔliú méitǐ de bàodào.",
+   "ar": "بقارن تغطية شوية وسايل إعلام رئيسية",
+   "bytes": 22848
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "zh-c1-day24-s13",
+   "zh": "社交媒体上的匿名账号更是谣言的温床。",
+   "pinyin": "Shèjiāo méitǐ shàng de nìmíng zhànghào gèng shì yáoyán de wēnchuáng.",
+   "ar": "الحسابات المجهولة على السوشيال ميديا مفرخة شايعات",
+   "bytes": 30528
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "zh-c1-day24-s14",
+   "zh": "匿名的确助长了不负责任的言论。",
+   "pinyin": "Nìmíng díquè zhùzhǎng le bú fùzérèn de yánlùn.",
+   "ar": "إخفاء الهوية فعلا بيشجع الكلام غير المسؤول",
+   "bytes": 27648
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "zh-c1-day24-s15",
+   "zh": "深度报道似乎越来越少了。",
+   "pinyin": "Shēndù bàodào sìhū yuèlái yuèshǎo le.",
+   "ar": "التقارير المعمقة بقت أقل وأقل",
+   "bytes": 23808
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "zh-c1-day24-s16",
+   "zh": "因为快餐式的内容更能吸引眼球。",
+   "pinyin": "Yīnwèi kuàicān shì de nèiróng gèng néng xīyǐn yǎnqiú.",
+   "ar": "علشان المحتوى السريع بيلفت النظر أكتر",
+   "bytes": 23808
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "zh-c1-day24-s17",
+   "zh": "这对社会来说不是个好现象。",
+   "pinyin": "Zhè duì shèhuì láishuō bú shì ge hǎo xiànxiàng.",
+   "ar": "دي مش ظاهرة كويسة للمجتمع",
+   "bytes": 24384
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "zh-c1-day24-s18",
+   "zh": "所以我们更要培养独立思考的能力。",
+   "pinyin": "Suǒyǐ wǒmen gèng yào péiyǎng dúlì sīkǎo de nénglì.",
+   "ar": "علشان كده لازم نربي قدرتنا على التفكير المستقل",
+   "bytes": 30912
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "zh-c1-day24-s19",
+   "zh": "说得好，不轻信，不盲从。",
+   "pinyin": "Shuō dehǎo, bù qīngxìn, bù mángcóng.",
+   "ar": "كلام صح، منصدقش بسرعة ومتتبعش بعماية",
+   "bytes": 25152
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "zh-c1-day24-s20",
+   "zh": "信息时代，理性是最宝贵的品质。",
+   "pinyin": "Xìnxī shídài, lǐxìng shì zuì bǎoguì de pǐnzhì.",
+   "ar": "في عصر المعلومات، العقلانية أغلى صفة",
+   "bytes": 30912
+  }
+ ]
+}

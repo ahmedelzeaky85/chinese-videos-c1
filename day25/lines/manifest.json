@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 25,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "zh-c1-day25-s01",
+   "zh": "诚信是立身之本，是社会的通行证。",
+   "pinyin": "Chéngxìn shì lìshēn zhī běn, shì shèhuì de tōngxíngzhèng.",
+   "ar": "الأمانة هي أساس قيام الإنسان وجواز مروره في المجتمع",
+   "bytes": 32064
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "zh-c1-day25-s02",
+   "zh": "简约的生活方式越来越受到年轻人的青睐。",
+   "pinyin": "Jiǎnyuē de shēnghuó fāngshì yuèláiyuè shòudào niánqīngrén de qīnglài.",
+   "ar": "أسلوب الحياة البسيط بيعجب الشباب أكتر فأكتر",
+   "bytes": 29568
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "zh-c1-day25-s03",
+   "zh": "物质的丰富并不等于精神的富有。",
+   "pinyin": "Wùzhì de fēngfù bìngbù děngyú jīngshén de fùyǒu.",
+   "ar": "الغنى المادي مش معناه الغنى الروحي",
+   "bytes": 30144
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "zh-c1-day25-s04",
+   "zh": "助人为乐是中华民族的传统美德。",
+   "pinyin": "Zhùrén wèilè shì zhōnghuá mínzú de chuántǒng měidé.",
+   "ar": "مساعدة الناس والفرح بيها فضيلة تقليدية للأمة الصينية",
+   "bytes": 30528
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "zh-c1-day25-s05",
+   "zh": "知足常乐是一种生活的智慧。",
+   "pinyin": "Zhīzú chánglè shì yì zhǒng shēnghuó de zhìhuì.",
+   "ar": "الرضا بيجيب السعادة، ودي حكمة في العيش",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "zh-c1-day25-s06",
+   "zh": "消费主义并不能带来真正的幸福。",
+   "pinyin": "Xiāofèi zhǔyì bìng bùnéng dàilái zhēnzhèng de xìngfú.",
+   "ar": "الاستهلاكية مش بتجيب سعادة حقيقية",
+   "bytes": 27264
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "zh-c1-day25-s07",
+   "zh": "低碳生活是一种负责任的环保态度。",
+   "pinyin": "Dītàn shēnghuó shì yì zhǒng fùzé rèn de huánbǎo tàidù.",
+   "ar": "الحياة منخفضة الكربون موقف مسؤول تجاه البيئة",
+   "bytes": 29568
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "zh-c1-day25-s08",
+   "zh": "尊老爱幼是全社会应当倡导的风尚。",
+   "pinyin": "Zūnlǎo àiyòu shì quán shèhuì yīngdāng chàngdǎo de fēngshàng.",
+   "ar": "احترام الكبير والعطف على الصغير قيمة لازم المجتمع ينشرها",
+   "bytes": 29952
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "zh-c1-day25-s09",
+   "zh": "时间比金钱更宝贵，应当倍加珍惜。",
+   "pinyin": "Shíjiān bǐ jīnqián gèng bǎoguì, yīngdāng bèijiā zhēnxī.",
+   "ar": "الوقت أغلى من الفلوس ولازم نحافظ عليه",
+   "bytes": 35904
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "zh-c1-day25-s10",
+   "zh": "健康是人生最大的财富。",
+   "pinyin": "Jiànkāng shì rénshēng zuì dà de cáifù.",
+   "ar": "الصحة هي أغلى كنز في الحياة",
+   "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day25-line011.mp3",
+   "sentence_id": "zh-c1-day25-s11",
+   "zh": "读书是最低成本的高贵。",
+   "pinyin": "Dúshū shì zuì dī chéngběn de gāoguì.",
+   "ar": "القراية أرخص طريقة للرقي",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day25-line012.mp3",
+   "sentence_id": "zh-c1-day25-s12",
+   "zh": "分享让快乐加倍，让痛苦减半。",
+   "pinyin": "Fēnxiǎng ràng kuàilè jiābèi, ràng tòngkǔ jiǎnbàn.",
+   "ar": "المشاركة بتضاعف الفرحة وبتنصص الحزن",
+   "bytes": 28992
+  },
+  {
+   "line": 13,
+   "file": "day25-line013.mp3",
+   "sentence_id": "zh-c1-day25-s13",
+   "zh": "真正的富有是内心的充实和安宁。",
+   "pinyin": "Zhēnzhèng de fùyǒu shì nèixīn de chōngshí hé ānníng.",
+   "ar": "الغنى الحقيقي هو الامتلاء والطمأنينة الداخلية",
+   "bytes": 28032
+  },
+  {
+   "line": 14,
+   "file": "day25-line014.mp3",
+   "sentence_id": "zh-c1-day25-s14",
+   "zh": "慢生活倡导人们放慢脚步，享受生活。",
+   "pinyin": "Màn shēnghuó chàngdǎo rénmen fàngmàn jiǎobù, xiǎngshòu shēnghuó.",
+   "ar": "الحياة الهادية بتدعو الناس يمهلوا ويستمتعوا بالعيش",
+   "bytes": 32064
+  },
+  {
+   "line": 15,
+   "file": "day25-line015.mp3",
+   "sentence_id": "zh-c1-day25-s15",
+   "zh": "家庭是人生的港湾，是心灵的归宿。",
+   "pinyin": "Jiātíng shì rénshēng de gǎngwān, shì xīnlíng de guīsù.",
+   "ar": "البيت هو ميناء الحياة وملاذ الروح",
+   "bytes": 30528
+  }
+ ]
+}

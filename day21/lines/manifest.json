@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 21,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "zh-c1-day21-s01",
+   "zh": "历史是一面镜子，照亮了前行的道路。",
+   "pinyin": "Lìshǐ shì yí miànjìngzi, zhàoliàng le qiánxíng de dàolù.",
+   "ar": "التاريخ مراية بينور الطريق قدامنا",
+   "bytes": 32064
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "zh-c1-day21-s02",
+   "zh": "忘记历史就意味着背叛。",
+   "pinyin": "Wàngjì lìshǐ jiù yìwèizhe bèipàn.",
+   "ar": "نسيان التاريخ معناه الخيانة",
+   "bytes": 23424
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "zh-c1-day21-s03",
+   "zh": "文化遗产承载着民族的记忆和认同。",
+   "pinyin": "Wénhuà yíchǎn chéngzài zhe mínzú de jìyì hé rèntóng.",
+   "ar": "التراث الثقافي شايل ذاكرة وهوية الأمة",
+   "bytes": 32448
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "zh-c1-day21-s04",
+   "zh": "历史研究应当以事实为依据，以史料为准绳。",
+   "pinyin": "Lìshǐ yánjiū yīngdāng yǐ shìshí wèi yījù, yǐ shǐliào wèi zhǔnshéng.",
+   "ar": "البحث التاريخي لازم يقوم على الحقايق والمصادر",
+   "bytes": 40704
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "zh-c1-day21-s05",
+   "zh": "每一个时代都有其独特的使命和挑战。",
+   "pinyin": "Měi yì ge shídài dōu yǒu qí dútè de shǐmìng hé tiǎozhàn.",
+   "ar": "كل عصر ليه رسالته وتحدياته الخاصة",
+   "bytes": 29952
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "zh-c1-day21-s06",
+   "zh": "博物馆是连接过去与未来的桥梁。",
+   "pinyin": "Bówùguǎn shì liánjiē guòqù yǔ wèilái de qiáoliáng.",
+   "ar": "المتحف جسر بين الماضي والمستقبل",
+   "bytes": 29568
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "zh-c1-day21-s07",
+   "zh": "历史的车轮滚滚向前，不可阻挡。",
+   "pinyin": "Lìshǐ de chēlún gǔngǔn xiàngqián, bù kě zǔdǎng.",
+   "ar": "عجلة التاريخ بتتحرك قدام ومحدش يقدر يوقفها",
+   "bytes": 30528
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "zh-c1-day21-s08",
+   "zh": "保护文物就是保护人类共同的记忆。",
+   "pinyin": "Bǎohù wénwù jiùshì bǎohù rénlèi gòngtóng de jìyì.",
+   "ar": "حماية الآثار هي حماية الذاكرة المشتركة للبشرية",
+   "bytes": 31872
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "zh-c1-day21-s09",
+   "zh": "历史教育能够培养年轻人的家国情怀。",
+   "pinyin": "Lìshǐ jiàoyù nénggòu péiyǎng niánqīngrén de jiāguó qínghuái.",
+   "ar": "التعليم التاريخي بيغرس حب الوطن في الشباب",
+   "bytes": 34752
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "zh-c1-day21-s10",
+   "zh": "口述历史为我们提供了鲜活的史料。",
+   "pinyin": "Kǒushù lìshǐ wèi wǒmen tígōng le xiānhuó de shǐliào.",
+   "ar": "التاريخ الشفوي بيدينا مصادر حية",
+   "bytes": 28992
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "zh-c1-day21-s11",
+   "zh": "历史的经验值得总结，历史的教训更需铭记。",
+   "pinyin": "Lìshǐ de jīngyàn zhíde zǒngjié, lìshǐ de jiàoxùn gèng xū míngjì.",
+   "ar": "دروس التاريخ تتلخص، وعبره لازم تتفتكر",
+   "bytes": 37632
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "zh-c1-day21-s12",
+   "zh": "文明的交流与互鉴推动了人类的进步。",
+   "pinyin": "Wénmíng de jiāoliú yǔ hùjiàn tuīdòng le rénlèi de jìnbù.",
+   "ar": "تبادل الحضارات وتعلمها من بعض دفع البشرية قدام",
+   "bytes": 32064
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "zh-c1-day21-s13",
+   "zh": "历史人物的功过是非应由后人评说。",
+   "pinyin": "Lìshǐ rénwù de gōngguò shìfēi yīngyóu hòurén píngshuō.",
+   "ar": "أعمال الشخصيات التاريخية، الصح والغلط فيها، الأجيال اللي بعدين هي اللي تحكم",
+   "bytes": 32832
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "zh-c1-day21-s14",
+   "zh": "传统节日是民族文化记忆的活化石。",
+   "pinyin": "Chuántǒng jiérì shì mínzú wénhuà jìyì de huóhuàshí.",
+   "ar": "الأعياد التقليدية حفريات حية للذاكرة الثقافية",
+   "bytes": 33792
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "zh-c1-day21-s15",
+   "zh": "读史使人明智，读诗使人灵秀。",
+   "pinyin": "Dúshǐ shǐ rén míngzhì, dúshī shǐrén língxiù.",
+   "ar": "قراية التاريخ بتخلي الإنسان حكيم، وقراية الشعر بتخليه رقيق",
+   "bytes": 34368
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "zh-c1-day22-s01",
+   "zh": "艺术是人类精神世界最绚烂的花朵。",
+   "pinyin": "Yìshù shì rénlèi jīngshén shìjiè zuì xuànlàn de huāduǒ.",
+   "ar": "الفن هو أجمل زهرة في العالم الروحي للإنسان",
+   "bytes": 29184
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "zh-c1-day22-s02",
+   "zh": "文化的多样性是人类共同的财富。",
+   "pinyin": "Wénhuà de duōyàngxìng shì rénlèi gòngtóng de cáifù.",
+   "ar": "تنوع الثقافات كنز مشترك للبشرية",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "zh-c1-day22-s03",
+   "zh": "艺术源于生活，又高于生活。",
+   "pinyin": "Yìshù yuányú shēnghuó, yòu gāoyú shēnghuó.",
+   "ar": "الفن بييجي من الحياة بس بيرتقي عنها",
+   "bytes": 27648
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "zh-c1-day22-s04",
+   "zh": "传统艺术需要在创新中传承和发展。",
+   "pinyin": "Chuántǒng yìshù xūyào zài chuàngxīn zhōng chuánchéng hé fāzhǎn.",
+   "ar": "الفن التقليدي محتاج يتناقل ويتطور من خلال الابتكار",
+   "bytes": 32448
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "zh-c1-day22-s05",
+   "zh": "音乐是跨越国界的通用语言。",
+   "pinyin": "Yīnyuè shì kuàyuè guójiè de tōngyòng yǔyán.",
+   "ar": "الموسيقى لغة عالمية بتتخطى الحدود",
+   "bytes": 26688
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "zh-c1-day22-s06",
+   "zh": "艺术家的责任是用作品触动人心。",
+   "pinyin": "Yìshùjiā de zérèn shì yòng zuòpǐn chùdòng rénxīn.",
+   "ar": "مسؤولية الفنان إنه يلمس قلوب الناس بأعماله",
+   "bytes": 29952
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "zh-c1-day22-s07",
+   "zh": "文化自信是一个民族最深沉、最持久的力量。",
+   "pinyin": "Wénhuà zìxìn shì yì ge mínzú zuì shēnchén, zuì chíjiǔ de lìliàng.",
+   "ar": "الثقة الثقافية هي أعمق وأدوم قوة لأي أمة",
+   "bytes": 39168
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "zh-c1-day22-s08",
+   "zh": "电影以其独特的魅力影响着一代又一代人。",
+   "pinyin": "Diànyǐng yǐ qí dútè de mèilì yǐngxiǎng zhe yí dài yòu yí dàirén.",
+   "ar": "السينما بسحرها الخاص بتأثر في جيل ورا جيل",
+   "bytes": 34368
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "zh-c1-day22-s09",
+   "zh": "艺术教育能够陶冶情操，提升审美素养。",
+   "pinyin": "Yìshù jiàoyù nénggòu táoyě qíngcāo, tíshēng shěnměi sùyǎng.",
+   "ar": "التعليم الفني بيصقل الروح ويرفع الذوق الجمالي",
+   "bytes": 36672
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "zh-c1-day22-s10",
+   "zh": "民间艺术是民族文化宝库中的瑰宝。",
+   "pinyin": "Mínjiān yìshù shì mínzú wénhuà bǎokù zhōng de guībǎo.",
+   "ar": "الفن الشعبي جوهرة في خزانة الثقافة الوطنية",
+   "bytes": 30912
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "zh-c1-day22-s11",
+   "zh": "文化交流促进了不同民族之间的理解。",
+   "pinyin": "Wénhuà jiāoliú cùjìn le bù tóng mínzú zhījiān de lǐjiě.",
+   "ar": "التبادل الثقافي بيعمق التفاهم بين الشعوب",
+   "bytes": 30144
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "zh-c1-day22-s12",
+   "zh": "创意产业已经成为经济增长的新亮点。",
+   "pinyin": "Chuàngyì chǎnyè yǐjīng chéngwéi jīngjì zēngzhǎng de xīnliàngdiǎn.",
+   "ar": "الصناعات الإبداعية بقت نقطة نمو جديدة للاقتصاد",
+   "bytes": 31488
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "zh-c1-day22-s13",
+   "zh": "书法作品体现了中国文化的独特韵味。",
+   "pinyin": "Shūfǎ zuòpǐn tǐxiàn le Zhōngguó wénhuà de dútè yùnwèi.",
+   "ar": "أعمال الخط بتجسد نكهة الثقافة الصينية الفريدة",
+   "bytes": 33792
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "zh-c1-day22-s14",
+   "zh": "当代艺术反映了时代的焦虑和困惑。",
+   "pinyin": "Dāngdài yìshù fǎnyìng le shídài de jiāolǜ hé kùnhuò.",
+   "ar": "الفن المعاصر بيعكس قلق وحيرة العصر",
+   "bytes": 33408
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "zh-c1-day22-s15",
+   "zh": "保护和传承非物质文化遗产刻不容缓。",
+   "pinyin": "Bǎohù hé chuánchéng fēi wùzhì wénhuà yíchǎn kèbù rónghuǎn.",
+   "ar": "حماية التراث الثقافي غير المادي أمر مبيستحملش تأجيل",
+   "bytes": 30528
+  }
+ ]
+}

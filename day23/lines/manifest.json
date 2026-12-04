@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 23,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "zh-c1-day23-s01",
+   "zh": "职业素养是职场成功的关键。",
+   "pinyin": "Zhíyè sùyǎng shì zhíchǎng chénggōng de guānjiàn.",
+   "ar": "الاحترافية هي مفتاح النجاح في الشغل",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "zh-c1-day23-s02",
+   "zh": "工作与生活的平衡是现代人追求的目标。",
+   "pinyin": "Gōngzuò yǔ shēnghuó de pínghéng shì xiàndàirén zhuīqiú de mùbiāo.",
+   "ar": "التوازن بين الشغل والحياة هو هدف الإنسان العصري",
+   "bytes": 30144
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "zh-c1-day23-s03",
+   "zh": "敬业精神体现在对细节的极致追求上。",
+   "pinyin": "Jìngyè jīngshén tǐxiàn zài duì xìjié de jízhì zhuīqiú shàng.",
+   "ar": "الإخلاص في الشغل بيبان في الاهتمام بأدق التفاصيل",
+   "bytes": 34368
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "zh-c1-day23-s04",
+   "zh": "团队协作能够产生一加一大于二的效果。",
+   "pinyin": "Tuánduì xiézuò nénggòu chǎnshēng yì jiā yí dà yú èr de xiàoguǒ.",
+   "ar": "الشغل الجماعي بيطلع نتايج أكبر من مجموع أفراده",
+   "bytes": 32064
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "zh-c1-day23-s05",
+   "zh": "职业规划应当立足长远，脚踏实地。",
+   "pinyin": "Zhíyè guīhuà yīngdāng lìzú chángyuǎn, jiǎotà shídì.",
+   "ar": "التخطيط المهني لازم يبص لقدام ويكون واقعي",
+   "bytes": 32448
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "zh-c1-day23-s06",
+   "zh": "终身学习是应对职场变化的最好武器。",
+   "pinyin": "Zhōngshēn xuéxí shì yìngduì zhíchǎng biànhuà de zuìhǎo wǔqì.",
+   "ar": "التعلم المستمر أحسن سلاح لمواجهة تغيرات سوق الشغل",
+   "bytes": 32064
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "zh-c1-day23-s07",
+   "zh": "工匠精神意味着精益求精，追求卓越。",
+   "pinyin": "Gōngjiàng jīngshén yìwèizhe jīngyì qiújīng, zhuīqiú zhuóyuè.",
+   "ar": "روح الحرفية معناها الإتقان والسعي للتميز",
+   "bytes": 33024
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "zh-c1-day23-s08",
+   "zh": "沟通技巧是职场软实力的重要组成部分。",
+   "pinyin": "Gōutōng jìqiǎo shì zhíchǎng ruǎn shílì de zhòngyào zǔchéng bùfèn.",
+   "ar": "مهارات التواصل جزء مهم من المهارات الناعمة في الشغل",
+   "bytes": 33408
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "zh-c1-day23-s09",
+   "zh": "创新能力是职场竞争力的核心。",
+   "pinyin": "Chuàngxīn nénglì shì zhíchǎng jìngzhēnglì de héxīn.",
+   "ar": "القدرة على الابتكار هي قلب التنافسية المهنية",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "zh-c1-day23-s10",
+   "zh": "灵活就业为年轻人提供了更多的选择。",
+   "pinyin": "Línghuó jiù yè wèi niánqīngrén tígōng le gèng duō de xuǎnzé.",
+   "ar": "الشغل المرن فتح اختيارات أكتر قدام الشباب",
+   "bytes": 36864
+  },
+  {
+   "line": 11,
+   "file": "day23-line011.mp3",
+   "sentence_id": "zh-c1-day23-s11",
+   "zh": "良好的职业道德是立身处世的根本。",
+   "pinyin": "Liánghǎo de zhíyè dàodé shì lìshēn chǔshì de gēnběn.",
+   "ar": "أخلاقيات المهنة الكويسة هي أساس التعامل في الدنيا",
+   "bytes": 30528
+  },
+  {
+   "line": 12,
+   "file": "day23-line012.mp3",
+   "sentence_id": "zh-c1-day23-s12",
+   "zh": "远程办公正在改变传统的工作模式。",
+   "pinyin": "Yuǎnchéng bàngōng zhèngzài gǎibiàn chuántǒng de gōngzuò móshì.",
+   "ar": "الشغل عن بعد بيغير نمط العمل التقليدي",
+   "bytes": 29184
+  },
+  {
+   "line": 13,
+   "file": "day23-line013.mp3",
+   "sentence_id": "zh-c1-day23-s13",
+   "zh": "压力管理是现代职场人士的必修课。",
+   "pinyin": "Yālì guǎnlǐ shì xiàndài zhíchǎng rénshì de bìxiūkè.",
+   "ar": "إدارة الضغط مادة أساسية للموظف العصري",
+   "bytes": 28992
+  },
+  {
+   "line": 14,
+   "file": "day23-line014.mp3",
+   "sentence_id": "zh-c1-day23-s14",
+   "zh": "职业发展需要不断学习新技能。",
+   "pinyin": "Zhíyè fāzhǎn xūyào bú duàn xuéxí xīnjìnéng.",
+   "ar": "التطور المهني محتاج تعلم مهارات جديدة باستمرار",
+   "bytes": 26304
+  },
+  {
+   "line": 15,
+   "file": "day23-line015.mp3",
+   "sentence_id": "zh-c1-day23-s15",
+   "zh": "工作不仅是谋生的手段，也是实现自我价值的途径。",
+   "pinyin": "Gōngzuò bù jǐn shì móushēng de shǒuduàn, yě shì shíxiàn zìwǒ jiàzhí de tújìng.",
+   "ar": "الشغل مش بس وسيلة عيش، كمان طريق لتحقيق الذات",
+   "bytes": 37248
+  }
+ ]
+}
