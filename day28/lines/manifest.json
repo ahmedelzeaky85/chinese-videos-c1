@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 28,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "zh-c1-day28-s01",
+   "zh": "谈判的艺术在于寻求双方的共赢。",
+   "pinyin": "Tánpàn de yìshù zài yú xúnqiú shuāngfāng de gòng yíng.",
+   "ar": "فن التفاوض في إيجاد مكسب للطرفين",
+   "bytes": 27264
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "zh-c1-day28-s02",
+   "zh": "说服他人的关键是站在对方的立场思考。",
+   "pinyin": "Shuōfú tā rén de guānjiàn shì zhàn zài duì fāng de lìchǎng sīkǎo.",
+   "ar": "مفتاح إقناع الآخرين إنك تفكر من موقفهم",
+   "bytes": 30912
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "zh-c1-day28-s03",
+   "zh": "底线是谈判中不可逾越的红线。",
+   "pinyin": "Dǐxiàn shì tánpàn zhōng bù kěyúyuè de hóngxiàn.",
+   "ar": "الحد الأدنى خط أحمر ميتعداش في التفاوض",
+   "bytes": 28992
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "zh-c1-day28-s04",
+   "zh": "有效的倾听往往比雄辩更有说服力。",
+   "pinyin": "Yǒu xiào de qīngtīng wǎngwǎng bǐ xióngbiàn gèng yǒu shuō fúlì.",
+   "ar": "الإصغاء الكويس أحيانا أقنع من البلاغة",
+   "bytes": 30144
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "zh-c1-day28-s05",
+   "zh": "谈判前的充分准备是成功的一半。",
+   "pinyin": "Tánpàn qián de chōngfèn zhǔnbèi shì chénggōng de yí bàn.",
+   "ar": "التحضير الكويس قبل التفاوض نص النجاح",
+   "bytes": 25344
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "zh-c1-day28-s06",
+   "zh": "妥协并不意味着软弱，而是一种智慧。",
+   "pinyin": "Tuǒxié bìng bú yìwèizhe ruǎnruò, érshì yì zhǒng zhìhuì.",
+   "ar": "التنازل مش معناه ضعف، ده حكمة",
+   "bytes": 30912
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "zh-c1-day28-s07",
+   "zh": "用事实和数据说话是最有力的论证。",
+   "pinyin": "Yòng shìshí hé shùjù shuōhuà shì zuì yǒu lì de lùnzhèng.",
+   "ar": "الكلام بالحقايق والأرقام أقوى حجة",
+   "bytes": 28992
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "zh-c1-day28-s08",
+   "zh": "情绪失控是谈判的大忌。",
+   "pinyin": "Qíngxù shīkòng shì tánpàn de dàjì.",
+   "ar": "فقدان السيطرة على الأعصاب أكبر غلطة في التفاوض",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "zh-c1-day28-s09",
+   "zh": "双赢的结果需要双方都展现出诚意。",
+   "pinyin": "Shuāngyíng de jiéguǒ xūyào shuāngfāng dōu zhǎnxiànchū chéngyì.",
+   "ar": "النتيجة المربحة للطرفين محتاجة نوايا صادقة من الاتنين",
+   "bytes": 29952
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "zh-c1-day28-s10",
+   "zh": "沉默有时是谈判中最有力的武器。",
+   "pinyin": "Chénmò yǒu shí shì tánpàn zhōng zuì yǒu lì de wǔqì.",
+   "ar": "السكوت ساعات أقوى سلاح في التفاوض",
+   "bytes": 30912
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "zh-c1-day28-s11",
+   "zh": "了解对方的需求是达成协议的前提。",
+   "pinyin": "Liǎojiě duì fāng de xūqiú shì dáchéng xiéyì de qiántí.",
+   "ar": "فهم احتياجات الطرف التاني شرط للوصول لاتفاق",
+   "bytes": 29952
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "zh-c1-day28-s12",
+   "zh": "幽默能够缓解谈判中的紧张气氛。",
+   "pinyin": "Yōumò nénggòu huǎnjiě tánpàn zhōng de jǐnzhāng qìfēn.",
+   "ar": "الفكاهة بتخفف توتر جو التفاوض",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "zh-c1-day28-s13",
+   "zh": "耐心是谈判者必备的素质之一。",
+   "pinyin": "Nàixīn shì tánpànzhě bìbèi de sùzhì zhīyī.",
+   "ar": "الصبر من أهم صفات المفاوض",
+   "bytes": 25152
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "zh-c1-day28-s14",
+   "zh": "提出替代方案能够打破谈判的僵局。",
+   "pinyin": "Tíchū tìdài fāngàn nénggòu dǎpò tánpàn de jiāngjú.",
+   "ar": "اقتراح بدائل بيكسر جمود التفاوض",
+   "bytes": 29952
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "zh-c1-day28-s15",
+   "zh": "诚信是长期合作关系的基石。",
+   "pinyin": "Chéngxìn shì chángqī hézuò guānxì de jīshí.",
+   "ar": "الأمانة هي أساس علاقات التعاون الطويلة",
+   "bytes": 26304
+  }
+ ]
+}

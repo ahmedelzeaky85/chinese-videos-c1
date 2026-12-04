@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 26,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "zh-c1-day26-s01",
+   "zh": "读万卷书，行万里路。",
+   "pinyin": "Dúwàn juǎnshū, xíngwàn lǐlù.",
+   "ar": "اقرا عشر تلاف كتاب وامشي عشر تلاف ميل",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "zh-c1-day26-s02",
+   "zh": "旅行的意义在于遇见不同的风景和人。",
+   "pinyin": "Lǚxíng de yìyì zài yú yùjiàn bù tóng de fēngjǐng hé rén.",
+   "ar": "معنى السفر في إنك تقابل مناظر وناس مختلفة",
+   "bytes": 32448
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "zh-c1-day26-s03",
+   "zh": "丝绸之路见证了东西方文明的交流。",
+   "pinyin": "Sīchóu zhīlù jiànzhèng le dōngxīfāng wénmíng de jiāoliú.",
+   "ar": "طريق الحرير شهد على تبادل حضارات الشرق والغرب",
+   "bytes": 30144
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "zh-c1-day26-s04",
+   "zh": "地理环境的差异造就了各地独特的文化。",
+   "pinyin": "Dìlǐ huánjìng de chāyì zàojiù le gèdì dútè de wénhuà.",
+   "ar": "اختلاف البيئة الجغرافية خلق ثقافات مميزة لكل مكان",
+   "bytes": 33408
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "zh-c1-day26-s05",
+   "zh": "背包客崇尚自由自在、随遇而安的旅行方式。",
+   "pinyin": "Bēibāokè chóngshàng zìyóu zìzài, suíyù érān de lǚxíng fāngshì.",
+   "ar": "المسافر بحقيبة الظهر بيحب السفر الحر والتقبل",
+   "bytes": 37824
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "zh-c1-day26-s06",
+   "zh": "自然保护区是珍稀动植物的家园。",
+   "pinyin": "Zìránbǎohùqū shì zhēnxī dòngzhíwù de jiāyuán.",
+   "ar": "المحميات الطبيعية هي بيت الكائنات النادرة",
+   "bytes": 32832
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "zh-c1-day26-s07",
+   "zh": "气候变化正在改变许多地区的自然面貌。",
+   "pinyin": "Qìhòu biànhuà zhèngzài gǎibiàn xǔduō dìqū de zìrán miànmào.",
+   "ar": "تغير المناخ بيغير ملامح الطبيعة في أماكن كتير",
+   "bytes": 33408
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "zh-c1-day26-s08",
+   "zh": "文化旅游让人们在游览中感受历史的厚重。",
+   "pinyin": "Wénhuà lǚyóu ràng rénmen zài yóulǎn zhōng gǎnshòu lìshǐ de hòuzhòng.",
+   "ar": "السياحة الثقافية بتخلي الناس تحس بعراقة التاريخ وهي بتتفرج",
+   "bytes": 34944
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "zh-c1-day26-s09",
+   "zh": "青藏高原被誉为世界屋脊。",
+   "pinyin": "Qīngcáng gāoyuán bèiyùwéi shìjiè wūjí.",
+   "ar": "هضبة التبت معروفة بسقف العالم",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "zh-c1-day26-s10",
+   "zh": "河流是文明的摇篮，孕育了灿烂的文化。",
+   "pinyin": "Héliú shì wénmíng de yáolán, yùnyù le cànlàn de wénhuà.",
+   "ar": "الأنهار مهد الحضارات وأنجبت ثقافات عظيمة",
+   "bytes": 34368
+  },
+  {
+   "line": 11,
+   "file": "day26-line011.mp3",
+   "sentence_id": "zh-c1-day26-s11",
+   "zh": "生态旅游倡导人与自然和谐共处。",
+   "pinyin": "Shēngtài lǚyóu chàngdǎo rényǔ zìrán hé xié gòngchǔ.",
+   "ar": "السياحة البيئية بتدعو للتعايش بين الإنسان والطبيعة",
+   "bytes": 31488
+  },
+  {
+   "line": 12,
+   "file": "day26-line012.mp3",
+   "sentence_id": "zh-c1-day26-s12",
+   "zh": "地图不仅是地理的工具，也是历史的见证。",
+   "pinyin": "Dìtú bù jǐn shì dìlǐ de gōngjù, yě shì lìshǐ de jiànzhèng.",
+   "ar": "الخريطة مش بس أداة جغرافية، كمان شاهد على التاريخ",
+   "bytes": 34752
+  },
+  {
+   "line": 13,
+   "file": "day26-line013.mp3",
+   "sentence_id": "zh-c1-day26-s13",
+   "zh": "旅行能够开阔眼界，增长见识。",
+   "pinyin": "Lǚxíng nénggòu kāikuò yǎnjiè, zēngzhǎng jiànshí.",
+   "ar": "السفر بيفتح البصيرة ويزود المعرفة",
+   "bytes": 31104
+  },
+  {
+   "line": 14,
+   "file": "day26-line014.mp3",
+   "sentence_id": "zh-c1-day26-s14",
+   "zh": "沙漠化威胁着许多干旱地区的生存环境。",
+   "pinyin": "Shāmòhuà wēixié zhe xǔduō gānhàn dìqū de shēngcún huánjìng.",
+   "ar": "التصحر بيهدد بيئة المعيشة في المناطق الجافة",
+   "bytes": 32064
+  },
+  {
+   "line": 15,
+   "file": "day26-line015.mp3",
+   "sentence_id": "zh-c1-day26-s15",
+   "zh": "每一段旅程都是一次心灵的洗礼。",
+   "pinyin": "Měi yí duàn lǚchéng dōu shì yí cì xīnlíng de xǐlǐ.",
+   "ar": "كل رحلة هي تطهير للروح",
+   "bytes": 26304
+  }
+ ]
+}

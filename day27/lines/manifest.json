@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 27,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "zh-c1-day27-s01",
+   "zh": "怀旧是对逝去时光的一种温柔的怀念。",
+   "pinyin": "Huáijiù shì duì shìqù shíguāng de yì zhǒng wēnróu de huáiniàn.",
+   "ar": "النوستالجيا هي حنين رقيق للأيام اللي راحت",
+   "bytes": 34368
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "zh-c1-day27-s02",
+   "zh": "喜悦像春风，悄无声息地拂过心田。",
+   "pinyin": "Xǐyuè xiàng chūnfēng, qiāowú shēngxī dìfúguò xīntián.",
+   "ar": "الفرحة زي نسمة الربيع، بتعدي على القلب في هدوء",
+   "bytes": 35712
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "zh-c1-day27-s03",
+   "zh": "孤独并不总是坏事，它让人有机会与自己对话。",
+   "pinyin": "Gūdú bìng bù zǒngshì huàishì, tā ràng rén yǒu jīhuì yǔ zìjǐ duì huà.",
+   "ar": "الوحدة مش دايما وحشة، بتديك فرصة تحاور نفسك",
+   "bytes": 36288
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "zh-c1-day27-s04",
+   "zh": "思念是一条无形的线，牵动着远方的亲人。",
+   "pinyin": "Sīniàn shì yì tiáo wúxíng de xiàn, qiāndòng zhe yuǎnfāng de qīnrén.",
+   "ar": "الاشتياق خيط مش باين، بيشدنا لأهلنا البعاد",
+   "bytes": 39552
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "zh-c1-day27-s05",
+   "zh": "感激之情应当用行动来表达。",
+   "pinyin": "Gǎnjī zhīqíng yīngdāng yòng xíngdòng lái biǎodá.",
+   "ar": "الامتنان لازم يتعبر عنه بالأفعال",
+   "bytes": 28608
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "zh-c1-day27-s06",
+   "zh": "悲伤是人生的必修课，教会我们珍惜。",
+   "pinyin": "Bēishāng shì rénshēng de bìxiūkè, jiàohuì wǒmen zhēnxī.",
+   "ar": "الحزن درس لازم في الحياة، بيعلمنا نقدر النعم",
+   "bytes": 38784
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "zh-c1-day27-s07",
+   "zh": "同理心是人与人之间最珍贵的桥梁。",
+   "pinyin": "Tónglǐ xīnshì rén yǔ rén zhījiān zuì zhēnguì de qiáoliáng.",
+   "ar": "التعاطف أغلى جسر بين البشر",
+   "bytes": 31488
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "zh-c1-day27-s08",
+   "zh": "愧疚感促使人们反省自己的行为。",
+   "pinyin": "Kuìjiù gǎn cùshǐ rénmen fǎnxǐng zìjǐ de xíngwéi.",
+   "ar": "الشعور بالذنب بيخلي الإنسان يراجع أفعاله",
+   "bytes": 25344
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "zh-c1-day27-s09",
+   "zh": "惊喜往往在不经意间降临。",
+   "pinyin": "Jīngxǐ wǎngwǎng zài bù jīngyì jiān jiànglín.",
+   "ar": "المفاجأة الحلوة بتيجي على غفلة",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "zh-c1-day27-s10",
+   "zh": "失落感是成长过程中不可避免的一部分。",
+   "pinyin": "Shīluògǎn shì chéngzhǎng guòchéng zhōng bù kěbìmiǎn de yí bùfèn.",
+   "ar": "الإحساس بالخسارة جزء لازم من النضج",
+   "bytes": 32064
+  },
+  {
+   "line": 11,
+   "file": "day27-line011.mp3",
+   "sentence_id": "zh-c1-day27-s11",
+   "zh": "爱是一种能力，需要不断地学习和培养。",
+   "pinyin": "Àishì yì zhǒng nénglì, xūyào bú duàn dì xuéxí hé péiyǎng.",
+   "ar": "الحب مهارة، محتاجة تتعلم وتتغذى",
+   "bytes": 32832
+  },
+  {
+   "line": 12,
+   "file": "day27-line012.mp3",
+   "sentence_id": "zh-c1-day27-s12",
+   "zh": "离别是为了下一次更好的相聚。",
+   "pinyin": "Líbié shì wèi le xià yí cì gèng hǎo de xiāngjù.",
+   "ar": "الفراق علشان اللقا الجاي يبقى أحلى",
+   "bytes": 28992
+  },
+  {
+   "line": 13,
+   "file": "day27-line013.mp3",
+   "sentence_id": "zh-c1-day27-s13",
+   "zh": "宽容能够化解人与人之间的隔阂。",
+   "pinyin": "Kuānróng nénggòu huàjiě rén yǔ rén zhījiān de géhé.",
+   "ar": "التسامح بيهدي الحواجز بين الناس",
+   "bytes": 31488
+  },
+  {
+   "line": 14,
+   "file": "day27-line014.mp3",
+   "sentence_id": "zh-c1-day27-s14",
+   "zh": "宁静的夜晚容易勾起人们的回忆。",
+   "pinyin": "Níngjìng de yèwǎn róngyì gōuqǐ rénmen de huíyì.",
+   "ar": "الليلة الهادية بتفكرك بالذكريات",
+   "bytes": 28224
+  },
+  {
+   "line": 15,
+   "file": "day27-line015.mp3",
+   "sentence_id": "zh-c1-day27-s15",
+   "zh": "满足感来自于对生活的感恩。",
+   "pinyin": "Mǎnzúgǎn láizì yú duì shēnghuó de gǎnēn.",
+   "ar": "الرضا بييجي من شكر النعمة",
+   "bytes": 24384
+  }
+ ]
+}
