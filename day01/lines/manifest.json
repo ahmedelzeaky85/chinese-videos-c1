@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 1,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "zh-c1-day01-s01",
+   "zh": "他不仅学识渊博，而且善于因材施教。",
+   "pinyin": "Tā bù jǐn xuéshí yuānbó, érqiě shànyú yīncái shījiào.",
+   "ar": "هو مش بس واسع المعرفة، ده كمان بيعرف يعلم كل واحد على قده",
+   "bytes": 31872
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "zh-c1-day01-s02",
+   "zh": "鉴于目前的形势，我们不得不重新评估这个计划。",
+   "pinyin": "Jiànyú mùqián de xíngshì, wǒmen bù debù chóngxīn pínggū zhège jìhuà.",
+   "ar": "في ضوء الوضع الحالي، لازم نعيد تقييم الخطة دي",
+   "bytes": 33792
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "zh-c1-day01-s03",
+   "zh": "即使遇到再大的困难，她也绝不会半途而废。",
+   "pinyin": "Jíshǐ yùdào zài dà de kùnnán, tā yě juébúhuì bàntú érfèi.",
+   "ar": "حتى لو قابلت صعوبات مهما كانت كبيرة، مستحيل تبطل في نص الطريق",
+   "bytes": 30912
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "zh-c1-day01-s04",
+   "zh": "与其抱怨环境，不如改变自己。",
+   "pinyin": "Yǔqí bàoyuàn huánjìng, bù rú gǎibiàn zìjǐ.",
+   "ar": "بدل ما تشتكي من الظروف، الأحسن تغير نفسك",
+   "bytes": 30144
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "zh-c1-day01-s05",
+   "zh": "既然你已经答应了，就应该信守承诺。",
+   "pinyin": "Jìrán nǐ yǐjīng dāyìng le, jiù yīnggāi xìnshǒu chéngnuò.",
+   "ar": "بما إنك وعدت، يبقى لازم توفي بوعدك",
+   "bytes": 28608
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "zh-c1-day01-s06",
+   "zh": "随着研究的深入，问题变得愈加复杂。",
+   "pinyin": "Suízhe yánjiū de shēnrù, wèntí biànde yùjiā fùzá.",
+   "ar": "مع تعمق البحث، المشكلة بقت أكتر تعقيد",
+   "bytes": 30144
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "zh-c1-day01-s07",
+   "zh": "这项政策虽然出发点是好的，却收效甚微。",
+   "pinyin": "Zhèxiàng zhèngcè suīrán chūfādiǎn shì hǎo de, què shōuxiào shènwēi.",
+   "ar": "السياسة دي نيتها كويسة، بس نتايجها ضئيلة جدا",
+   "bytes": 38208
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "zh-c1-day01-s08",
+   "zh": "无论你持什么立场，都应该尊重事实。",
+   "pinyin": "Wúlùn nǐ chí shénme lìchǎng, dōu yīnggāi zūnzhòng shìshí.",
+   "ar": "مهما كان موقفك، لازم تحترم الحقايق",
+   "bytes": 31872
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "zh-c1-day01-s09",
+   "zh": "他之所以成功，是因为从不轻言放弃。",
+   "pinyin": "Tā zhīsuǒyǐ chénggōng, shìyīnwèi cóngbù qīngyán fàngqì.",
+   "ar": "هو نجح علشان عمره ما استسلم بسهولة",
+   "bytes": 28032
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "zh-c1-day01-s10",
+   "zh": "由此可见，理论与实践密不可分。",
+   "pinyin": "Yóucǐ kějiàn, lǐlùn yǔ shíjiàn mìbù kěfēn.",
+   "ar": "من ده نستنتج إن النظرية والتطبيق مرتبطين ببعض مش بيفترقوا",
+   "bytes": 28992
+  },
+  {
+   "line": 11,
+   "file": "day01-line011.mp3",
+   "sentence_id": "zh-c1-day01-s11",
+   "zh": "除非有确凿的证据，否则不能轻易下结论。",
+   "pinyin": "Chúfēi yǒu quèzáo de zhèngjù, fǒuzé bùnéng qīngyì xiàjiélùn.",
+   "ar": "مينفعش نطلع باستنتاج بسهولة غير لو في دليل قاطع",
+   "bytes": 30528
+  },
+  {
+   "line": 12,
+   "file": "day01-line012.mp3",
+   "sentence_id": "zh-c1-day01-s12",
+   "zh": "一方面要发展经济，另一方面也要保护环境。",
+   "pinyin": "Yì fāngmiàn yào fāzhǎn jīngjì, lìngyī fāngmiàn yě yào bǎohù huánjìng.",
+   "ar": "من ناحية لازم نطور الاقتصاد، ومن ناحية تانية لازم نحمي البيئة",
+   "bytes": 34944
+  },
+  {
+   "line": 13,
+   "file": "day01-line013.mp3",
+   "sentence_id": "zh-c1-day01-s13",
+   "zh": "他不但精通英语，还通晓法语和德语。",
+   "pinyin": "Tā bùdàn jīngtōng Yīngyǔ, hái tōngxiǎo fǎyǔ hé déyǔ.",
+   "ar": "هو مش بس متقن الإنجليزي، ده كمان بيعرف الفرنسي والألماني",
+   "bytes": 31488
+  },
+  {
+   "line": 14,
+   "file": "day01-line014.mp3",
+   "sentence_id": "zh-c1-day01-s14",
+   "zh": "只要方法得当，再难的问题也能迎刃而解。",
+   "pinyin": "Zhǐyào fāngfǎ dédàng, zài nán de wèntí yě néng yíngrèn érjiě.",
+   "ar": "طالما الطريقة صح، أصعب مشكلة بتتحل بسهولة",
+   "bytes": 36288
+  },
+  {
+   "line": 15,
+   "file": "day01-line015.mp3",
+   "sentence_id": "zh-c1-day01-s15",
+   "zh": "尽管任务艰巨，团队仍然按时完成了工作。",
+   "pinyin": "Jǐnguǎn rènwù jiānjù, tuánduì réngrán ànshí wánchéng le gōngzuò.",
+   "ar": "رغم إن المهمة كانت صعبة، الفريق خلص الشغل في ميعاده",
+   "bytes": 33792
+  }
+ ]
+}

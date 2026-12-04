@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 5,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "zh-c1-day05-s01",
+   "zh": "时间如流水，一去不复返。",
+   "pinyin": "Shíjiān rú liúshuǐ, yí qùbù fùfǎn.",
+   "ar": "الوقت زي المية الجارية، بيروح ومبيرجعش",
+   "bytes": 30528
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "zh-c1-day05-s02",
+   "zh": "知识是照亮人生道路的明灯。",
+   "pinyin": "Zhīshí shì zhàoliàng rénshēng dàolù de míngdēng.",
+   "ar": "المعرفة هي المصباح اللي بينور طريق الحياة",
+   "bytes": 27648
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "zh-c1-day05-s03",
+   "zh": "他的话像春风一样温暖了每个人的心。",
+   "pinyin": "Tā dehuà xiàng chūnfēng yíyàng wēnnuǎn le měi ge rén de xīn.",
+   "ar": "كلامه زي نسمة الربيع، دفى قلوب الكل",
+   "bytes": 33984
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "zh-c1-day05-s04",
+   "zh": "困难是磨炼意志的试金石。",
+   "pinyin": "Kùnnán shì móliàn yìzhì de shìjīnshí.",
+   "ar": "الصعوبات هي الاختبار الحقيقي للإرادة",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "zh-c1-day05-s05",
+   "zh": "这本书像一把钥匙，为我打开了新的世界。",
+   "pinyin": "Zhè běnshū xiàng yì bǎ yàoshi, wèi wǒ dǎkāi le xīn de shìjiè.",
+   "ar": "الكتاب ده زي المفتاح، فتحلي عالم جديد",
+   "bytes": 33792
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "zh-c1-day05-s06",
+   "zh": "她的微笑像阳光一样驱散了阴霾。",
+   "pinyin": "Tā de wēixiào xiàng yángguāng yíyàng qūsàn le yīnmái.",
+   "ar": "ابتسامتها زي الشمس، بددت الغيوم",
+   "bytes": 30528
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "zh-c1-day05-s07",
+   "zh": "友情是一杯陈年老酒，越久越香醇。",
+   "pinyin": "Yǒuqíng shì yì bēi chénnián lǎojiǔ, yuèjiǔyuè xiāngchún.",
+   "ar": "الصداقة زي الخمرة القديمة، كل ما تعدي تزيد حلاوة",
+   "bytes": 35904
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "zh-c1-day05-s08",
+   "zh": "生活就像一面镜子，你笑它也笑。",
+   "pinyin": "Shēnghuó jiù xiàng yí miànjìngzi, nǐ xiào tā yě xiào.",
+   "ar": "الحياة زي المراية، تبصلها تضحك تضحكلك",
+   "bytes": 31488
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "zh-c1-day05-s09",
+   "zh": "希望是黑暗中的一束光，指引我们前行。",
+   "pinyin": "Xīwàng shì hēiàn zhōng de yí shù guāng, zhǐyǐn wǒmen qiánxíng.",
+   "ar": "الأمل شعاع نور في الضلمة، بيرشدنا قدام",
+   "bytes": 32064
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "zh-c1-day05-s10",
+   "zh": "他的心灵像水晶一样纯净透明。",
+   "pinyin": "Tā de xīnlíng xiàng shuǐjīng yíyàng chúnjìng tòumíng.",
+   "ar": "قلبه زي الكريستال، نقي وشفاف",
+   "bytes": 33792
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "zh-c1-day05-s11",
+   "zh": "批评如同良药，虽苦却利于病。",
+   "pinyin": "Pīpíng rútóng liángyào, suīkǔ què lìyú bìng.",
+   "ar": "النقد زي الدوا، مر بس بينفع",
+   "bytes": 33792
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "zh-c1-day05-s12",
+   "zh": "学习如逆水行舟，不进则退。",
+   "pinyin": "Xuéxí rú nìshuǐ xíngzhōu, bú jìnzétuì.",
+   "ar": "التعلم زي تجديف عكس التيار، مش هتقدم هترجع لورا",
+   "bytes": 29952
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "zh-c1-day05-s13",
+   "zh": "青春是一首短暂而美丽的诗。",
+   "pinyin": "Qīngchūn shì yì shǒu duǎnzàn ér měilì de shī.",
+   "ar": "الشباب قصيدة قصيرة وجميلة",
+   "bytes": 28032
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "zh-c1-day05-s14",
+   "zh": "他的话犹如当头棒喝，让我幡然醒悟。",
+   "pinyin": "Tā dehuà yóurú dāngtóu bànghè, ràng wǒ fānrán xǐngwù.",
+   "ar": "كلامه كان زي صاعقة، صحاني فجأة",
+   "bytes": 31872
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "zh-c1-day05-s15",
+   "zh": "人生的旅途上，每一步都算数。",
+   "pinyin": "Rénshēng de lǚtú shàng, měi yí bù dōu suànshù.",
+   "ar": "في رحلة الحياة، كل خطوة بتتحسب",
+   "bytes": 25344
+  }
+ ]
+}

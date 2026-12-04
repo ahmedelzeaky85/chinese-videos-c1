@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 4,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "zh-c1-day04-s01",
+   "zh": "依我看，这个问题的关键在于沟通。",
+   "pinyin": "Yīwǒkàn, zhège wèntí de guānjiàn zàiyú gōutōng.",
+   "ar": "من وجهة نظري، مفتاح المشكلة دي هو التواصل",
+   "bytes": 26304
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "zh-c1-day04-s02",
+   "zh": "恕我直言，你的方案缺乏可行性。",
+   "pinyin": "Shùwǒ zhíyán, nǐ de fāngàn quēfá kěxíngxìng.",
+   "ar": "اسمحلي أقولها بصراحة، خطتك مش قابلة للتنفيذ",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "zh-c1-day04-s03",
+   "zh": "我个人认为，这个决定值得商榷。",
+   "pinyin": "Wǒ ge rén rènwéi, zhège juédìng zhíde shāngquè.",
+   "ar": "أنا شخصيا شايف إن القرار ده محتاج إعادة نظر",
+   "bytes": 26112
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "zh-c1-day04-s04",
+   "zh": "客观地说，他的表现超出了预期。",
+   "pinyin": "Kèguān dìshuō, tā de biǎoxiàn chāochū le yùqī.",
+   "ar": "بشكل موضوعي، أداه كان أكتر من المتوقع",
+   "bytes": 29184
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "zh-c1-day04-s05",
+   "zh": "坦率地讲，我对此持保留态度。",
+   "pinyin": "Tǎnshuàidì jiǎng, wǒ duì cǐ chí bǎoliú tàidù.",
+   "ar": "بصراحة، أنا متحفظ على الموضوع ده",
+   "bytes": 25152
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "zh-c1-day04-s06",
+   "zh": "从长远的角度来看，这项投资是明智的。",
+   "pinyin": "Cóng chángyuǎn de jiǎodù láikàn, zhèxiàng tóuzī shì míngzhì de.",
+   "ar": "على المدى البعيد، الاستثمار ده قرار حكيم",
+   "bytes": 28224
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "zh-c1-day04-s07",
+   "zh": "毫不夸张地说，这是他最好的一部作品。",
+   "pinyin": "Háobù kuāzhāng dìshuō, zhè shì tā zuìhǎo de yí bù zuòpǐn.",
+   "ar": "من غير مبالغة، دي أحسن أعماله",
+   "bytes": 28224
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "zh-c1-day04-s08",
+   "zh": "就事论事，我们应该关注问题本身。",
+   "pinyin": "Jiù shìlùnshì, wǒmen yīnggāi guānzhù wèntí běnshēn.",
+   "ar": "بموضوعية، لازم نركز على المشكلة نفسها",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "zh-c1-day04-s09",
+   "zh": "总的来说，会议取得了积极的成果。",
+   "pinyin": "Zǒngde láishuō, huìyì qǔdé le jījí de chéngguǒ.",
+   "ar": "بشكل عام، الاجتماع حقق نتايج إيجابية",
+   "bytes": 27648
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "zh-c1-day04-s10",
+   "zh": "平心而论，双方都有一定的责任。",
+   "pinyin": "Píngxīn érlùn, shuāngfāng dōu yǒu yídìng de zérèn.",
+   "ar": "بإنصاف، الطرفين عليهم شوية مسؤولية",
+   "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "zh-c1-day04-s11",
+   "zh": "在我看来，预防胜于治疗。",
+   "pinyin": "Zài wǒ kànlái, yùfáng shèng yú zhìliáo.",
+   "ar": "في رأيي، الوقاية خير من العلاج",
+   "bytes": 23232
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "zh-c1-day04-s12",
+   "zh": "说实话，我对这个结果并不感到意外。",
+   "pinyin": "Shuō shíhuà, wǒ duì zhège jiéguǒ bìng bù gǎndào yìwài.",
+   "ar": "بصراحة، أنا مش متفاجئ من النتيجة دي",
+   "bytes": 26688
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "zh-c1-day04-s13",
+   "zh": "从某种意义上说，失败也是一种财富。",
+   "pinyin": "Cóng mǒuzhǒng yìyì shàng shuō, shībài yě shì yì zhǒng cáifù.",
+   "ar": "بمعنى من المعاني، الفشل برضه كنز",
+   "bytes": 28032
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "zh-c1-day04-s14",
+   "zh": "毋庸置疑，她的贡献功不可没。",
+   "pinyin": "Wúyōng zhìyí, tā de gòngxiàn gōngbù kěméi.",
+   "ar": "من غير شك، مساهمتها مهمة ومشكورة",
+   "bytes": 25152
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "zh-c1-day04-s15",
+   "zh": "换个角度看，这件事未必是坏事。",
+   "pinyin": "Huàn ge jiǎodùkàn, zhèjiàn shì wèibì shì huàishì.",
+   "ar": "من زاوية تانية، الموضوع ده ممكن يبقى مش وحش",
+   "bytes": 27264
+  }
+ ]
+}

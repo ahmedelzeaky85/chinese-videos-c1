@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 3,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "zh-c1-day03-s01",
+   "zh": "兹定于下周一上午九点召开董事会。",
+   "pinyin": "Zī dìngyú xiàzhōuyī shàngwǔ jiǔdiǎn zhàokāi dǒngshìhuì.",
+   "ar": "بناء على ده، اتحدد عقد مجلس الإدارة يوم الاتنين الجاي الساعة تسعة الصبح",
+   "bytes": 29952
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "zh-c1-day03-s02",
+   "zh": "特此通知，敬请各位准时出席。",
+   "pinyin": "Tècǐ tōngzhī, jìngqǐng gèwèi zhǔnshí chūxí.",
+   "ar": "نحيطكم علما بالتشرف بالحضور في الميعاد",
+   "bytes": 27648
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "zh-c1-day03-s03",
+   "zh": "关于贵公司提出的合作意向，我们深表感谢。",
+   "pinyin": "Guānyú guì gōngsī tíchū de hézuò yìxiàng, wǒmen shēnbiǎo gǎnxiè.",
+   "ar": "بالنسبة لعرض التعاون من شركتكم، إحنا ممتنين جدا",
+   "bytes": 29568
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "zh-c1-day03-s04",
+   "zh": "现将有关事项通知如下。",
+   "pinyin": "Xiànjiāng yǒu guān shìxiàng tōngzhī rúxià.",
+   "ar": "دي تفاصيل الموضوعات المعلنة أدناه",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "zh-c1-day03-s05",
+   "zh": "敬请谅解由此带来的不便。",
+   "pinyin": "Jìngqǐng liàngjiě yóucǐ dàilái de bú biàn.",
+   "ar": "نرجو تفهمكم للإزعاج الناتج عن كده",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "zh-c1-day03-s06",
+   "zh": "本单位对此事件高度重视，已展开调查。",
+   "pinyin": "Běn dānwèi duì cǐ shìjiàn gāodù zhòngshì, yǐ zhǎnkāi diàochá.",
+   "ar": "مؤسستنا بتدي أهمية كبيرة للحدث ده وبدأت تحقيق",
+   "bytes": 28992
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "zh-c1-day03-s07",
+   "zh": "恳请贵方尽快予以回复。",
+   "pinyin": "Kěnqǐng guìfāng jǐnkuài yǔyǐ huífù.",
+   "ar": "نرجو من سيادتكم الرد في أقرب وقت",
+   "bytes": 22464
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "zh-c1-day03-s08",
+   "zh": "经研究决定，自即日起实行新规。",
+   "pinyin": "Jīng yánjiū juédìng, zìjí rìqǐ shíxíng xīnguī.",
+   "ar": "بعد دراسة وقرار، اللوائح الجديدة هتتطبق ابتداء من النهارده",
+   "bytes": 27264
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "zh-c1-day03-s09",
+   "zh": "如有疑问，请随时与我们联系。",
+   "pinyin": "Rú yǒu yíwèn, qǐng suíshí yǔ wǒmen liánxì.",
+   "ar": "لو عندكم أي استفسار، تفضلوا بالتواصل معانا في أي وقت",
+   "bytes": 24192
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "zh-c1-day03-s10",
+   "zh": "我们对此次失误深表歉意。",
+   "pinyin": "Wǒmen duì cǐcì shīwù shēnbiǎo qiànyì.",
+   "ar": "إحنا بنعتذر بشدة عن الغلطة دي",
+   "bytes": 23232
+  },
+  {
+   "line": 11,
+   "file": "day03-line011.mp3",
+   "sentence_id": "zh-c1-day03-s11",
+   "zh": "本协议自双方签字之日起生效。",
+   "pinyin": "Běn xiéyì zì shuāngfāng qiānzì zhīrìqǐ shēngxiào.",
+   "ar": "الاتفاقية دي سارية من تاريخ توقيع الطرفين",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day03-line012.mp3",
+   "sentence_id": "zh-c1-day03-s12",
+   "zh": "请贵方务必在规定期限内提交材料。",
+   "pinyin": "Qǐng guìfāng wùbì zài guīdìng qīxiànnèi tíjiāo cáiliào.",
+   "ar": "نرجو منكم التأكد من تقديم المستندات في الموعد المحدد",
+   "bytes": 29568
+  },
+  {
+   "line": 13,
+   "file": "day03-line013.mp3",
+   "sentence_id": "zh-c1-day03-s13",
+   "zh": "值此机会，向各位致以诚挚的谢意。",
+   "pinyin": "Zhícǐ jīhuì, xiàng gèwèi zhìyǐ chéngzhì de xièyì.",
+   "ar": "بالمناسبة دي، بنوجه لكم خالص الشكر",
+   "bytes": 28224
+  },
+  {
+   "line": 14,
+   "file": "day03-line014.mp3",
+   "sentence_id": "zh-c1-day03-s14",
+   "zh": "上述条款如有变更，恕不另行通知。",
+   "pinyin": "Shàngshù tiáokuǎn rú yǒu biàngēng, shù bú lìngxíng tōngzhī.",
+   "ar": "البنود السابقة لو اتغيرت، مش هيكون في إشعار إضافي",
+   "bytes": 29568
+  },
+  {
+   "line": 15,
+   "file": "day03-line015.mp3",
+   "sentence_id": "zh-c1-day03-s15",
+   "zh": "谨代表全体员工，感谢您的支持与信任。",
+   "pinyin": "Jǐn dàibiǎo quántǐ yuángōng, gǎnxiènín de zhīchí yǔ xìnrèn.",
+   "ar": "نيابة عن كل الموظفين، بنشكركم على دعمكم وثقتكم",
+   "bytes": 37824
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 2,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "zh-c1-day02-s01",
+   "zh": "城市化进程改变了人们的生活方式。",
+   "pinyin": "Chéngshìhuà jìnchéng gǎibiàn le rénmen de shēnghuó fāngshì.",
+   "ar": "التوسع العمراني غير أسلوب حياة الناس",
+   "bytes": 33024
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "zh-c1-day02-s02",
+   "zh": "他的当选体现了选民对改革的期待。",
+   "pinyin": "Tā de dāngxuǎn tǐxiàn le xuǎnmín duì gǎigé de qīdài.",
+   "ar": "فوزه في الانتخابات بيعكس توقع الناخبين للإصلاح",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "zh-c1-day02-s03",
+   "zh": "这项发明的实用性还有待验证。",
+   "pinyin": "Zhèxiàng fāmíng de shíyòngxìng háiyǒu dài yànzhèng.",
+   "ar": "الجانب العملي للاختراع ده لسه محتاج يتأكد",
+   "bytes": 24384
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "zh-c1-day02-s04",
+   "zh": "全球化给传统文化带来了机遇与挑战。",
+   "pinyin": "Quánqiúhuà gěi chuántǒng wénhuà dàilái le jīyù yǔ tiǎozhàn.",
+   "ar": "العولمة جابت للثقافات التقليدية فرص وتحديات",
+   "bytes": 35328
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "zh-c1-day02-s05",
+   "zh": "她对音乐的敏感性令人钦佩。",
+   "pinyin": "Tā duì yīnyuè de mǐngǎnxìng lìngrén qīnpèi.",
+   "ar": "حساسيتها للموسيقى حاجة تستحق الإعجاب",
+   "bytes": 24384
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "zh-c1-day02-s06",
+   "zh": "这种药物的副作用尚不明确。",
+   "pinyin": "Zhèzhǒng yàowù de fùzuòyòng shàng bù míngquè.",
+   "ar": "الأعراض الجانبية للدوا ده لسه مش واضحة",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "zh-c1-day02-s07",
+   "zh": "志愿者们的奉献精神感动了整个社区。",
+   "pinyin": "Zhìyuànzhěmen de fèngxiàn jīngshén gǎndòng le zhěng ge shèqū.",
+   "ar": "روح التطوع عند المتطوعين أثرت في المجتمع كله",
+   "bytes": 28992
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "zh-c1-day02-s08",
+   "zh": "信息的透明度是建立信任的基础。",
+   "pinyin": "Xìnxī de tòumíngdù shì jiànlì xìnrèn de jīchǔ.",
+   "ar": "شفافية المعلومات هي أساس بناء الثقة",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "zh-c1-day02-s09",
+   "zh": "他的演讲充满了感染力和说服力。",
+   "pinyin": "Tā de yǎnjiǎng chōngmǎn le gǎnrǎnlì hé shuō fúlì.",
+   "ar": "خطابه كان مليان تأثير وقدرة على الإقناع",
+   "bytes": 25728
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "zh-c1-day02-s10",
+   "zh": "科技的进步极大地提高了生产效率。",
+   "pinyin": "Kējì de jìnbù jídàdìtígāo le shēngchǎn xiàolǜ.",
+   "ar": "تقدم التكنولوجيا زود كفاءة الإنتاج بشكل ضخم",
+   "bytes": 29568
+  },
+  {
+   "line": 11,
+   "file": "day02-line011.mp3",
+   "sentence_id": "zh-c1-day02-s11",
+   "zh": "这位作家的创造性在文坛独树一帜。",
+   "pinyin": "Zhèwèi zuòjiā de chuàngzàoxìng zài wéntán dúshù yīzhì.",
+   "ar": "إبداع الكاتب ده مميز ومتفرد في الوسط الأدبي",
+   "bytes": 29184
+  },
+  {
+   "line": 12,
+   "file": "day02-line012.mp3",
+   "sentence_id": "zh-c1-day02-s12",
+   "zh": "消费者的权益应当受到法律的保护。",
+   "pinyin": "Xiāofèizhě de quányì yīngdāng shòudào fǎlǜ de bǎohù.",
+   "ar": "حقوق المستهلك لازم يحميها القانون",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day02-line013.mp3",
+   "sentence_id": "zh-c1-day02-s13",
+   "zh": "会议的出席率比预期的要高得多。",
+   "pinyin": "Huìyì de chūxílǜ bǐ yùqī de yào gāode duō.",
+   "ar": "نسبة الحضور في الاجتماع كانت أعلى بكتير من المتوقع",
+   "bytes": 25728
+  },
+  {
+   "line": 14,
+   "file": "day02-line014.mp3",
+   "sentence_id": "zh-c1-day02-s14",
+   "zh": "可持续发展需要全社会的共同努力。",
+   "pinyin": "Kě chíxù fāzhǎn xūyào quán shèhuì de gòngtóng nǔlì.",
+   "ar": "التنمية المستدامة محتاجة مجهود المجتمع كله",
+   "bytes": 31872
+  },
+  {
+   "line": 15,
+   "file": "day02-line015.mp3",
+   "sentence_id": "zh-c1-day02-s15",
+   "zh": "他的概括能力在同事中首屈一指。",
+   "pinyin": "Tā de gàikuò nénglì zài tóngshì zhōng shǒuqū yīzhǐ.",
+   "ar": "قدرته على التلخيص الأولى بين زمايله",
+   "bytes": 29184
+  }
+ ]
+}
