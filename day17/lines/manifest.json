@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 17,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "zh-c1-day17-s01",
+   "zh": "哲学的意义在于追问生命的价值。",
+   "pinyin": "Zhéxué de yìyì zài yú zhuīwèn shēngmìng de jiàzhí.",
+   "ar": "معنى الفلسفة في السؤال عن قيمة الحياة",
+   "bytes": 28224
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "zh-c1-day17-s02",
+   "zh": "真正的智慧是知道自己的无知。",
+   "pinyin": "Zhēnzhèng de zhìhuì shì zhīdào zìjǐ de wúzhī.",
+   "ar": "الحكمة الحقيقية هي إنك تعرف إنك مش عارف",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "zh-c1-day17-s03",
+   "zh": "自由不仅是一种权利，更是一种责任。",
+   "pinyin": "Zìyóu bù jǐn shì yì zhǒng quánlì, gèng shì yì zhǒng zérèn.",
+   "ar": "الحرية مش بس حق، كمان مسؤولية",
+   "bytes": 32448
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "zh-c1-day17-s04",
+   "zh": "幸福不在于拥有多少，而在于内心的满足。",
+   "pinyin": "Xìngfú bú zài yú yōngyǒu duōshǎo, ér zài yú nèixīn de mǎnzú.",
+   "ar": "السعادة مش في كتر الممتلكات، في الرضا الداخلي",
+   "bytes": 33408
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "zh-c1-day17-s05",
+   "zh": "人生的意义需要自己去创造和赋予。",
+   "pinyin": "Rénshēng de yìyì xūyào zìjǐ qù chuàngzào hé fùyǔ.",
+   "ar": "معنى الحياة محتاج تخلقه وتديه بنفسك",
+   "bytes": 29568
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "zh-c1-day17-s06",
+   "zh": "思考使人超越眼前的局限，看得更远。",
+   "pinyin": "Sīkǎo shǐrén chāoyuè yǎnqián de júxiàn, kànde gèng yuǎn.",
+   "ar": "التفكير بيخلي الإنسان يتخطى الحاضر ويشوف أبعد",
+   "bytes": 28992
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "zh-c1-day17-s07",
+   "zh": "真理往往掌握在少数人的手中。",
+   "pinyin": "Zhēnlǐ wǎngwǎng zhǎngwò zài shǎoshù rén de shǒuzhōng.",
+   "ar": "الحقيقة غالبا بتكون مع القلة",
+   "bytes": 25344
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "zh-c1-day17-s08",
+   "zh": "怀疑是通向真理的必经之路。",
+   "pinyin": "Huáiyí shì tōngxiàng zhēnlǐ de bìjīng zhīlù.",
+   "ar": "الشك هو الطريق الوحيد للحقيقة",
+   "bytes": 30528
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "zh-c1-day17-s09",
+   "zh": "内心的平静来自于对生活的接纳。",
+   "pinyin": "Nèixīn de píngjìng láizì yú duì shēnghuó de jiēnà.",
+   "ar": "السلام الداخلي بييجي من تقبل الحياة",
+   "bytes": 27072
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "zh-c1-day17-s10",
+   "zh": "人的尊严是不可让渡的。",
+   "pinyin": "Rén de zūnyán shì bù kě ràngdù de.",
+   "ar": "كرامة الإنسان مينفعش تتنازل عنها",
+   "bytes": 18624
+  },
+  {
+   "line": 11,
+   "file": "day17-line011.mp3",
+   "sentence_id": "zh-c1-day17-s11",
+   "zh": "时间是世界上最公平的资源。",
+   "pinyin": "Shíjiān shì shìjiè shàng zuì gōngpíng de zīyuán.",
+   "ar": "الوقت هو أكتر مورد عادل في الدنيا",
+   "bytes": 26304
+  },
+  {
+   "line": 12,
+   "file": "day17-line012.mp3",
+   "sentence_id": "zh-c1-day17-s12",
+   "zh": "孤独有时是思想者最好的伴侣。",
+   "pinyin": "Gūdú yǒu shí shì sīxiǎngzhě zuìhǎo de bànlǚ.",
+   "ar": "العزلة ساعات بتكون أحسن صاحب للمفكر",
+   "bytes": 28224
+  },
+  {
+   "line": 13,
+   "file": "day17-line013.mp3",
+   "sentence_id": "zh-c1-day17-s13",
+   "zh": "知识可以传授，智慧只能启迪。",
+   "pinyin": "Zhīshí kěyǐ chuánshòu, zhìhuì zhǐnéng qǐdí.",
+   "ar": "المعرفة بتتنقل، الحكمة بتتفتح",
+   "bytes": 32064
+  },
+  {
+   "line": 14,
+   "file": "day17-line014.mp3",
+   "sentence_id": "zh-c1-day17-s14",
+   "zh": "变化是宇宙间唯一不变的规律。",
+   "pinyin": "Biànhuà shì yǔzhòu jiān wéiyī bú biàn de guīlǜ.",
+   "ar": "التغيير هو القانون الوحيد الثابت في الكون",
+   "bytes": 29952
+  },
+  {
+   "line": 15,
+   "file": "day17-line015.mp3",
+   "sentence_id": "zh-c1-day17-s15",
+   "zh": "每一个选择都塑造了今天的我们。",
+   "pinyin": "Měi yì ge xuǎnzé dōu sùzào le jīntiān de wǒmen.",
+   "ar": "كل اختيار بنعمله بيشكل اللي إحنا عليه النهارده",
+   "bytes": 25152
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 16,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "zh-c1-day16-s01",
+   "zh": "气候变化已经成为全人类共同面临的危机。",
+   "pinyin": "Qìhòu biànhuà yǐjīng chéngwéi quánrénlèi gòngtóng miànlín de wēijī.",
+   "ar": "تغير المناخ بقى أزمة بتواجه البشرية كلها",
+   "bytes": 35712
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "zh-c1-day16-s02",
+   "zh": "碳中和目标需要全球各国的共同努力。",
+   "pinyin": "Tànzhōng hé mùbiāo xūyào quánqiú gèguó de gòngtóng nǔlì.",
+   "ar": "هدف الحياد الكربوني محتاج تعاون كل الدول",
+   "bytes": 33024
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "zh-c1-day16-s03",
+   "zh": "可再生能源正在逐步取代传统的化石燃料。",
+   "pinyin": "Kě zài shēngnéngyuán zhèngzài zhúbù qǔdài chuántǒng de huàshí ránliào.",
+   "ar": "الطاقة المتجددة بتحل محل الوقود الحفري بالتدريج",
+   "bytes": 31872
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "zh-c1-day16-s04",
+   "zh": "生物多样性的丧失将破坏生态系统的平衡。",
+   "pinyin": "Shēngwù duōyàngxìng de sàngshī jiāng pòhuài shēngtài xìtǒng de pínghéng.",
+   "ar": "فقدان التنوع البيولوجي هيخرب توازن النظام البيئي",
+   "bytes": 36864
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "zh-c1-day16-s05",
+   "zh": "过度捕捞已经导致海洋资源濒临枯竭。",
+   "pinyin": "Guòdù bǔlāo yǐjīng dǎozhì hǎiyáng zīyuán bīnlín kūjié.",
+   "ar": "الصيد الجائر خللى الثروة البحرية على وشك النفاد",
+   "bytes": 31104
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "zh-c1-day16-s06",
+   "zh": "环境保护与经济发展并非不可兼得。",
+   "pinyin": "Huánjìng bǎohù yǔ jīngjì fāzhǎn bìngfēi bù kě jiānde.",
+   "ar": "حماية البيئة والتنمية الاقتصادية ممكن يتحققوا مع بعض",
+   "bytes": 31488
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "zh-c1-day16-s07",
+   "zh": "塑料污染对海洋生物构成了严重的威胁。",
+   "pinyin": "Sùliào wūrǎn duì hǎiyáng shēngwù gòuchéng le yánzhòng de wēixié.",
+   "ar": "تلوث البلاستيك بيهدد الكائنات البحرية بشكل خطير",
+   "bytes": 35904
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "zh-c1-day16-s08",
+   "zh": "植树造林是防治荒漠化的有效措施。",
+   "pinyin": "Zhíshù zàolín shì fángzhì huāngmòhuà de yǒu xiào cuòshī.",
+   "ar": "التشجير وسيلة فعالة لمحاربة التصحر",
+   "bytes": 29952
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "zh-c1-day16-s09",
+   "zh": "极端天气事件的频发敲响了气候变化的警钟。",
+   "pinyin": "Jíduān tiānqì shìjiàn de pínfā qiāoxiǎng le qìhòu biànhuà de jǐngzhōng.",
+   "ar": "تكرار الظواهر الجوية المتطرفة بيدق ناقوس خطر المناخ",
+   "bytes": 35328
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "zh-c1-day16-s10",
+   "zh": "绿色出行方式有助于减少城市的碳排放。",
+   "pinyin": "Lǜsè chūxíng fāngshì yǒu zhùyú jiǎnshǎo chéngshì de tàn páifàng.",
+   "ar": "المواصلات الصديقة للبيئة بتساعد تقلل انبعاثات المدينة",
+   "bytes": 34752
+  },
+  {
+   "line": 11,
+   "file": "day16-line011.mp3",
+   "sentence_id": "zh-c1-day16-s11",
+   "zh": "生态保护需要每个人的参与和担当。",
+   "pinyin": "Shēngtài bǎohù xūyào měi ge rén de cānyù hé dāndāng.",
+   "ar": "حماية البيئة محتاجة مشاركة ومسؤولية كل واحد",
+   "bytes": 28224
+  },
+  {
+   "line": 12,
+   "file": "day16-line012.mp3",
+   "sentence_id": "zh-c1-day16-s12",
+   "zh": "水资源的短缺将制约许多地区的发展。",
+   "pinyin": "Shuǐzīyuán de duǎnquē jiāng zhìyuē xǔduō dìqū de fāzhǎn.",
+   "ar": "نقص الموارد المائية هيقيد تنمية مناطق كتير",
+   "bytes": 29952
+  },
+  {
+   "line": 13,
+   "file": "day16-line013.mp3",
+   "sentence_id": "zh-c1-day16-s13",
+   "zh": "可持续发展的理念已经深入人心。",
+   "pinyin": "Kě chíxù fāzhǎn de lǐniàn yǐjīng shēnrù rénxīn.",
+   "ar": "فكرة التنمية المستدامة دخلت قلوب الناس",
+   "bytes": 28608
+  },
+  {
+   "line": 14,
+   "file": "day16-line014.mp3",
+   "sentence_id": "zh-c1-day16-s14",
+   "zh": "循环经济的模式能够最大限度地减少浪费。",
+   "pinyin": "Xúnhuán jīngjì de móshì nénggòu zuì dà xiàndù dì jiǎnshǎo làngfèi.",
+   "ar": "نموذج الاقتصاد الدائري بيقلل الهدر لأقصى حد",
+   "bytes": 33408
+  },
+  {
+   "line": 15,
+   "file": "day16-line015.mp3",
+   "sentence_id": "zh-c1-day16-s15",
+   "zh": "环境教育应当从娃娃抓起。",
+   "pinyin": "Huánjìng jiàoyù yīngdāng cóng wáwá zhuāqǐ.",
+   "ar": "التربية البيئية لازم تبدأ من الطفولة",
+   "bytes": 22464
+  }
+ ]
+}

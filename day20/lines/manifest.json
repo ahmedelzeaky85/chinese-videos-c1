@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 20,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "zh-c1-day20-s01",
+   "zh": "高等教育的使命不仅是传授知识，更是塑造人格。",
+   "pinyin": "Gāoděng jiàoyù de shǐmìng bù jǐn shì chuánshòu zhīshí, gèng shì sùzào réngé.",
+   "ar": "رسالة التعليم العالي مش بس نقل المعرفة، كمان بناء الشخصية",
+   "bytes": 41088
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "zh-c1-day20-s02",
+   "zh": "大学应当成为思想自由和学术独立的殿堂。",
+   "pinyin": "Dàxué yīngdāng chéngwéi sīxiǎng zìyóu hé xuéshù dúlì de diàntáng.",
+   "ar": "الجامعة المفروض تبقى معقل حرية الفكر واستقلال البحث",
+   "bytes": 37824
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "zh-c1-day20-s03",
+   "zh": "科研与教学相辅相成，缺一不可。",
+   "pinyin": "Kēyán yǔ jiàoxué xiāngfǔ xiāngchéng, quēyī bùkě.",
+   "ar": "البحث والتدريس بيكملوا بعض، مينفعش يتفصلوا",
+   "bytes": 33792
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "zh-c1-day20-s04",
+   "zh": "国际化办学为学生提供了更广阔的视野。",
+   "pinyin": "Guójìhuà bànxué wèi xuéshēng tígōng le gèng guǎngkuò de shìyě.",
+   "ar": "التدويل في التعليم فتح ليه الطلبة آفاق أوسع",
+   "bytes": 32832
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "zh-c1-day20-s05",
+   "zh": "产学研结合是培养应用型人才的有效途径。",
+   "pinyin": "Chǎnxuéyán jiéhé shì péiyǎng yìngyòngxíng réncái de yǒu xiàotújìng.",
+   "ar": "الربط بين الجامعة والصناعة والبحث طريق فعال لتخريج كوادر تطبيقية",
+   "bytes": 31488
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "zh-c1-day20-s06",
+   "zh": "批判性思维是大学教育的核心目标。",
+   "pinyin": "Pīpànxìng sīwéi shì dàxué jiàoyù de héxīn mùbiāo.",
+   "ar": "التفكير النقدي هو هدف التعليم الجامعي الأساسي",
+   "bytes": 30912
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "zh-c1-day20-s07",
+   "zh": "在线教育的发展打破了传统课堂的时空限制。",
+   "pinyin": "Zài xiànjiàoyù de fāzhǎn dǎpò le chuántǒng kètáng de shíkōng xiànzhì.",
+   "ar": "التعليم عن بعد كسر حدود الزمان والمكان للفصول التقليدية",
+   "bytes": 35712
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "zh-c1-day20-s08",
+   "zh": "学术自由是大学创新的土壤。",
+   "pinyin": "Xuéshù zìyóu shì dàxué chuàngxīn de tǔrǎng.",
+   "ar": "الحرية الأكاديمية هي تربة الابتكار الجامعي",
+   "bytes": 27648
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "zh-c1-day20-s09",
+   "zh": "终身学习已经成为现代社会的必然要求。",
+   "pinyin": "Zhōngshēn xuéxí yǐjīng chéngwéi xiàndài shèhuì de bìrán yāoqiú.",
+   "ar": "التعلم مدى الحياة بقى مطلب أساسي في المجتمع العصري",
+   "bytes": 35328
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "zh-c1-day20-s10",
+   "zh": "大学的排名不应成为评价教育质量的唯一标准。",
+   "pinyin": "Dàxué de páimíng bù yīng chéngwéi píngjià jiàoyù zhìliàng de wéiyī biāozhǔn.",
+   "ar": "تصنيف الجامعات مينفعش يبقى المعيار الوحيد لجودة التعليم",
+   "bytes": 36672
+  },
+  {
+   "line": 11,
+   "file": "day20-line011.mp3",
+   "sentence_id": "zh-c1-day20-s11",
+   "zh": "跨学科培养能够提升学生的综合能力。",
+   "pinyin": "Kuàxuékē péiyǎng nénggòu tíshēng xuéshēng de zōnghé nénglì.",
+   "ar": "الدراسة بين التخصصات بترفع قدرات الطالب المتنوعة",
+   "bytes": 31104
+  },
+  {
+   "line": 12,
+   "file": "day20-line012.mp3",
+   "sentence_id": "zh-c1-day20-s12",
+   "zh": "导师的言传身教对学生的成长影响深远。",
+   "pinyin": "Dǎoshī de yánchuán shēnjiào duì xuéshēng de chéngzhǎng yǐngxiǎng shēnyuǎn.",
+   "ar": "قدوة المشرف في القول والفعل بتأثر عميق في نمو الطالب",
+   "bytes": 36672
+  },
+  {
+   "line": 13,
+   "file": "day20-line013.mp3",
+   "sentence_id": "zh-c1-day20-s13",
+   "zh": "奖学金制度帮助了许多贫困学生完成了学业。",
+   "pinyin": "Jiǎngxuéjīn zhìdù bāngzhù le xǔduō pínkùn xuéshēng wánchéng le xuéyè.",
+   "ar": "نظام المنح ساعد طلبة فقراء كتير يكملوا دراستهم",
+   "bytes": 34944
+  },
+  {
+   "line": 14,
+   "file": "day20-line014.mp3",
+   "sentence_id": "zh-c1-day20-s14",
+   "zh": "图书馆是大学的心脏，知识的宝库。",
+   "pinyin": "Túshūguǎn shì dàxué de xīnzàng, zhīshí de bǎokù.",
+   "ar": "المكتبة هي قلب الجامعة وكنز المعرفة",
+   "bytes": 28992
+  },
+  {
+   "line": 15,
+   "file": "day20-line015.mp3",
+   "sentence_id": "zh-c1-day20-s15",
+   "zh": "教育投入是国家面向未来的战略投资。",
+   "pinyin": "Jiàoyù tóurù shì guójiā miànxiàng wèilái de zhànlüè tóuzī.",
+   "ar": "الإنفاق على التعليم استثمار استراتيجي للمستقبل",
+   "bytes": 31104
+  }
+ ]
+}

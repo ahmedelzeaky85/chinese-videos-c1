@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 19,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "zh-c1-day19-s01",
+   "zh": "媒体肩负着传播真相的社会责任。",
+   "pinyin": "Méitǐ jiānfùzhe chuánbō zhēnxiàng de shèhuì zérèn.",
+   "ar": "الإعلام عليه مسؤولية اجتماعية في نقل الحقيقة",
+   "bytes": 28032
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "zh-c1-day19-s02",
+   "zh": "虚假信息的传播速度远远超过了真相。",
+   "pinyin": "Xūjiǎ xìnxī de chuánbō sùdù yuǎnyuǎn chāoguò le zhēnxiàng.",
+   "ar": "الأخبار الكاذبة بتنتشر أسرع بكتير من الحقيقة",
+   "bytes": 29952
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "zh-c1-day19-s03",
+   "zh": "媒体素养是现代人必备的基本素质。",
+   "pinyin": "Méitǐ sùyǎng shì xiàndàirén bìbèi de jīběn sùzhì.",
+   "ar": "الثقافة الإعلامية مهارة أساسية للإنسان العصري",
+   "bytes": 28992
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "zh-c1-day19-s04",
+   "zh": "自媒体的兴起改变了信息传播的格局。",
+   "pinyin": "Zì méitǐ de xīngqǐ gǎibiàn le xìnxī chuánbō de géjú.",
+   "ar": "صعود الإعلام الذاتي غير شكل نشر المعلومات",
+   "bytes": 27072
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "zh-c1-day19-s05",
+   "zh": "新闻报道应当坚持客观、公正、真实的原则。",
+   "pinyin": "Xīnwén bàodào yīngdāng jiānchí kèguān, gōngzhèng, zhēnshí de yuánzé.",
+   "ar": "التغطية الصحفية لازم تلتزم بالموضوعية والنزاهة والحقيقة",
+   "bytes": 41472
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "zh-c1-day19-s06",
+   "zh": "算法推荐在带来便利的同时，也造成了信息茧房。",
+   "pinyin": "Suànfǎ tuījiàn zài dàilái biànlì de tóngshí, yě zàochéng le xìnxī jiǎnfáng.",
+   "ar": "التوصيات بالخوارزميات سهلت، بس عملت فقاعات معلوماتية",
+   "bytes": 39744
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "zh-c1-day19-s07",
+   "zh": "深度报道能够帮助公众理解复杂的社会问题。",
+   "pinyin": "Shēndù bàodào nénggòu bāngzhù gōngzhòng lǐjiě fùzá de shèhuì wèntí.",
+   "ar": "التقارير المعمقة بتساعد الناس تفهم القضايا المعقدة",
+   "bytes": 32832
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "zh-c1-day19-s08",
+   "zh": "保护新闻来源是新闻自由的重要组成部分。",
+   "pinyin": "Bǎohù xīnwén láiyuán shì xīnwén zìyóu de zhòngyào zǔchéng bùfèn.",
+   "ar": "حماية مصادر الصحفيين جزء أساسي من حرية الصحافة",
+   "bytes": 29952
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "zh-c1-day19-s09",
+   "zh": "社交媒体的匿名性助长了网络暴力的蔓延。",
+   "pinyin": "Shèjiāo méitǐ de nìmíngxìng zhùzhǎng le wǎngluò bàolì de mànyán.",
+   "ar": "إخفاء الهوية على السوشيال ميديا ساعد على انتشار التنمر",
+   "bytes": 31104
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "zh-c1-day19-s10",
+   "zh": "主流媒体在重大事件中仍发挥着引导舆论的作用。",
+   "pinyin": "Zhǔliú méitǐ zài zhòngdà shìjiàn zhōng réng fāhuī zhe yǐndǎo yúlùn de zuòyòng.",
+   "ar": "الإعلام الرسمي لسه بيوجه الرأي العام في الأحداث الكبيرة",
+   "bytes": 38592
+  },
+  {
+   "line": 11,
+   "file": "day19-line011.mp3",
+   "sentence_id": "zh-c1-day19-s11",
+   "zh": "信息过载让人们的注意力变得越来越分散。",
+   "pinyin": "Xìnxī guòzài ràng rénmen de zhùyìlì biànde yuèláiyuè fēnsàn.",
+   "ar": "تخمة المعلومات خلت تركيز الناس يتشتت",
+   "bytes": 32064
+  },
+  {
+   "line": 12,
+   "file": "day19-line012.mp3",
+   "sentence_id": "zh-c1-day19-s12",
+   "zh": "事实核查是打击假新闻的重要手段。",
+   "pinyin": "Shìshí héchá shì dǎjī jiǎxīnwén de zhòngyào shǒuduàn.",
+   "ar": "التحقق من الحقايق سلاح مهم ضد الأخبار الكاذبة",
+   "bytes": 30528
+  },
+  {
+   "line": 13,
+   "file": "day19-line013.mp3",
+   "sentence_id": "zh-c1-day19-s13",
+   "zh": "记者的使命是记录时代，见证历史。",
+   "pinyin": "Jìzhě de shǐmìng shì jìlù shídài, jiànzhèng lìshǐ.",
+   "ar": "رسالة الصحفي إنه يوثق العصر ويشهد على التاريخ",
+   "bytes": 27648
+  },
+  {
+   "line": 14,
+   "file": "day19-line014.mp3",
+   "sentence_id": "zh-c1-day19-s14",
+   "zh": "公众有权获得真实、全面的信息。",
+   "pinyin": "Gōngzhòng yǒu quán huòdé zhēnshí, quánmiàn de xìnxī.",
+   "ar": "الجمهور ليه الحق يوصله معلومات صحيحة وكاملة",
+   "bytes": 28992
+  },
+  {
+   "line": 15,
+   "file": "day19-line015.mp3",
+   "sentence_id": "zh-c1-day19-s15",
+   "zh": "媒体融合是传统媒体转型的必然趋势。",
+   "pinyin": "Méitǐ rónghé shì chuántǒng méitǐ zhuǎnxíng de bìrán qūshì.",
+   "ar": "دمج الوسائط هو اتجاه محتوم لتطور الإعلام التقليدي",
+   "bytes": 33984
+  }
+ ]
+}

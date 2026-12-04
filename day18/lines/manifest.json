@@ -1,0 +1,188 @@
+{
+ "level": "c1",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "zh-c1-day18-s01",
+   "zh": "欧麦尔，你最近在减少碳足迹方面做了什么？",
+   "pinyin": "Ōumàiěr, nǐ zuìjìn zài jiǎnshǎo tàn zújì fāngmiàn zuò le shénme?",
+   "ar": "عمر، إنت عملت إيه عشان تقلل بصمتك الكربونية؟",
+   "bytes": 38784
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "zh-c1-day18-s02",
+   "zh": "我开始骑自行车上班，不开车了。",
+   "pinyin": "Wǒ kāishǐ qí zìxíngchē shàngbān, bù kāichē le.",
+   "ar": "بدأت أروح الشغل بالعجلة، مش بالعربية",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "zh-c1-day18-s03",
+   "zh": "这个改变不错，既环保又锻炼身体。",
+   "pinyin": "Zhège gǎibiàn bùcuò, jì huánbǎo yòu duànliàn shēntǐ.",
+   "ar": "التغيير ده حلو، بيحافظ على البيئة وبيريح الجسم",
+   "bytes": 30912
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "zh-c1-day18-s04",
+   "zh": "你呢？听说你家里装了太阳能板。",
+   "pinyin": "Nǐ ne? Tīngshuō nǐ jiālǐ zhuāng le tài yángnéng bǎn.",
+   "ar": "وإنت؟ سمعت إنك ركبت ألواح شمسية في البيت",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "zh-c1-day18-s05",
+   "zh": "对，电费省了一半，碳排放也降了不少。",
+   "pinyin": "Duì, diànfèi shěng le yí bàn, tàn páifàng yě jiàng le bù shǎo.",
+   "ar": "أيوه، فايدة الكهربا قلت للنص، والانبعاثات قلت كتير",
+   "bytes": 31488
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "zh-c1-day18-s06",
+   "zh": "看来可再生能源确实是未来的方向。",
+   "pinyin": "Kànlái kě zài shēngnéngyuán quèshí shì wèilái de fāngxiàng.",
+   "ar": "واضح إن الطاقة المتجددة هي الاتجاه الصح",
+   "bytes": 30912
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "zh-c1-day18-s07",
+   "zh": "没错，不过一次性投入确实不小。",
+   "pinyin": "Méicuò, bùguò yí cì xìng tóurù quèshí bù xiǎo.",
+   "ar": "صح، بس التكلفة الأولية مش قليلة",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "zh-c1-day18-s08",
+   "zh": "从长远来看，这笔投资是值得的。",
+   "pinyin": "Cóng chángyuǎn láikàn, zhèbǐ tóuzī shì zhíde de.",
+   "ar": "على المدى البعيد، الاستثمار ده يستاهل",
+   "bytes": 27264
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "zh-c1-day18-s09",
+   "zh": "你平时还注意什么环保细节？",
+   "pinyin": "Nǐ píngshí hái zhùyì shénme huánbǎo xìjié?",
+   "ar": "بتراعي إيه كمان من تفاصيل البيئة؟",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "zh-c1-day18-s10",
+   "zh": "我尽量不用一次性塑料制品。",
+   "pinyin": "Wǒ jǐnliàng bùyòng yí cì xìng sùliào zhìpǐn.",
+   "ar": "بحاول ما استخدمش البلاستيك اللي بيتترمي",
+   "bytes": 23424
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "zh-c1-day18-s11",
+   "zh": "塑料污染对海洋生物的威胁确实严重。",
+   "pinyin": "Sùliào wūrǎn duì hǎiyáng shēngwù de wēixié quèshí yánzhòng.",
+   "ar": "تلوث البلاستيك بيهدد الكائنات البحرية فعلا",
+   "bytes": 35904
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "zh-c1-day18-s12",
+   "zh": "所以我出门都自带水杯和购物袋。",
+   "pinyin": "Suǒyǐ wǒ chūmén dōu zìdài shuǐbēi hé gòuwùdài.",
+   "ar": "علشان كده لما بطلع باخد كوبايتي وشنطتي معايا",
+   "bytes": 27072
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "zh-c1-day18-s13",
+   "zh": "我们公司也应该推行绿色办公。",
+   "pinyin": "Wǒmen gōngsī yě yīnggāi tuīxíng lǜsè bàngōng.",
+   "ar": "شركتنا المفروض تطبق المكتب الأخضر كمان",
+   "bytes": 22272
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "zh-c1-day18-s14",
+   "zh": "我同意，比如无纸化办公，双面打印。",
+   "pinyin": "Wǒ tóngyì, bǐrú wúzhǐhuà bàngōng, shuāngmiàn dǎyìn.",
+   "ar": "موافق، زي الشغل من غير ورق والطباعة على الوشين",
+   "bytes": 29952
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "zh-c1-day18-s15",
+   "zh": "还有空调的温度设置，夏天不低于二十六度。",
+   "pinyin": "Háiyǒu kōngtiáo de wēndù shèzhì, xiàtiān bù dīyú èrshíliù dù.",
+   "ar": "وكمان تكييف الهوا، في الصيف مش أقل من ستة وعشرين درجة",
+   "bytes": 39744
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "zh-c1-day18-s16",
+   "zh": "这些小习惯积累起来，效果会很可观。",
+   "pinyin": "Zhèxiē xiǎo xíguàn jīlěi qǐlái, xiàoguǒ huì hěn kěguān.",
+   "ar": "العادات الصغيرة دي لما بتتجمع، نتايجها بتبقى محترمة",
+   "bytes": 30912
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "zh-c1-day18-s17",
+   "zh": "说到底，环保是每个人的责任。",
+   "pinyin": "Shuō dàodǐ, huánbǎo shì měi ge rén de zérèn.",
+   "ar": "في الآخر، حماية البيئة مسؤولية كل واحد فينا",
+   "bytes": 24192
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "zh-c1-day18-s18",
+   "zh": "只要人人都迈出一小步，世界就会大不一样。",
+   "pinyin": "Zhǐyào rénrén dōu màichū yì xiǎobù, shìjiè jiù huì dà bù yíyàng.",
+   "ar": "لو كل واحد عمل خطوة صغيرة، الدنيا هتتغير",
+   "bytes": 32064
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "zh-c1-day18-s19",
+   "zh": "下周我们向公司提交一份绿色办公的倡议吧。",
+   "pinyin": "Xiàzhōu wǒmen xiàng gōngsī tíjiāo yí fèn lǜsè bàngōng de chàngyì ba.",
+   "ar": "الأسبوع الجاي نقدم اقتراح المكتب الأخضر للشركة",
+   "bytes": 34368
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "zh-c1-day18-s20",
+   "zh": "好主意，我来起草初稿。",
+   "pinyin": "Hǎo zhǔyì, wǒ lái qǐcǎo chūgǎo.",
+   "ar": "فكرة حلوة، أنا هكتب المسودة الأولى",
+   "bytes": 17088
+  }
+ ]
+}
