@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 13,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "zh-c1-day13-s01",
+   "zh": "公民的参与是民主政治健康发展的基石。",
+   "pinyin": "Gōngmín de cānyù shì mínzhǔ zhèngzhì jiànkāng fāzhǎn de jīshí.",
+   "ar": "مشاركة المواطنين هي أساس الديمقراطية السليمة",
+   "bytes": 34944
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "zh-c1-day13-s02",
+   "zh": "这项改革旨在提高政府的透明度和问责制。",
+   "pinyin": "Zhèxiàng gǎigé zhǐzài tígāo zhèngfǔ de tòumíngdù hé wènzézhì.",
+   "ar": "الإصلاح ده هدفه زيادة شفافية الحكومة ومحاسبتها",
+   "bytes": 34752
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "zh-c1-day13-s03",
+   "zh": "社会舆论对公共政策的影响日益增强。",
+   "pinyin": "Shèhuì yúlùn duì gōnggòng zhèngcè de yǐngxiǎng rìyì zēngqiáng.",
+   "ar": "تأثير الرأي العام على السياسات العامة بيزيد يوم ورا يوم",
+   "bytes": 33024
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "zh-c1-day13-s04",
+   "zh": "法治是社会公平正义的最后一道防线。",
+   "pinyin": "Fǎzhì shì shèhuì gōngpíng zhèngyì de zuìhòu yí dào fángxiàn.",
+   "ar": "سيادة القانون هي خط الدفاع الأخير عن العدالة الاجتماعية",
+   "bytes": 33984
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "zh-c1-day13-s05",
+   "zh": "基层选举激发了村民参与公共事务的热情。",
+   "pinyin": "Jīcéng xuǎnjǔ jīfā le cūnmín cānyù gōnggòng shìwù de rèqíng.",
+   "ar": "الانتخابات المحلية حمست أهل القرية يشاركوا في الشأن العام",
+   "bytes": 33984
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "zh-c1-day13-s06",
+   "zh": "政府的公信力需要通过实际行动来赢得。",
+   "pinyin": "Zhèngfǔ de gōngxìnlì xūyào tōngguò shíjì xíngdòng lái yíngdé.",
+   "ar": "مصداقية الحكومة بتتكسب بالأفعال مش بالكلام",
+   "bytes": 32448
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "zh-c1-day13-s07",
+   "zh": "腐败问题侵蚀着社会的肌体，必须坚决打击。",
+   "pinyin": "Fǔbài wèntí qīnshí zhe shèhuì de jītǐ, bìxū jiānjué dǎjī.",
+   "ar": "الفساد بينخر في جسم المجتمع ولازم يتضرب بقوة",
+   "bytes": 35328
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "zh-c1-day13-s08",
+   "zh": "公民社会的发展有助于弥补政府职能的不足。",
+   "pinyin": "Gōngmín shèhuì de fāzhǎn yǒu zhùyú míbǔ zhèngfǔ zhínéng de bù zú.",
+   "ar": "نمو المجتمع المدني بيساعد يعوض قصور دور الحكومة",
+   "bytes": 31872
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "zh-c1-day13-s09",
+   "zh": "民族团结是社会稳定的重要保障。",
+   "pinyin": "Mínzú tuánjié shì shèhuì wěndìng de zhòngyào bǎozhàng.",
+   "ar": "الوحدة الوطنية ضمانة مهمة للاستقرار الاجتماعي",
+   "bytes": 29952
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "zh-c1-day13-s10",
+   "zh": "这项政策一经公布，便引发了广泛的讨论。",
+   "pinyin": "Zhèxiàng zhèngcè yì jīng gōngbù, biàn yǐnfā le guǎngfàn de tǎolùn.",
+   "ar": "السياسة دي أول ما اتنشرت، فتحت نقاش واسع",
+   "bytes": 31872
+  },
+  {
+   "line": 11,
+   "file": "day13-line011.mp3",
+   "sentence_id": "zh-c1-day13-s11",
+   "zh": "权力应当受到制度的约束和监督。",
+   "pinyin": "Quánlì yīngdāng shòudào zhìdù de yuēshù hé jiāndū.",
+   "ar": "السلطة لازم تتقيد بالنظام والرقابة",
+   "bytes": 29952
+  },
+  {
+   "line": 12,
+   "file": "day13-line012.mp3",
+   "sentence_id": "zh-c1-day13-s12",
+   "zh": "社会流动性反映了一个国家的公平程度。",
+   "pinyin": "Shèhuì liúdòngxìng fǎnyìng le yì ge guójiā de gōngpíng chéngdù.",
+   "ar": "الحراك الاجتماعي بيعكس مدى عدالة الدولة",
+   "bytes": 32064
+  },
+  {
+   "line": 13,
+   "file": "day13-line013.mp3",
+   "sentence_id": "zh-c1-day13-s13",
+   "zh": "志愿者组织在社区治理中发挥着越来越大的作用。",
+   "pinyin": "Zhìyuànzhě zǔzhī zài shèqū zhìlǐ zhōng fāhuī zhe yuèláiyuè dà de zuòyòng.",
+   "ar": "منظمات التطوع بتلعب دور أكبر فأكبر في إدارة المجتمع",
+   "bytes": 35712
+  },
+  {
+   "line": 14,
+   "file": "day13-line014.mp3",
+   "sentence_id": "zh-c1-day13-s14",
+   "zh": "教育公平是社会公平的重要起点。",
+   "pinyin": "Jiàoyù gōngpíng shì shèhuì gōngpíng de zhòngyào qǐdiǎn.",
+   "ar": "تكافؤ الفرص في التعليم هو بداية العدالة الاجتماعية",
+   "bytes": 30144
+  },
+  {
+   "line": 15,
+   "file": "day13-line015.mp3",
+   "sentence_id": "zh-c1-day13-s15",
+   "zh": "媒体应当客观公正地报道社会事件。",
+   "pinyin": "Méitǐ yīngdāng kèguān gōngzhèng dì bàodào shèhuì shìjiàn.",
+   "ar": "الإعلام لازم ينقل الأحداث الاجتماعية بموضوعية ونزاهة",
+   "bytes": 30144
+  }
+ ]
+}

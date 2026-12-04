@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 11,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "zh-c1-day11-s01",
+   "zh": "公共卫生体系的建设关系到每个人的福祉。",
+   "pinyin": "Gōnggòng wèishēng tǐxì de jiànshè guānxì dào měi ge rén de fúzhǐ.",
+   "ar": "بناء منظومة الصحة العامة بيهم كل واحد فينا",
+   "bytes": 34752
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "zh-c1-day11-s02",
+   "zh": "预防医学的普及大大降低了疾病的发病率。",
+   "pinyin": "Yùfáng yīxué de pǔjí dàdà jiàngdī le jíbìng de fābìnglǜ.",
+   "ar": "انتشار الطب الوقائي قلل معدلات الإصابة بالأمراض بشكل كبير",
+   "bytes": 34368
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "zh-c1-day11-s03",
+   "zh": "心理健康与身体健康同等重要。",
+   "pinyin": "Xīnlǐ jiànkāng yǔ shēntǐ jiànkāng tóngděng zhòngyào.",
+   "ar": "الصحة النفسية زي الصحة الجسدية بالظبط في الأهمية",
+   "bytes": 26688
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "zh-c1-day11-s04",
+   "zh": "医疗资源分配不均是亟待解决的问题。",
+   "pinyin": "Yīliáo zīyuán fēnpèi bù jūn shì jídài jiějué de wèntí.",
+   "ar": "التوزيع غير العادل للموارد الطبية مشكلة لازم تتحل بسرعة",
+   "bytes": 31488
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "zh-c1-day11-s05",
+   "zh": "疫苗的研发需要长期而艰巨的努力。",
+   "pinyin": "Yìmiáo de yánfā xūyào chángqī ér jiānjù de nǔlì.",
+   "ar": "تطوير اللقاحات محتاج مجهود طويل وصعب",
+   "bytes": 30144
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "zh-c1-day11-s06",
+   "zh": "健康的生活方式能够有效预防慢性疾病。",
+   "pinyin": "Jiànkāng de shēnghuó fāngshì nénggòu yǒu xiào yùfáng mànxìng jíbìng.",
+   "ar": "أسلوب الحياة الصحي بيقدر يمنع الأمراض المزمنة بشكل فعال",
+   "bytes": 34752
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "zh-c1-day11-s07",
+   "zh": "远程医疗为偏远地区的患者带来了便利。",
+   "pinyin": "Yuǎnchéng yīliáo wèi piānyuǎn dìqū de huànzhě dàilái le biànlì.",
+   "ar": "الطب عن بعد سهل على المرضى في المناطق النائية",
+   "bytes": 28224
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "zh-c1-day11-s08",
+   "zh": "社会支持对老年人的身心健康至关重要。",
+   "pinyin": "Shèhuì zhīchí duì lǎoniánrén de shēnxīn jiànkāng zhìguān zhòngyào.",
+   "ar": "الدعم الاجتماعي مهم جدا لصحة المسنين النفسية والجسدية",
+   "bytes": 35328
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "zh-c1-day11-s09",
+   "zh": "环境污染已成为威胁公众健康的重要因素。",
+   "pinyin": "Huánjìng wūrǎn yǐ chéngwéi wēixié gōngzhòng jiànkāng de zhòngyào yīnsù.",
+   "ar": "تلوث البيئة بقى عامل كبير بيهدد الصحة العامة",
+   "bytes": 32832
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "zh-c1-day11-s10",
+   "zh": "医患之间的信任是良好治疗的基础。",
+   "pinyin": "Yīhuàn zhījiān de xìnrèn shì liánghǎo zhìliáo de jīchǔ.",
+   "ar": "الثقة بين الدكتور والمريض هي أساس العلاج الكويس",
+   "bytes": 28032
+  },
+  {
+   "line": 11,
+   "file": "day11-line011.mp3",
+   "sentence_id": "zh-c1-day11-s11",
+   "zh": "过度使用抗生素会导致细菌产生耐药性。",
+   "pinyin": "Guòdù shǐyòng kàngshēngsù huì dǎozhì xìjūn chǎnshēng nàiyàoxìng.",
+   "ar": "الإفراط في استخدام المضادات الحيوية بيخلي البكتيريا تقاومها",
+   "bytes": 33024
+  },
+  {
+   "line": 12,
+   "file": "day11-line012.mp3",
+   "sentence_id": "zh-c1-day11-s12",
+   "zh": "体育锻炼不仅强身健体，还能缓解压力。",
+   "pinyin": "Tǐyù duànliàn bù jǐn qiángshēn jiàntǐ, hái néng huǎnjiě yālì.",
+   "ar": "الرياضة مش بس بتقوي الجسم، كمان بتخفف الضغط",
+   "bytes": 35904
+  },
+  {
+   "line": 13,
+   "file": "day11-line013.mp3",
+   "sentence_id": "zh-c1-day11-s13",
+   "zh": "政府应加大对基层医疗的投入。",
+   "pinyin": "Zhèngfǔ yīng jiādà duì jīcéng yīliáo de tóurù.",
+   "ar": "الحكومة لازم تزود الاستثمار في الرعاية الصحية الأولية",
+   "bytes": 26304
+  },
+  {
+   "line": 14,
+   "file": "day11-line014.mp3",
+   "sentence_id": "zh-c1-day11-s14",
+   "zh": "睡眠不足会影响人的认知能力。",
+   "pinyin": "Shuìmián bùzú huì yǐngxiǎng rén de rènzhī nénglì.",
+   "ar": "قلة النوم بتأثر على القدرات الذهنية",
+   "bytes": 25728
+  },
+  {
+   "line": 15,
+   "file": "day11-line015.mp3",
+   "sentence_id": "zh-c1-day11-s15",
+   "zh": "全民健康是实现社会可持续发展的重要指标。",
+   "pinyin": "Quánmín jiànkāng shì shíxiàn shèhuì kě chíxù fāzhǎn de zhòngyào zhǐbiāo.",
+   "ar": "صحة المجتمع كله مؤشر مهم للتنمية المستدامة",
+   "bytes": 33792
+  }
+ ]
+}

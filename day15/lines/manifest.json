@@ -1,0 +1,143 @@
+{
+ "level": "c1",
+ "day": 15,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "zh-c1-day15-s01",
+   "zh": "文学是时代的镜子，映照着社会的变迁。",
+   "pinyin": "Wénxué shì shídài de jìngzi, yìngzhào zhe shèhuì de biànqiān.",
+   "ar": "الأدب مراية العصر، بيعكس تغيرات المجتمع",
+   "bytes": 30912
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "zh-c1-day15-s02",
+   "zh": "好的作品能够超越时间和空间的限制。",
+   "pinyin": "Hǎo de zuòpǐn nénggòu chāoyuè shíjiān hé kōngjiān de xiànzhì.",
+   "ar": "العمل الأدبي الكويس بيتخطى حدود الزمان والمكان",
+   "bytes": 30528
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "zh-c1-day15-s03",
+   "zh": "作家的使命是为人性发声。",
+   "pinyin": "Zuòjiā de shǐmìng shì wèi rénxìng fāshēng.",
+   "ar": "رسالة الأديب إنه يعبر عن الإنسانية",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "zh-c1-day15-s04",
+   "zh": "这部小说以细腻的笔触描绘了普通人的生活。",
+   "pinyin": "Zhèbù xiǎoshuō yǐ xìnì de bǐchù miáohuì le pǔtōngrén de shēnghuó.",
+   "ar": "الرواية دي رسمت حياة الناس العاديين بأسلوب رقيق",
+   "bytes": 33984
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "zh-c1-day15-s05",
+   "zh": "诗歌是语言最凝练、最纯粹的艺术形式。",
+   "pinyin": "Shīgē shì yǔyán zuì níngliàn, zuì chúncuì de yìshù xíngshì.",
+   "ar": "الشعر أنقى وأكتر صورة فنية مركزة للغة",
+   "bytes": 34752
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "zh-c1-day15-s06",
+   "zh": "写作是一种孤独的修行，需要耐得住寂寞。",
+   "pinyin": "Xiězuò shì yì zhǒng gūdú de xiūxíng, xūyào nàide zhù jìmò.",
+   "ar": "الكتابة رحلة لوحدك، محتاجة صبر على العزلة",
+   "bytes": 36864
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "zh-c1-day15-s07",
+   "zh": "文学批评应当建设性地引导创作。",
+   "pinyin": "Wénxué pīpíng yīngdāng jiànshèxìng dì yǐndǎo chuàngzuò.",
+   "ar": "النقد الأدبي لازم يوجه الإبداع بشكل بناء",
+   "bytes": 28608
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "zh-c1-day15-s08",
+   "zh": "经典作品之所以不朽，是因为它触及了人性的深处。",
+   "pinyin": "Jīngdiǎn zuòpǐn zhīsuǒyǐ bù xiǔ, shìyīnwèi tā chùjí le rénxìng de shēnchù.",
+   "ar": "الأعمال الكلاسيكية خالدة علشان بتلمس أعماق الإنسان",
+   "bytes": 39744
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "zh-c1-day15-s09",
+   "zh": "翻译是两种文化之间的桥梁。",
+   "pinyin": "Fānyì shì liǎngzhǒng wénhuà zhījiān de qiáoliáng.",
+   "ar": "الترجمة جسر بين ثقافتين",
+   "bytes": 27264
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "zh-c1-day15-s10",
+   "zh": "作家的想象力是创作取之不尽的源泉。",
+   "pinyin": "Zuòjiā de xiǎngxiànglì shì chuàngzuò qǔzhī bùjìn de yuánquán.",
+   "ar": "خيال الكاتب هو منبع الإبداع اللي مبيخلصش",
+   "bytes": 34368
+  },
+  {
+   "line": 11,
+   "file": "day15-line011.mp3",
+   "sentence_id": "zh-c1-day15-s11",
+   "zh": "散文以自由的形式抒发作者的情感。",
+   "pinyin": "Sǎnwén yǐ zìyóu de xíngshì shūfā zuòzhě de qínggǎn.",
+   "ar": "النثر بيعبر عن مشاعر الكاتب بشكل حر",
+   "bytes": 30912
+  },
+  {
+   "line": 12,
+   "file": "day15-line012.mp3",
+   "sentence_id": "zh-c1-day15-s12",
+   "zh": "文学教育能够培养人的同理心和审美能力。",
+   "pinyin": "Wénxué jiàoyù nénggòu péiyǎng rén de tónglǐ xīn hé shěnměi nénglì.",
+   "ar": "التعليم الأدبي بيغرس التعاطف والحس الجمالي",
+   "bytes": 34752
+  },
+  {
+   "line": 13,
+   "file": "day15-line013.mp3",
+   "sentence_id": "zh-c1-day15-s13",
+   "zh": "这部戏剧通过冲突展现了人性的复杂。",
+   "pinyin": "Zhèbù xìjù tōngguò chōngtū zhǎnxiàn le rénxìng de fùzá.",
+   "ar": "المسرحية دي بينت تعقيد الإنسان من خلال الصراع",
+   "bytes": 32064
+  },
+  {
+   "line": 14,
+   "file": "day15-line014.mp3",
+   "sentence_id": "zh-c1-day15-s14",
+   "zh": "民间故事承载着一个民族的集体记忆。",
+   "pinyin": "Mínjiān gùshì chéngzài zhe yì ge mínzú de jítǐ jìyì.",
+   "ar": "الحكايات الشعبية شايلة الذاكرة الجماعية للشعب",
+   "bytes": 33792
+  },
+  {
+   "line": 15,
+   "file": "day15-line015.mp3",
+   "sentence_id": "zh-c1-day15-s15",
+   "zh": "文字的力量在于唤醒人们内心深处的共鸣。",
+   "pinyin": "Wénzì de lìliàng zài yú huànxǐng rénmen nèixīn shēnchù de gòngmíng.",
+   "ar": "قوة الكلمة في إنها تصحي صدى في قلب الإنسان",
+   "bytes": 34752
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "level": "c1",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "zh-c1-day12-s01",
+   "zh": "欧麦尔，央行又加息了，你关注了吗？",
+   "pinyin": "Ōumàiěr, yāngháng yòu jiāxī le, nǐ guānzhù le ma?",
+   "ar": "عمر، البنك المركزي رفع الفايدة تاني، تابعت؟",
+   "bytes": 30144
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "zh-c1-day12-s02",
+   "zh": "当然，这对金融市场的影响可不小。",
+   "pinyin": "Dāngrán, zhè duì jīnróng shìchǎng de yǐngxiǎng kě bù xiǎo.",
+   "ar": "أكيد، ده تأثيره على السوق المالية مش صغير",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "zh-c1-day12-s03",
+   "zh": "股市今天应声下跌，投资者的信心受到了打击。",
+   "pinyin": "Gǔshì jīntiān yīngshēng xiàdiē, tóuzīzhě de xìnxīn shòudào le dǎjī.",
+   "ar": "البورصة نزلت على طول، وثقة المستثمرين اتضربت",
+   "bytes": 35904
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "zh-c1-day12-s04",
+   "zh": "加息的目的是抑制通货膨胀，这是必要的代价。",
+   "pinyin": "Jiāxī de mù de shì yìzhì tōnghuò péngzhàng, zhèshì bìyào de dàijià.",
+   "ar": "رفع الفايدة هدفه كبح التضخم، وده ثمن لازم",
+   "bytes": 34752
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "zh-c1-day12-s05",
+   "zh": "可是企业的融资成本也会随之上升。",
+   "pinyin": "Kěshì qǐyè de róngzī chéngběn yě huì suízhī shàngshēng.",
+   "ar": "بس تكلفة التمويل على الشركات هترتفع كمان",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "zh-c1-day12-s06",
+   "zh": "短期内会有阵痛，长远来看有利于经济稳定。",
+   "pinyin": "Duǎnqīnèi huì yǒu zhèntòng, chángyuǎn láikàn yǒu lìyú jīngjì wěndìng.",
+   "ar": "على المدى القريب هيكون في وجع، بس على الطويل هيستقر الاقتصاد",
+   "bytes": 35328
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "zh-c1-day12-s07",
+   "zh": "中小企业恐怕是首当其冲的受害者。",
+   "pinyin": "Zhōngxiǎo qǐyè kǒngpà shì shǒudāng qíchōng de shòuhàizhě.",
+   "ar": "الشركات الصغيرة والمتوسطة هتكون أول متضرر",
+   "bytes": 29184
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "zh-c1-day12-s08",
+   "zh": "政府应该会出台配套政策来扶持它们。",
+   "pinyin": "Zhèngfǔ yīnggāi huì chūtái pèitào zhèngcè lái fúchí tāmen.",
+   "ar": "الحكومة غالبا هتنزل سياسات مساندة ليها",
+   "bytes": 27264
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "zh-c1-day12-s09",
+   "zh": "汇率方面呢？美元一直在走强。",
+   "pinyin": "Huìlǜ fāngmiàn ne? Měiyuán yìzhí zài zǒuqiáng.",
+   "ar": "وفي سعر الصرف؟ الدولار بيقوى باستمرار",
+   "bytes": 26304
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "zh-c1-day12-s10",
+   "zh": "本币贬值虽然有利于出口，但进口成本会上升。",
+   "pinyin": "Běnbì biǎnzhí suīrán yǒu lìyú chūkǒu, dàn jìnkǒu chéngběn huì shàngshēng.",
+   "ar": "انخفاض العملة بيساعد التصدير، بس الاستيراد هيغلى",
+   "bytes": 36864
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "zh-c1-day12-s11",
+   "zh": "外资会不会因此撤离新兴市场？",
+   "pinyin": "Wàizī huì bú huì yīncǐ chèlí xīnxīng shìchǎng?",
+   "ar": "الاستثمار الأجنبي ممكن يسحب من الأسواق الناشئة؟",
+   "bytes": 24384
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "zh-c1-day12-s12",
+   "zh": "不排除这个可能，资本总是追逐收益的。",
+   "pinyin": "Bù páichú zhège kěnéng, zīběn zǒngshì zhuīzhú shōuyì de.",
+   "ar": "مش مستبعد، رأس المال بيجري ورا العايد",
+   "bytes": 30912
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "zh-c1-day12-s13",
+   "zh": "那我们公司的出口业务反而是个机会。",
+   "pinyin": "Nà wǒmen gōngsī de chūkǒu yèwù fǎnér shì ge jīhuì.",
+   "ar": "يبقى شغل التصدير بتاع شركتنا فرصة بالعكس",
+   "bytes": 24192
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "zh-c1-day12-s14",
+   "zh": "没错，但要防范汇率波动的风险。",
+   "pinyin": "Méicuò, dàn yào fángfàn huìlǜ bōdòng de fēngxiǎn.",
+   "ar": "صح، بس لازم نحتمي من مخاطر تقلب العملة",
+   "bytes": 26304
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "zh-c1-day12-s15",
+   "zh": "你建议怎么做？锁定远期汇率吗？",
+   "pinyin": "Nǐ jiànyì zěnme zuò? Suǒdìng yuǎnqī huìlǜ ma?",
+   "ar": "تقترح إيه؟ نثبت سعر الصرف الآجل؟",
+   "bytes": 25728
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "zh-c1-day12-s16",
+   "zh": "对，这是最稳妥的对冲方式。",
+   "pinyin": "Duì, zhè shì zuì wěntuǒ de duì chōng fāngshì.",
+   "ar": "أيوه، دي أكتر طريقة تحوط آمنة",
+   "bytes": 24768
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "zh-c1-day12-s17",
+   "zh": "看来这段时间得密切关注央行的动向。",
+   "pinyin": "Kànlái zhè duànshíjiān de mìqiè guānzhù yāngháng de dòngxiàng.",
+   "ar": "واضح إن لازم نتابع تحركات البنك المركزي الفترة دي",
+   "bytes": 30912
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "zh-c1-day12-s18",
+   "zh": "经济形势瞬息万变，我们得保持警觉。",
+   "pinyin": "Jīngjì xíngshì shùnxī wànbiàn, wǒmen děi bǎochí jǐngjué.",
+   "ar": "الوضع الاقتصادي بيتغير بسرعة، لازم نفضل متنبهين",
+   "bytes": 29568
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "zh-c1-day12-s19",
+   "zh": "说得好，明天的例会上我们详细讨论。",
+   "pinyin": "Shuō dehǎo, míngtiān de lìhuì shàng wǒmen xiángxì tǎolùn.",
+   "ar": "كلام صح، نتكلم بالتفصيل في اجتماع بكرة",
+   "bytes": 29184
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "zh-c1-day12-s20",
+   "zh": "好的，我先准备一份分析报告。",
+   "pinyin": "Hǎo de, wǒ xiān zhǔnbèi yí fèn fēnxī bàogào.",
+   "ar": "تمام، هجهز تقرير تحليلي الأول",
+   "bytes": 22272
+  }
+ ]
+}
